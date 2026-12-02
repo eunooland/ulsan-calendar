@@ -165,6 +165,9 @@ nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--card
 .acts{display:flex;gap:8px;margin-top:4px}
 .acts .btn{flex:1;min-height:40px;padding:8px}
 .nt{font-size:13px;color:var(--muted)}.nt summary{cursor:pointer;font-weight:700}
+h3.group{margin:8px 0 0;font-size:15px;font-weight:900}
+h3.group:first-child{margin-top:0}
+h3.group em{font-style:normal;color:var(--muted);font-variant-numeric:tabular-nums}
 </style>
 
 <div class="app">
@@ -320,7 +323,8 @@ function setTab(t,keep){
 }
 /* ── 달력 v2 ── */
 st.cat='all';st.gu='전체';st.view='week';st.range=[TODAY];
-var KIND={all:'전체',event:'행사',exhib:'전시',perf:'공연',exp:'체험'};
+var KIND={all:'전체',event:'행사',exp:'체험',exhib:'전시',perf:'공연'};
+var ORDER=['event','exp','exhib','perf'];
 var GUS=['전체','중구','남구','동구','북구','울주'];
 function addDays(s,n){var d=new Date(s+'T00:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)}
 function guOf(p){p=p||'';var m=p.match(/울주|중구|남구|동구|북구/);if(m)return m[0];
@@ -386,14 +390,19 @@ function vcard(o){
 function renderDay(){
   var r=st.range;$('dayTitle').textContent=r.length>1?'주말 '+(+r[0].slice(8))+'–'+(+r[1].slice(8))+'일':(r[0]===TODAY?'오늘 ':'')+fmt(r[0]);
   var m=all().filter(function(o){return pass(o)&&hits(o).length});
-  var near=m.filter(function(o){return !o.long}).sort(function(a,b){return span(a.x)-span(b.x)||startKey(a.x).localeCompare(startKey(b.x))});
-  var long=m.filter(function(o){return o.long});
+  // 목록 순서: 행사 → 체험 → 전시 → 공연. 같은 종류 안에서는 짧게 하는 것, 이른 시간부터.
+  function order(a,b){return ORDER.indexOf(a.k)-ORDER.indexOf(b.k)||span(a.x)-span(b.x)||startKey(a.x).localeCompare(startKey(b.x))}
+  var near=m.filter(function(o){return !o.long}).sort(order);
+  var long=m.filter(function(o){return o.long}).sort(order);
   $('dayCount').textContent=near.length+'건';
   var L=$('dayList');L.innerHTML='';
   if(!near.length)L.appendChild(el('div','empty','조건에 맞는 일정이 없습니다.<br>다른 날짜나 지역을 골라 보세요.'));
-  near.forEach(function(o){L.appendChild(vcard(o))});
+  function fill(box,list){var last='';list.forEach(function(o){
+    if(st.cat==='all'&&o.k!==last){last=o.k;box.appendChild(el('h3','group',KIND[o.k]+' <em>'+list.filter(function(p){return p.k===o.k}).length+'</em>'))}
+    box.appendChild(vcard(o))})}
+  fill(L,near);
   var o2=$('ongoing');var wasOpen=o2.firstChild&&o2.firstChild.open;o2.innerHTML='';
-  if(long.length){var d=el('details','more','<summary>오래 하는 전시·상시 체험 '+long.length+'건</summary>');d.open=!!wasOpen;var l=el('div','list');long.forEach(function(o){l.appendChild(vcard(o))});d.appendChild(l);o2.appendChild(d)}
+  if(long.length){var d=el('details','more','<summary>오래 하는 전시·상시 체험 '+long.length+'건</summary>');d.open=!!wasOpen;var l=el('div','list');fill(l,long);d.appendChild(l);o2.appendChild(d)}
 }
 function setView(v){st.view=v;st.y=+st.sel.slice(0,4);st.m=+st.sel.slice(5,7)-1;renderCal()}
 $('vWeek').onclick=function(){setView('week')};$('vMonth').onclick=function(){setView('month')};
