@@ -628,5 +628,72 @@
   "deadline": "신청 11.26 14:00 ~ 12.08, 선착순 · 홈페이지 신청(로그인 필요)",
   "isNew": true,
   "note": "대상: 2020년생 유아와 보호자 1인 12팀(형제 입장 불가). 준비물 앞치마, 아이 마실 물. 신청 12.8(화)까지 선착순, 홈페이지 로그인 필요"
+ },
+ {
+  "id": 473,
+  "title": "[울산과학관] 2026년 12월 1주차 해설이 있는 과학관 여행",
+  "start": "2026-12-05",
+  "end": "2026-12-06",
+  "days": [
+   "2026-12-05",
+   "2026-12-06"
+  ],
+  "time": "10:15 · 13:50 · 15:20 시작",
+  "place": "울산과학관",
+  "fee": "무료",
+  "note": "전문 과학해설사와 전시체험물 해설 45분. 12.5(토)·6(일) 10:15, 13:50, 15:20. 1층 안내데스크 집합. 신청 12.4(금) 11:00까지, 회차당 선착순 5가족",
+  "src": "https://use.go.kr/booking/user/reservation/Tour/BD_selectReservationMng.do?q_rsvtRegSn=4858",
+  "chk": "12.02 승인",
+  "ages": [
+   "가족전체"
+  ],
+  "ageNote": "가족 단위",
+  "apply": "https://use.go.kr/booking/user/reservation/Tour/BD_selectReservationMng.do?q_rsvtRegSn=4858",
+  "applyLabel": "신청 안내 보기",
+  "deadline": "신청 ~12.04(금) 11:00 · 회차당 선착순 5가족(최대 20명)",
+  "isNew": true
+ },
+ {
+  "id": 475,
+  "title": "[농소농협 문화센터] 꼬마요리 눈사람 스모어쿠키",
+  "start": "2026-12-22",
+  "end": "2026-12-22",
+  "time": "17:30 ~ 18:20",
+  "place": "농소농협 문화센터 (북구 매곡로 7)",
+  "fee": "5,000원 + 재료비 1만5천~2만원",
+  "note": "미취학 어린이와 부모 동반. 수강료 5,000원, 재료비 1만5천~2만원 별도",
+  "src": "https://culture.nongso.co.kr/sub2/sub3_view.htm?smenu=sub2&stitle=subtitle2_2&page=1&no=28554",
+  "chk": "12.02 승인",
+  "ages": [
+   "영유아"
+  ],
+  "ageNote": "미취학 어린이와 동반 부모",
+  "apply": "https://culture.nongso.co.kr/sub2/sub3_view.htm?smenu=sub2&stitle=subtitle2_2&page=1&no=28554",
+  "applyLabel": "신청 안내 보기",
+  "deadline": "접수 가능(12.3 확인) · 취소는 3일 전까지 전화",
+  "isNew": true,
+  "paid": 1
+ },
+ {
+  "id": 480,
+  "title": "[농소농협 문화센터] 온가족 다함께 매직버블 <해적왕 매직 버블쇼!>",
+  "start": "2027-01-16",
+  "end": "2027-01-16",
+  "time": "12:00 ~ 12:40",
+  "place": "농소농협 문화센터 (북구 매곡로 7)",
+  "fee": "1인 2,000원(24개월 이하 무료)",
+  "note": "1인 2,000원, 24개월 이하는 무료(동반 부모만 결제). 보호자 1명과 어린이 1명은 2인으로 계산",
+  "src": "https://culture.nongso.co.kr/sub2/sub3_view.htm?smenu=sub2&stitle=subtitle2_2&page=1&no=28458",
+  "chk": "12.02 승인",
+  "ages": [
+   "영유아",
+   "가족전체"
+  ],
+  "ageNote": "미취학 어린이는 보호자 동반",
+  "apply": "https://culture.nongso.co.kr/sub2/sub3_view.htm?smenu=sub2&stitle=subtitle2_2&page=1&no=28458",
+  "applyLabel": "신청 안내 보기",
+  "deadline": "접수 가능(12.3 확인)",
+  "isNew": true,
+  "paid": 1
  }
 ]
