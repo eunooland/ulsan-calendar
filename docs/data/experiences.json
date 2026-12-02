@@ -517,24 +517,6 @@
   "isNew": true
  },
  {
-  "id": 396,
-  "title": "울산선바위합창단",
-  "start": "2025-05-19",
-  "end": "2032-07-01",
-  "time": "19:00 ~ 21:00",
-  "place": "울산 울주군 범서읍 대리로 22, 4층 루체아트홀",
-  "fee": "유료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/울산선바위합창단-1071",
-  "chk": "12.02 승인",
-  "paid": 1,
-  "ages": [],
-  "ageNote": "",
-  "apply": null,
-  "applyLabel": "전화 문의",
-  "deadline": "문의 010-9824-3069",
-  "isNew": true
- },
- {
   "id": 397,
   "title": "[정크야놀자] 체험 프로그램",
   "start": "2022-08-05",
