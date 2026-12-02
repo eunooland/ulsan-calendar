@@ -889,5 +889,42 @@
   "src": "https://www.ulsanculture.kr/webuser/exhibit/울주아트-지역작가-초대전-조종숙-초대전-3822",
   "chk": "12.02 자동 게시",
   "cat": "exhib"
+ },
+ {
+  "id": 367,
+  "title": "장생포라이트",
+  "start": "2025-08-22",
+  "end": "2027-12-31",
+  "time": "19:30 ~ 20:00",
+  "place": "울산광역시 남구 장생포고래로 110, 장생포 문화창고",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/장생포라이트-2571",
+  "chk": "12.02 승인",
+  "cat": "exhib"
+ },
+ {
+  "id": 369,
+  "title": "반구천의 암각화",
+  "start": "2023-08-11",
+  "end": "2033-07-29",
+  "time": "09:00 ~ 18:00",
+  "place": "울산 남구 두왕로 277 (박물관), 울산박물관",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/반구천의-암각화-1088",
+  "chk": "12.02 승인",
+  "cat": "exhib"
+ },
+ {
+  "id": 370,
+  "title": "EXTENSION OF ORIGIN : 기원의 확장展",
+  "start": "2022-08-05",
+  "end": "2036-01-13",
+  "time": "10:00 ~ 18:00",
+  "place": "울산광역시 울주군 서생면 용연길 160, fe01 재생복합문화공간",
+  "fee": "유료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/EXTENSION-OF-ORIGIN-기원의-확장-2840",
+  "chk": "12.02 승인",
+  "paid": 1,
+  "cat": "exhib"
  }
 ]
