@@ -463,6 +463,11 @@ window.addEventListener('pageshow',function(e){if(e.persisted)refresh()});
 loadData().then(function(){
   var s=takeState();
   if(s){['range','sel','y','m','cat','gu','view','age','expDate'].forEach(function(k){if(s[k]!==undefined)st[k]=s[k]})}
+  else{
+    // 주소에 ?date=2026-12-05,2026-12-06 처럼 날짜가 있으면 그 날(최대 2일)을 고른 상태로 연다
+    var q=(new URLSearchParams(location.search).get('date')||'').split(',').filter(function(d){return /^\d{4}-\d{2}-\d{2}$/.test(d)&&!isNaN(new Date(d+'T00:00:00Z'))}).slice(0,2);
+    if(q.length){st.range=q;st.sel=q[0];st.y=+q[0].slice(0,4);st.m=+q[0].slice(5,7)-1}
+  }
   render();renderAlert();
   if(s){if(s.tab&&s.tab!=='cal')setTab(s.tab,true);window.scrollTo(0,s.top||0)}
   lastCheck=Date.now();checkPage().catch(function(){});
