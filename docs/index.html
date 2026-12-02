@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
-<style>
+<style id="app-css">
 /* Layout: 모바일 앱 한 단 구성. 상단 고정 헤더, 가운데 본문, 하단 탭(달력/체험/알림). 넓은 화면에서는 가운데 정렬한 폰 폭 컬럼. */
 :root{
   --cobalt:#0047ab;        /* 기본색 코발트블루 */
@@ -235,7 +235,7 @@ h3.group em{font-style:normal;color:var(--muted);font-variant-numeric:tabular-nu
   <button class="tab" role="tab" data-t="alert" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a6 6 0 1112 0c0 6 2 7 2 7H4s2-1 2-7M10 20a2 2 0 004 0"/></svg>알림</button>
 </div></nav>
 
-<script>
+<script id="app-js">
 var TODAY=(function(){var d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')})();
 var CATS={event:'행사',exhib:'전시',perf:'공연'};
 var AGES=['영유아','초등저학년','초등고학년','중학생','고등학생','성인','가족전체'];
@@ -420,5 +420,45 @@ function showUpdated(){
   var t=LM.filter(function(d){return !isNaN(d)}).sort(function(a,b){return b-a})[0];
   if(t)$('updated').textContent='업데이트 '+(t.getMonth()+1)+'월 '+t.getDate()+'일';
 }
-Promise.all([getJ("data/events.json"),getJ("data/experiences.json")]).then(function(d){E=d[0];X=d[1];showUpdated();render();renderAlert()}).catch(function(){renderFilters();renderCal();renderAlert();$("dayList").innerHTML='<div class="empty">일정을 불러오지 못했습니다. 잠시 뒤 다시 열어 주세요.</div>'});
+/* ── 자동 새로 고침 ──
+   열 때와 화면으로 돌아올 때: 화면(스타일·코드)이 바뀌었으면 새로 고치고, 일정만 바뀌었으면 보던 화면에서 목록만 갱신한다.
+   새로 고쳐도 고른 날짜·종류·지역·탭은 유지한다. 날짜가 바뀌었으면 오늘 화면으로 다시 연다. */
+var KEEP='ulside-keep',lastCheck=0;
+function sig(doc){var a=doc.getElementById('app-css'),b=doc.getElementById('app-js');if(!a||!b)return '';var s=a.textContent+b.textContent,n=5381;for(var i=0;i<s.length;i++)n=(n*33^s.charCodeAt(i))>>>0;return n.toString(36)}
+var MYSIG=sig(document);
+function nowDay(){var d=new Date();return iso(d.getFullYear(),d.getMonth(),d.getDate())}
+function saveState(){try{sessionStorage.setItem(KEEP,JSON.stringify({day:TODAY,range:st.range,sel:st.sel,y:st.y,m:st.m,cat:st.cat,gu:st.gu,view:st.view,age:st.age,tab:st.tab,expDate:st.expDate,top:window.scrollY}))}catch(e){}}
+function takeState(){try{var s=JSON.parse(sessionStorage.getItem(KEEP));sessionStorage.removeItem(KEEP);return s&&s.day===TODAY?s:null}catch(e){return null}}
+function checkPage(){
+  return fetch(location.pathname+'?check='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){
+    var v=t?sig(new DOMParser().parseFromString(t,'text/html')):'';
+    if(!v||v===MYSIG)return false;
+    if(new URLSearchParams(location.search).get('v')===v)return false; /* 이미 한 번 시도한 버전이면 반복하지 않는다 */
+    saveState();location.replace(location.pathname+'?v='+v+location.hash);return true;
+  });
+}
+var DATA='';
+function loadData(){
+  LM=[];CB='?t='+Date.now();
+  return Promise.all([getJ('data/events.json'),getJ('data/experiences.json')]).then(function(d){
+    var j=JSON.stringify(d),changed=j!==DATA;DATA=j;E=d[0];X=d[1];showUpdated();return changed;
+  });
+}
+function refresh(){
+  if(Date.now()-lastCheck<60000)return;lastCheck=Date.now();
+  if(nowDay()!==TODAY){location.reload();return}
+  checkPage().then(function(reloading){
+    if(reloading||!DATA)return;
+    return loadData().then(function(changed){if(changed){var y=window.scrollY;render();window.scrollTo(0,y)}});
+  }).catch(function(){});
+}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')refresh()});
+window.addEventListener('pageshow',function(e){if(e.persisted)refresh()});
+loadData().then(function(){
+  var s=takeState();
+  if(s){['range','sel','y','m','cat','gu','view','age','expDate'].forEach(function(k){if(s[k]!==undefined)st[k]=s[k]})}
+  render();renderAlert();
+  if(s){if(s.tab&&s.tab!=='cal')setTab(s.tab,true);window.scrollTo(0,s.top||0)}
+  lastCheck=Date.now();checkPage().catch(function(){});
+}).catch(function(){renderFilters();renderCal();renderAlert();$("dayList").innerHTML='<div class="empty">일정을 불러오지 못했습니다. 잠시 뒤 다시 열어 주세요.</div>'});
 </script>
