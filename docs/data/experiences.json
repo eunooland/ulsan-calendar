@@ -496,5 +496,24 @@
   "applyLabel": "신청·예매하기",
   "deadline": "문의 010-8652-8808",
   "isNew": true
+ },
+ {
+  "id": -3,
+  "title": "12월 토요문화강좌 <동지, 새해를 여는 마음 - 크리스마스 리스 만들기>",
+  "start": "2026-12-19",
+  "end": "2026-12-19",
+  "time": "10:00 ~ 16:00",
+  "place": "울산 남구 두왕로 277 (박물관), 울산박물관",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/토요문화강좌-동지-새해를-여는-마음-3824",
+  "chk": "12.02 자동 게시",
+  "ages": [
+   "성인"
+  ],
+  "ageNote": "",
+  "apply": "https://ulsan.go.kr/y/yes/search.do?ctgry=F300&kwd=%EC%9A%B8%EC%82%B0%EB%B0%95%EB%AC%BC%EA%B4%80",
+  "applyLabel": "신청·예매하기",
+  "deadline": "문의 052-229-4736, 052-229-4731",
+  "isNew": true
  }
 ]

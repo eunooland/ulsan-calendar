@@ -865,5 +865,29 @@
   "src": "https://www.ulsanculture.kr/webuser/exhibit/Born-Tto-Die-죽기-위해-3823",
   "chk": "12.02 승인",
   "cat": "exhib"
+ },
+ {
+  "id": -1,
+  "title": "남구 거리음악회 연말 특집공연 <파이어주니어>",
+  "start": "2026-12-15",
+  "end": "2026-12-17",
+  "time": "시간 미확인",
+  "place": "울산광역시 남구 장생포고래로 110, 장생포 문화창고",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/남구-거리음악회-연말-특집공연-파이어주니어-3819",
+  "chk": "12.02 자동 게시",
+  "cat": "perf"
+ },
+ {
+  "id": -2,
+  "title": "[2026 울주아트 지역작가 초대전] 조종숙 초대전",
+  "start": "2026-12-15",
+  "end": "2026-12-26",
+  "time": "10:00 ~ 17:30",
+  "place": "울산 울주군 범서읍 천상중앙길 36 (울주문화예술회관), 울주문화예술회관",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/울주아트-지역작가-초대전-조종숙-초대전-3822",
+  "chk": "12.02 자동 게시",
+  "cat": "exhib"
  }
 ]
