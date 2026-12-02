@@ -1,3 +1,4 @@
+<!doctype html>
 <title>울사이드 캘린더</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta charset="utf-8">
@@ -126,6 +127,44 @@ nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--card
 .tab svg{width:22px;height:22px}
 .tab[aria-selected="true"]{color:var(--cobalt);background:var(--cobalt-soft)}
 @media (prefers-reduced-motion:reduce){.toggle::after{transition:none}}
+/* 달력 v2 */
+:root{--c-exp:#7a4fd0}
+.quickrow{display:flex;gap:7px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+.quickrow::-webkit-scrollbar{display:none}
+.quickrow .chip{flex:0 0 auto;padding:7px 12px}
+.quickrow .chip em{font-style:normal;font-size:12px;opacity:.7;font-variant-numeric:tabular-nums}
+#catFilters{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;overflow:visible}
+#catFilters .chip{flex-direction:column;gap:0;justify-content:center;border-radius:12px;padding:6px 2px;min-height:52px;line-height:1.3}
+#catFilters .chip .dot{display:none}
+#catFilters .chip em{font-size:15px;opacity:1}
+#catFilters .chip.cat-all[aria-pressed="false"]{background:var(--card)}
+.chip.cat-exp[aria-pressed="true"]{background:var(--c-exp);border-color:var(--c-exp);color:#fff}
+.day{aspect-ratio:auto;min-height:60px;padding:6px 0;gap:4px}
+.dow:first-child{color:var(--muted)}.dow:nth-child(6){color:var(--cobalt)}.dow:nth-child(7){color:var(--c-perf)}
+.day.sun .n{color:var(--c-perf)}.day.sat .n{color:var(--cobalt)}
+.day.today .n{color:var(--bg)}
+.day.past{opacity:.4}
+.day.sel{background:var(--cobalt);box-shadow:none;opacity:1}
+.day.sel .n{color:#fff}.day.sel.today .n{background:#fff;color:#0047ab}
+.cnt{font-size:11px;font-weight:700;min-width:24px;padding:0 5px;border-radius:999px;background:var(--cobalt-soft);color:var(--cobalt);line-height:18px;font-variant-numeric:tabular-nums}
+.day.sel .cnt{background:#fff;color:#0047ab}
+.cnt.none{background:transparent;color:var(--muted)}
+.viewbtn{display:block;width:100%;margin-top:8px;border:0;border-top:1px solid var(--line);background:transparent;padding:10px 0 2px;font-size:13px;font-weight:700;color:var(--muted)}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:4px;margin-bottom:12px}
+.seg button{border:0;background:transparent;border-radius:9px;min-height:40px;font-size:14px;font-weight:700;color:var(--muted)}
+.seg button[aria-pressed="true"]{background:var(--cobalt);color:var(--cobalt-ink)}
+.dh-r{display:flex;align-items:center;gap:8px}
+#guSel{font:inherit;font-size:13px;font-weight:700;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:7px 8px;min-height:38px}
+.tag.exp{background:var(--c-exp);color:#fff}
+.gu,.when{font-size:12px;font-weight:700;color:var(--muted)}
+.when{color:var(--warn)}
+.row .fee{margin-left:auto}
+.info{display:grid;grid-template-columns:auto 1fr;gap:1px 10px;font-size:13.5px}
+.info span:nth-child(odd){color:var(--muted);font-size:12.5px}
+.info span{min-width:0;overflow-wrap:anywhere}
+.acts{display:flex;gap:8px;margin-top:4px}
+.acts .btn{flex:1;min-height:40px;padding:8px}
+.nt{font-size:13px;color:var(--muted)}.nt summary{cursor:pointer;font-weight:700}
 </style>
 
 <div class="app">
@@ -138,22 +177,22 @@ nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--card
 </div></header>
 
 <section class="view" id="v-cal">
-  <div class="filters" id="catFilters" role="group" aria-label="종류 선택"></div>
+  <div class="quickrow" id="quick" role="group" aria-label="빠른 날짜 선택"></div>
   <div class="cal">
+    <div class="seg" role="group" aria-label="달력 보기 방식"><button id="vWeek">주간 보기</button><button id="vMonth">한 달 달력</button></div>
     <div class="cal-head">
-      <button class="nav" id="prev" aria-label="이전 달">‹</button>
+      <button class="nav" id="prev" aria-label="이전">‹</button>
       <h2 id="monthTitle"></h2>
-      <button class="nav" id="next" aria-label="다음 달">›</button>
+      <button class="nav" id="next" aria-label="다음">›</button>
     </div>
     <div class="grid" id="dows"></div>
     <div class="grid" id="days"></div>
-    <div class="legend"><span><i style="background:var(--c-event)"></i>행사</span><span><i style="background:var(--c-exhib)"></i>전시</span><span><i style="background:var(--c-perf)"></i>공연</span></div>
   </div>
-  <div class="dayhead"><h2 id="dayTitle"></h2><small id="dayCount"></small></div>
+  <div class="quickrow" id="catFilters" role="group" aria-label="종류 선택"></div>
+  <div class="dayhead"><h2 id="dayTitle"></h2><div class="dh-r"><small id="dayCount"></small><select id="guSel" aria-label="지역 선택"></select></div></div>
   <div class="list" id="dayList"></div>
-  <div id="expLink"></div>
   <div id="ongoing"></div>
-  <p class="sample">일정은 확인한 뒤 등록합니다. 변경·취소는 각 출처 공지를 기준으로 해 주세요.</p>
+  <p class="sample">일정은 바뀔 수 있습니다. 방문·신청 전에 원문을 확인해 주세요.<br><a href="/about.html">소개</a> · <a href="/privacy.html">개인정보처리방침</a> · <a href="/contact.html">문의</a></p>
 </section>
 
 <section class="view" id="v-exp" hidden>
@@ -217,66 +256,6 @@ function fmt(s){var p=s.split('-');var w='일월화수목금토'[dow(s)];return 
 function el(t,c,h){var n=document.createElement(t);if(c)n.className=c;if(h!=null)n.innerHTML=h;return n}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 
-function renderFilters(){
-  var f=$('catFilters');f.innerHTML='';
-  Object.keys(CATS).forEach(function(k){
-    var b=el('button','chip cat-'+k,'<span class="dot" style="background:var(--c-'+k+')"></span>'+CATS[k]);
-    b.setAttribute('aria-pressed',st.cats[k]?'true':'false');
-    b.onclick=function(){st.cats[k]=st.cats[k]?0:1;render()};
-    f.appendChild(b);
-  });
-}
-function renderCal(){
-  var d=$('dows');d.innerHTML='';'일월화수목금토'.split('').forEach(function(x){d.appendChild(el('div','dow',x))});
-  $('monthTitle').textContent=st.y+'년 '+(st.m+1)+'월';
-  var g=$('days');g.innerHTML='';
-  var first=new Date(Date.UTC(st.y,st.m,1)).getUTCDay();
-  var dim=new Date(Date.UTC(st.y,st.m+1,0)).getUTCDate();
-  for(var i=0;i<first;i++)g.appendChild(el('div'));
-  for(var n=1;n<=dim;n++){
-    var s=iso(st.y,st.m,n);
-    var b=el('button','day'+(s===TODAY?' today':'')+(s===st.sel?' sel':''));
-    var cats={};
-    E.forEach(function(e){if(st.cats[e.cat]&&!isLong(e)&&on(e,s))cats[e.cat]=1});
-    var dots=Object.keys(cats).map(function(k){return '<i style="background:var(--c-'+k+')"></i>'}).join('');
-    b.innerHTML='<span class="n">'+n+'</span><span class="dots">'+dots+'</span>';
-    b.setAttribute('aria-label',fmt(s)+(dots?' 일정 있음':''));
-    (function(s){b.onclick=function(){st.sel=s;render()}})(s);
-    g.appendChild(b);
-  }
-}
-function card(e){
-  var c=el('article','item');
-  var t='<div class="row"><span class="tag '+e.cat+'">'+CATS[e.cat]+'</span><span class="fee'+(e.paid?' paid':'')+'">'+esc(e.fee)+'</span></div>'+
-   '<h3>'+esc(e.title)+'</h3><div class="meta">'+esc(e.time)+'<br>'+esc(e.place)+'</div>'+
-   (e.note?'<div class="note">'+esc(e.note)+'</div>':'')+
-   '<div class="foot"><span><a class="src" href="'+e.src+'" target="_blank" rel="noopener">출처 보기 ↗</a>'+(e.src2?' · <a class="src" href="'+e.src2+'" target="_blank" rel="noopener">출처 2 ↗</a>':'')+'</span><span class="chk">'+esc(e.chk)+'</span></div>';
-  c.innerHTML=t;return c;
-}
-function renderDay(){
-  $('dayTitle').textContent=fmt(st.sel);
-  var all=E.filter(function(e){return st.cats[e.cat]&&on(e,st.sel)});
-  var today=all.filter(function(e){return !isLong(e)});
-  var long=all.filter(isLong);
-  $('dayCount').textContent=today.length+'건'+(long.length?' · 기간 중 '+long.length+'건':'');
-  var L=$('dayList');L.innerHTML='';
-  if(!today.length)L.appendChild(el('div','empty','이 날 등록된 일정이 없습니다.'+(long.length?'<br>아래 기간 중 진행 항목을 확인해 보세요.':'')));
-  today.forEach(function(e){L.appendChild(card(e))});
-  var xs=X.filter(function(x){return on(x,st.sel)&&!always(x)});
-  var xa=X.filter(function(x){return on(x,st.sel)&&always(x)});
-  var xl=$('expLink');xl.innerHTML='';
-  if(xs.length||xa.length){
-    var tx=xs.length?'이 날 체험 '+xs.length+'건 보기':'상시 운영 체험 '+xa.length+'건 보기';
-    if(xs.length&&xa.length)tx+=' (+상시 '+xa.length+'건)';
-    var b=el('button','xlink','<span>'+tx+'</span><span>›</span>');
-    b.onclick=function(){st.expDate=st.sel;st.age='전체';setTab('exp',1)};xl.appendChild(b);
-  }
-  var o=$('ongoing');o.innerHTML='';
-  if(long.length){
-    var d=el('details','more','<summary>기간 중 계속되는 전시·행사 '+long.length+'건</summary>');
-    var l=el('div','list');long.forEach(function(e){l.appendChild(card(e))});d.appendChild(l);o.appendChild(d);
-  }
-}
 function ageChips(box,onPick,sel,multi){
   box.innerHTML='';
   (multi?AGES:['전체'].concat(AGES)).forEach(function(a){
@@ -339,9 +318,89 @@ function setTab(t,keep){
   document.querySelectorAll('.tab').forEach(function(b){b.setAttribute('aria-selected',b.dataset.t===t?'true':'false')});
   window.scrollTo(0,0);
 }
+/* ── 달력 v2 ── */
+st.cat='all';st.gu='전체';st.view='week';st.range=[TODAY];
+var KIND={all:'전체',event:'행사',exhib:'전시',perf:'공연',exp:'체험'};
+var GUS=['전체','중구','남구','동구','북구','울주'];
+function addDays(s,n){var d=new Date(s+'T00:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)}
+function guOf(p){p=p||'';var m=p.match(/울주|중구|남구|동구|북구/);if(m)return m[0];
+  if(/외고산|옹기|대곡|암각화|언양|온양|범서|서생/.test(p))return '울주';
+  if(/장생포|울산박물관/.test(p))return '남구';if(/현대예술관|HD아트센터/.test(p))return '동구';
+  if(/성남동|구강서원|외솔|시립미술관/.test(p))return '중구';return ''}
+function venue(p){p=(p||'').replace(/\(지번주소\)\s*/,'');var m=p.match(/\(\s*([^()]*[가-힣A-Za-z][^()]*?)\s*\)/);
+  if(m&&m.index>8)return m[1].trim();
+  var i=p.indexOf(',');if(i>-1&&/^울산.*\d/.test(p.slice(0,i))){var r=p.slice(i+1).replace(/^[\s.,]+|[\s.,]+$/g,'');if(r&&!/^(지하\s*)?[B\d]+층?$/.test(r))return r}
+  return p.replace(/[\s.,]+$/,'')}
+function shortTime(t){t=t||'';if(t.length<=34)return t;var r=t.match(/\d{1,2}:\d\d\s*~\s*\d{1,2}:\d\d/g);return r?r[0]+(r.length>1?' 외 '+(r.length-1)+'회차':''):t.slice(0,32)+'…'}
+function startKey(x){var m=(x.time||'').match(/(\d{1,2}):(\d\d)/);return m?('0'+m[1]).slice(-2)+m[2]:'9999'}
+function all(){return E.map(function(e){return {x:e,k:e.cat,long:isLong(e)}}).concat(X.map(function(e){return {x:e,k:'exp',long:always(e)}}))}
+function pass(o,noCat){return (noCat||st.cat==='all'||o.k===st.cat)&&(st.gu==='전체'||guOf(o.x.place)===st.gu)}
+function hits(o){return st.range.filter(function(d){return on(o.x,d)})}
+function weekend(offset){var w=dow(TODAY);if(w===0&&!offset)return [TODAY];var sat=addDays(TODAY,(w===0?-1:6-w)+(offset||0)*7);return [sat,addDays(sat,1)].filter(function(d){return d>=TODAY})}
+function pick(r){st.range=r;st.sel=r[0];st.y=+r[0].slice(0,4);st.m=+r[0].slice(5,7)-1;render()}
+function chip(label,pressed,fn,cls){var b=el('button','chip '+(cls||''),label);b.setAttribute('aria-pressed',pressed?'true':'false');b.onclick=fn;return b}
+function md(s){return (+s.slice(5,7))+'월 '+(+s.slice(8))+'일'}
+function renderFilters(){
+  var q=$('quick');q.innerHTML='';
+  [['오늘',[TODAY]],['내일',[addDays(TODAY,1)]],['이번 주말',weekend(0)],['다음 주말',weekend(1)]].forEach(function(p){
+    q.appendChild(chip(p[0],st.range.join()===p[1].join(),function(){pick(p[1])}))});
+  var f=$('catFilters');f.innerHTML='';
+  var base=all().filter(function(o){return pass(o,true)&&!o.long&&hits(o).length});
+  Object.keys(KIND).forEach(function(k){var n=base.filter(function(o){return k==='all'||o.k===k}).length;
+    f.appendChild(chip((k==='all'?'':'<span class="dot" style="background:var(--c-'+k+')"></span>')+KIND[k]+' <em>'+n+'</em>',st.cat===k,function(){st.cat=k;render()},'cat-'+k))});
+  var s=$('guSel');if(!s.options.length)GUS.forEach(function(g){var o=el('option','',g==='전체'?'울산 전체':g==='울주'?'울주군':g);o.value=g;s.appendChild(o)});
+  s.value=st.gu;s.onchange=function(){st.gu=s.value;render()};
+}
+function renderCal(){
+  var d=$('dows');d.innerHTML='';'월화수목금토일'.split('').forEach(function(x){d.appendChild(el('div','dow',x))});
+  var g=$('days');g.innerHTML='';var cells=[];
+  if(st.view==='week'){var s0=addDays(st.sel,-((dow(st.sel)+6)%7));for(var i=0;i<7;i++)cells.push(addDays(s0,i));$('monthTitle').textContent=md(cells[0])+' – '+md(cells[6])}
+  else{$('monthTitle').textContent=st.y+'년 '+(st.m+1)+'월';var first=(new Date(Date.UTC(st.y,st.m,1)).getUTCDay()+6)%7,dim=new Date(Date.UTC(st.y,st.m+1,0)).getUTCDate();for(var j=0;j<first;j++)cells.push(null);for(var n=1;n<=dim;n++)cells.push(iso(st.y,st.m,n))}
+  var list=all().filter(function(o){return pass(o)&&!o.long});
+  cells.forEach(function(s){
+    if(!s){g.appendChild(el('div'));return}
+    var c=list.filter(function(o){return on(o.x,s)}).length,w=dow(s);
+    var b=el('button','day'+(s===TODAY?' today':'')+(st.range.indexOf(s)>-1?' sel':'')+(s<TODAY?' past':'')+(w===0?' sun':w===6?' sat':''),
+      '<span class="n">'+(+s.slice(8))+'</span>'+(c?'<span class="cnt">'+c+'</span>':'<span class="cnt none">-</span>'));
+    b.setAttribute('aria-label',fmt(s)+' 일정 '+c+'건');b.onclick=function(){pick([s])};g.appendChild(b);
+  });
+  $('vWeek').setAttribute('aria-pressed',st.view==='week'?'true':'false');$('vMonth').setAttribute('aria-pressed',st.view==='month'?'true':'false');
+}
+function vcard(o){
+  var x=o.x,k=o.k,v=venue(x.place),gu=guOf(x.place);
+  var free=/무료/.test(x.fee||''),feeTxt=free?'무료':(x.fee&&!/미기재|미확인/.test(x.fee)?x.fee:'');
+  var dayTag='';if(st.range.length>1){var h0=hits(o);dayTag='<span class="when">'+(h0.length>1?'토·일':'일월화수목금토'[dow(h0[0])]+'요일만')+'</span>'}
+  var map='https://map.naver.com/p/search/'+encodeURIComponent('울산 '+v);
+  function sd(s){return s.slice(2).replace(/-/g,'.')}
+  var period=o.long||span(x)>1?(x.days?x.days.map(md).join(', '):sd(x.start)+' ~ '+sd(x.end)):'';
+  var h='<div class="row"><span class="tag '+k+'">'+KIND[k]+'</span>'+(gu?'<span class="gu">'+(gu==='울주'?'울주군':gu)+'</span>':'')+dayTag+(feeTxt?'<span class="fee'+(free?'':' paid')+'">'+esc(feeTxt.length>16?feeTxt.slice(0,15)+'…':feeTxt)+'</span>':'')+'</div>'+
+    '<h3>'+esc(x.title)+'</h3>'+
+    '<div class="info"><span>시간</span><span>'+esc(shortTime(x.time)||'원문 확인')+'</span><span>장소</span><span>'+esc(v)+'</span>'+
+    (period?'<span>기간</span><span>'+esc(period)+'</span>':'')+
+    (k==='exp'&&x.ages&&x.ages.length?'<span>대상</span><span>'+esc(x.ages.join(' · '))+'</span>':'')+'</div>'+
+    (x.note?'<details class="nt"><summary>자세히</summary><div>'+esc(x.note)+'</div></details>':'')+
+    '<div class="acts">'+(k==='exp'&&x.apply?'<a class="btn" href="'+esc(x.apply)+'" target="_blank" rel="noopener">신청하기</a>':'')+
+    '<a class="btn ghost" href="'+map+'" target="_blank" rel="noopener">지도</a><a class="btn ghost" href="'+esc(x.src)+'" target="_blank" rel="noopener">원문</a></div>';
+  return el('article','item',h);
+}
+function renderDay(){
+  var r=st.range;$('dayTitle').textContent=r.length>1?'주말 '+(+r[0].slice(8))+'–'+(+r[1].slice(8))+'일':(r[0]===TODAY?'오늘 ':'')+fmt(r[0]);
+  var m=all().filter(function(o){return pass(o)&&hits(o).length});
+  var near=m.filter(function(o){return !o.long}).sort(function(a,b){return span(a.x)-span(b.x)||startKey(a.x).localeCompare(startKey(b.x))});
+  var long=m.filter(function(o){return o.long});
+  $('dayCount').textContent=near.length+'건';
+  var L=$('dayList');L.innerHTML='';
+  if(!near.length)L.appendChild(el('div','empty','조건에 맞는 일정이 없습니다.<br>다른 날짜나 지역을 골라 보세요.'));
+  near.forEach(function(o){L.appendChild(vcard(o))});
+  var o2=$('ongoing');var wasOpen=o2.firstChild&&o2.firstChild.open;o2.innerHTML='';
+  if(long.length){var d=el('details','more','<summary>오래 하는 전시·상시 체험 '+long.length+'건</summary>');d.open=!!wasOpen;var l=el('div','list');long.forEach(function(o){l.appendChild(vcard(o))});d.appendChild(l);o2.appendChild(d)}
+}
+function setView(v){st.view=v;st.y=+st.sel.slice(0,4);st.m=+st.sel.slice(5,7)-1;renderCal()}
+$('vWeek').onclick=function(){setView('week')};$('vMonth').onclick=function(){setView('month')};
+function move(n){if(st.view==='week'){pick([addDays(st.sel,7*n)])}else{st.m+=n;if(st.m<0){st.m=11;st.y--}if(st.m>11){st.m=0;st.y++}renderCal()}}
+$('prev').onclick=function(){move(-1)};$('next').onclick=function(){move(1)};
+
 function render(){renderFilters();renderCal();renderDay();renderExp()}
-$('prev').onclick=function(){st.m--;if(st.m<0){st.m=11;st.y--}renderCal()};
-$('next').onclick=function(){st.m++;if(st.m>11){st.m=0;st.y++}renderCal()};
 document.querySelectorAll('.tab').forEach(function(b){b.onclick=function(){setTab(b.dataset.t)}});
 ['tgOn','tgAm','tgPm'].forEach(function(i){$(i).onclick=function(){this.setAttribute('aria-pressed',this.getAttribute('aria-pressed')==='true'?'false':'true')}});
 var CB="?t="+Math.floor(Date.now()/120000);
