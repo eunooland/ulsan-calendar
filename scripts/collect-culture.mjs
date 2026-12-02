@@ -32,6 +32,9 @@ const txt = (s) => dec(s.replace(/<script[\s\S]*?<\/script>/g, "").replace(/<sty
 const ymd = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
 const norm = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
 
+// PC에서는 먼저 GitHub 자동 게시분을 받아와 중복 수집을 막는다
+if (!process.env.CI && !DRY) spawnSync(process.execPath, [U("./sync.mjs")], { stdio: "inherit" });
+
 const today = new Date();
 const end = new Date(today.getTime() + DAYS * 864e5);
 const S_DATE = ymd(today), E_DATE = ymd(end);

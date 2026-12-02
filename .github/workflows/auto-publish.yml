@@ -1,0 +1,56 @@
+# 공식 사이트 3곳을 하루 3번 확인해, 조건을 통과한 새 일정만 사이트에 올린다. PC가 꺼져 있어도 돈다.
+# 끄려면: GitHub 저장소 Actions 탭 > auto-publish > Disable workflow
+name: auto-publish
+on:
+  schedule:
+    - cron: "30 21,3,9 * * *" # 한국 시간 06:30, 12:30, 18:30
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: auto-publish
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      TZ: Asia/Seoul
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: 본 항목 기록 준비
+        run: mkdir -p pending && cp auto/seen.json pending/seen.json && echo "[]" > pending/pending.json
+      - name: 울산문화24
+        id: culture
+        run: node scripts/collect-culture.mjs --no-notify
+      - name: 장생포문화창고
+        if: ${{ !cancelled() }}
+        run: node scripts/collect-jangsaengpo.mjs --no-notify
+      - name: 울주 옹기마을
+        if: ${{ !cancelled() }}
+        run: node scripts/collect-onggi.mjs --no-notify
+      - name: 조건 통과 항목 게시
+        if: ${{ !cancelled() }}
+        run: node scripts/auto-publish.mjs
+      - name: 저장하고 사이트 갱신
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data auto/seen.json
+          changed=0
+          git diff --cached --quiet -- docs/data || changed=1
+          if ! git diff --cached --quiet; then
+            git commit -q -m "자동 수집·게시"
+            git pull --rebase -q
+            git push -q
+          fi
+          # 워크플로의 push는 Pages 빌드를 시작시키지 않으므로 직접 요청한다
+          if [ "$changed" = "1" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            gh api -X POST "repos/${{ github.repository }}/pages/builds" --jq .status
+          fi

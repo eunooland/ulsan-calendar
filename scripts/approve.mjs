@@ -4,10 +4,15 @@
 //       node scripts/approve.mjs --reject 103 (대기에서 삭제만)
 // 승인된 항목은 kind가 experience면 experiences.json, 아니면 events.json에 들어간다.
 import fs from "node:fs";
+import { spawnSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
 const dir = new URL("../docs/data/", import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1");
 const rd = (f) => JSON.parse(fs.readFileSync(dir + f, "utf8"));
 const pdir = new URL("../pending/", import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1");
 const wr = (f, v) => fs.writeFileSync(dir + f, JSON.stringify(v, null, 1));
+
+// GitHub 자동 게시분을 먼저 받아온 뒤에 고친다(안 그러면 올릴 때 충돌한다)
+if (spawnSync(process.execPath, [fileURLToPath(new URL("./sync.mjs", import.meta.url))], { stdio: "inherit" }).status !== 0) process.exit(1);
 
 const args = process.argv.slice(2);
 const reject = args[0] === "--reject";

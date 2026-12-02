@@ -1,0 +1,19 @@
+// PC 전용: GitHub에서 자동 게시된 내용을 받아오고, 이미 사이트에 올라간 공식 출처 항목은 승인 대기함에서 뺀다.
+// 사용: node scripts/sync.mjs
+import fs from "node:fs";
+import { spawnSync } from "node:child_process";
+import { OFFICIAL } from "./auto-select.mjs";
+
+const U = (p) => new URL(p, import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1");
+const rd = (f, d) => { try { return JSON.parse(fs.readFileSync(U(f), "utf8")); } catch { return d; } };
+
+const r = spawnSync("git", ["-C", U("../"), "pull", "--ff-only", "-q"], { encoding: "utf8", timeout: 60000 });
+if (r.status !== 0) { console.error("동기화 실패(git pull): " + (r.stderr || "").trim().slice(0, 200)); process.exit(1); }
+
+const onSite = new Set([...rd("../docs/data/events.json", []), ...rd("../docs/data/experiences.json", [])].map((x) => x.src).filter((s) => OFFICIAL.some((o) => o.test(s || ""))));
+const pending = rd("../pending/pending.json", null);
+if (pending) {
+  const left = pending.filter((x) => !onSite.has(x.src));
+  if (left.length !== pending.length) fs.writeFileSync(U("../pending/pending.json"), JSON.stringify(left, null, 1));
+  console.log(`동기화 완료 · 이미 게시돼 대기함에서 뺀 항목 ${pending.length - left.length}건`);
+}
