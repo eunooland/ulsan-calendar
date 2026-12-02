@@ -21,7 +21,7 @@ async function get(url) {
   for (let t = 0; t < 3; t++) {
     try {
       const r = await fetch(url, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(20000) });
-      if (r.ok) { await sleep(350); return await r.text(); }
+      if (r.ok) { await sleep(1200); return await r.text(); }
     } catch {}
     await sleep(1000);
   }
@@ -52,14 +52,12 @@ let nextId = Math.max(299, ...events.map((x) => x.id), ...exps.map((x) => x.id),
 // 1) 목록 수집
 const found = new Map();
 for (const k of KINDS) {
-  let page = 1, last = 1;
-  do {
-    const url = `${BASE}/webuser/exhibit/all_list.html?sch_so_show_kind=${k}&page=${page}&sch_date=so_bgn_date&sch_s_date=${S_DATE}&sch_e_date=${E_DATE}`;
+  // robots.txt 가 날짜 검색 주소(sch_date, sch_s_date, sch_e_date, sch_text)의 자동 접근을 금지하므로
+  // 분류별 목록만 차례로 읽고 기간은 여기서 거른다. 안 끝난 일정이 하나도 없는 쪽이 나오면 멈춘다.
+  for (let page = 1; page <= 20; page++) {
+    const url = `${BASE}/webuser/exhibit/all_list.html?sch_so_show_kind=${k}&page=${page}`;
     const h = await get(url);
-    if (page === 1) {
-      const m = [...h.matchAll(/[?&]page=(\d+)/g)].map((x) => +x[1]);
-      last = Math.min(Math.max(1, ...m), 25);
-    }
+    let rows = 0, live = 0;
     for (const b of h.split('<div class="img-box').slice(1)) {
       const head = h.slice(Math.max(0, h.indexOf(b) - 600), h.indexOf(b));
       const href = (head.match(/href="(\/webuser\/exhibit\/[^"?]+)/g) || []).pop();
@@ -69,11 +67,14 @@ for (const k of KINDS) {
       if (!href || !subj || !per) continue;
       const path = href.replace(/^href="/, "");
       const id = path.match(/-(\d+)$/)?.[1];
-      if (!id || found.has(id)) continue;
-      found.set(id, { id, kind: k, path, title: txt(subj[1]), start: per[1], end: per[2] || per[1], place: place ? txt(place[1]) : "" });
+      const endDate = per[2] || per[1];
+      rows++;
+      if (endDate >= S_DATE) live++;
+      if (!id || found.has(id) || endDate < S_DATE || per[1] > E_DATE) continue;
+      found.set(id, { id, kind: k, path, title: txt(subj[1]), start: per[1], end: endDate, place: place ? txt(place[1]) : "" });
     }
-    page++;
-  } while (page <= last);
+    if (!rows || !live) break;
+  }
 }
 
 // 2) 새 후보만 상세 수집
