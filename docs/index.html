@@ -165,6 +165,8 @@ nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--card
 .acts{display:flex;gap:8px;margin-top:4px}
 .acts .btn{flex:1;min-height:40px;padding:8px}
 .nt{font-size:13px;color:var(--muted)}.nt summary{cursor:pointer;font-weight:700}
+.info .dates summary{cursor:pointer;color:var(--fg);font-size:13.5px}
+.info .dates div{color:var(--muted);font-size:12.5px;padding-top:2px}
 h3.group{margin:8px 0 0;font-size:15px;font-weight:900}
 h3.group:first-child{margin-top:0}
 h3.group em{font-style:normal;color:var(--muted);font-variant-numeric:tabular-nums}
@@ -376,11 +378,13 @@ function vcard(o){
   var dayTag='';if(st.range.length>1){var h0=hits(o);dayTag='<span class="when">'+(h0.length>1?'토·일':'일월화수목금토'[dow(h0[0])]+'요일만')+'</span>'}
   var map='https://map.naver.com/p/search/'+encodeURIComponent('울산 '+v);
   function sd(s){return s.slice(2).replace(/-/g,'.')}
-  var period=o.long||span(x)>1?(x.days?x.days.map(md).join(', '):sd(x.start)+' ~ '+sd(x.end)):'';
+  var period=o.long||span(x)>1?esc(x.days?x.days.map(md).join(', '):sd(x.start)+' ~ '+sd(x.end)):'';
+  // 여러 날에 흩어진 일정은 "처음 ~ 마지막 중 N일"로 줄이고, 누르면 전체 날짜를 편다
+  if(period&&x.days&&x.days.length>3)period='<details class="dates"><summary>'+md(x.days[0])+' ~ '+md(x.days[x.days.length-1])+' 중 '+x.days.length+'일</summary><div>'+esc(x.days.map(md).join(', '))+'</div></details>';
   var h='<div class="row"><span class="tag '+k+'">'+KIND[k]+'</span>'+(gu?'<span class="gu">'+(gu==='울주'?'울주군':gu)+'</span>':'')+dayTag+(feeTxt?'<span class="fee'+(free?'':' paid')+'">'+esc(feeTxt.length>16?feeTxt.slice(0,15)+'…':feeTxt)+'</span>':'')+'</div>'+
     '<h3>'+esc(x.title)+'</h3>'+
     '<div class="info"><span>시간</span><span>'+esc(shortTime(x.time)||'원문 확인')+'</span><span>장소</span><span>'+esc(v)+'</span>'+
-    (period?'<span>기간</span><span>'+esc(period)+'</span>':'')+
+    (period?'<span>기간</span><span>'+period+'</span>':'')+
     (k==='exp'&&x.ages&&x.ages.length?'<span>대상</span><span>'+esc(x.ages.join(' · '))+'</span>':'')+'</div>'+
     (x.note?'<details class="nt"><summary>자세히</summary><div>'+esc(x.note)+'</div></details>':'')+
     '<div class="acts">'+(k==='exp'&&x.apply?'<a class="btn" href="'+esc(x.apply)+'" target="_blank" rel="noopener">신청하기</a>':'')+
