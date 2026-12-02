@@ -587,5 +587,46 @@
   "applyLabel": "온라인 예약하기",
   "deadline": "신청 ~12.31",
   "isNew": true
+ },
+ {
+  "id": 468,
+  "title": "(맞벌이가족) [울주군가족센터] 워킹맘대디 워킹가족힐링",
+  "start": "2026-12-12",
+  "end": "2026-12-12",
+  "time": "10:00 ~ 12:00",
+  "place": "울산광역시 울주군 범서읍 점촌5길 39-7 울주군가족센터",
+  "fee": "요금 미기재",
+  "src": "https://ulju.familynet.or.kr/center/lay1/program/S295T322C451/recruitReceipt/view.do?seq=289193&progNm=%EC%9B%8C%ED%82%B9%EB%A7%98%EB%8C%80%EB%94%94_%EC%9B%8C%ED%82%B9%EA%B0%80%EC%A1%B1%ED%9E%90%EB%A7%81",
+  "chk": "12.02 승인",
+  "ages": [
+   "가족전체"
+  ],
+  "ageNote": "울주군 내 맞벌이가족 10가정",
+  "apply": "https://ulju.familynet.or.kr/center/lay1/program/S295T322C451/recruitReceipt/view.do?seq=289193&progNm=%EC%9B%8C%ED%82%B9%EB%A7%98%EB%8C%80%EB%94%94_%EC%9B%8C%ED%82%B9%EA%B0%80%EC%A1%B1%ED%9E%90%EB%A7%81",
+  "applyLabel": "신청 안내 보기",
+  "deadline": "신청 12.01 10:00 ~ 12.10 12:00 · 정원 10가정, 대기 20가정",
+  "isNew": true,
+  "note": "대상: 울주군 내 맞벌이가족 10가정. 부모 가죽지갑 만들기, 자녀 요리교육. 신청 12.10(목) 12:00까지"
+ },
+ {
+  "id": 471,
+  "title": "[중구육아종합지원센터] (2020년생) 키움뜰 일일특강(키즈요리)-크리스마스 리스피자 12월 9일(수) 16:30~17:30",
+  "start": "2026-12-09",
+  "end": "2026-12-09",
+  "time": "16:30 ~ 17:30",
+  "place": "중구육아종합지원센터 2층 프로그램 놀이실",
+  "fee": "무료",
+  "src": "https://jgicare.or.kr/bbs/board.php?bo_table=parentEducation&wr_id=1847",
+  "chk": "12.02 승인",
+  "ages": [
+   "영유아",
+   "성인"
+  ],
+  "ageNote": "2020년생 유아와 양육자 12팀(보호자 1인, 형제 입장 불가)",
+  "apply": "https://jgicare.or.kr/bbs/board.php?bo_table=parentEducation&wr_id=1847",
+  "applyLabel": "신청 안내 보기",
+  "deadline": "신청 11.26 14:00 ~ 12.08, 선착순 · 홈페이지 신청(로그인 필요)",
+  "isNew": true,
+  "note": "대상: 2020년생 유아와 보호자 1인 12팀(형제 입장 불가). 준비물 앞치마, 아이 마실 물. 신청 12.8(화)까지 선착순, 홈페이지 로그인 필요"
  }
 ]
