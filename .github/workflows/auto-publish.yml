@@ -3,7 +3,7 @@
 name: auto-publish
 on:
   schedule:
-    - cron: "30 21,3,9 * * *" # 한국 시간 06:30, 12:30, 18:30
+    - cron: "47 21,3,9 * * *" # 한국 시간 06:47, 12:47, 18:47 (정각·30분은 GitHub 예약이 몰려 건너뛰는 일이 있어 바꿈)
   workflow_dispatch:
 permissions:
   contents: write
