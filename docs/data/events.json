@@ -926,5 +926,17 @@
   "chk": "12.02 승인",
   "paid": 1,
   "cat": "exhib"
+ },
+ {
+  "id": 483,
+  "cat": "event",
+  "title": "2027 간절곶 해맞이",
+  "start": "2026-12-31",
+  "end": "2027-01-01",
+  "time": "",
+  "place": "울주군 서생면 간절곶",
+  "fee": "",
+  "src": "https://www.instagram.com/p/DgcilzPxKc0/",
+  "chk": "12.03 승인"
  }
 ]
