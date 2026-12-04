@@ -695,5 +695,22 @@
   "deadline": "접수 가능(12.3 확인)",
   "isNew": true,
   "paid": 1
+ },
+ {
+  "id": -5,
+  "title": "문화가 있는 수요일 - 수요일의 문화공장",
+  "start": "2026-12-09",
+  "end": "2026-12-09",
+  "time": "18:00 ~ 21:00",
+  "place": "울산 동구 명덕6길 38 (명덕마을 복합문화광장), 명덕마을복함문화광장",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/문화가-있는-수요일-수요일의-문화공장-3829",
+  "chk": "12.04 자동 게시",
+  "ages": [],
+  "ageNote": "",
+  "apply": "https://naver.me/FEgALPz3",
+  "applyLabel": "신청·예매하기",
+  "deadline": "문의 052-234-1034",
+  "isNew": true
  }
 ]
