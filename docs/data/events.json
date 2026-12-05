@@ -952,5 +952,29 @@
   "src": "https://www.ulsanculture.kr/webuser/exhibit/창작극-부탁절대사절-3828",
   "chk": "12.04 자동 게시",
   "cat": "perf"
+ },
+ {
+  "id": -6,
+  "title": "별에서 온 루키와 울산의 신비한 4가지 보물",
+  "start": "2026-12-11",
+  "end": "2026-12-11",
+  "time": "10:30 ~ 11:30",
+  "place": "울산 중구 성안1길 101, 아트홀 마당",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/별에서-루키와-울산의-신비한-가지-3833",
+  "chk": "12.05 자동 게시",
+  "cat": "perf"
+ },
+ {
+  "id": -7,
+  "title": "<Ordinary Scenes> 이대옥 개인전",
+  "start": "2026-12-07",
+  "end": "2026-12-12",
+  "time": "11:00 ~ 18:00",
+  "place": "울산 남구 돋질로230번길 12-1, 갤러리큐",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/Ordinary-Scenes-이대옥-개인전-3834",
+  "chk": "12.05 자동 게시",
+  "cat": "exhib"
  }
 ]
