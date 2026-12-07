@@ -172,6 +172,14 @@ nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--card
 h3.group{margin:8px 0 0;font-size:15px;font-weight:900}
 h3.group:first-child{margin-top:0}
 h3.group em{font-style:normal;color:var(--muted);font-variant-numeric:tabular-nums}
+/* 검색 · 무료만 */
+.findbar{display:flex;gap:6px;align-items:stretch}
+#findQ{flex:1;min-width:0;font:inherit;font-size:16px;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px;min-height:42px}
+.findbar #guSel{min-height:42px;padding:7px 4px}
+.findbar .chip{flex:0 0 auto;border-radius:10px;padding:7px 10px;min-height:42px}
+.freenote{margin:-6px 0 0;font-size:12px;color:var(--muted)}
+mark{background:var(--warn-bg);color:inherit;border-radius:3px;box-shadow:inset 0 -2px 0 var(--warn)}
+.addr{font-size:12.5px;color:var(--muted)}
 </style>
 
 <div class="app">
@@ -196,7 +204,13 @@ h3.group em{font-style:normal;color:var(--muted);font-variant-numeric:tabular-nu
     <div class="grid" id="days"></div>
   </div>
   <div class="quickrow" id="catFilters" role="group" aria-label="종류 선택"></div>
-  <div class="dayhead"><h2 id="dayTitle"></h2><div class="dh-r"><small id="dayCount"></small><select id="guSel" aria-label="지역 선택"></select></div></div>
+  <div class="findbar" role="search">
+    <input id="findQ" type="search" placeholder="행사명·장소 검색" aria-label="행사명이나 장소 검색" autocomplete="off" enterkeyhint="search">
+    <select id="guSel" aria-label="지역 선택"></select>
+    <button class="chip" id="freeBtn" aria-pressed="false">무료만</button>
+  </div>
+  <p class="freenote" id="freeNote" hidden>요금이 '무료'로 확인된 일정만 보여 줍니다. 요금이 적혀 있지 않은 일정은 빠집니다.</p>
+  <div class="dayhead"><h2 id="dayTitle"></h2><small id="dayCount"></small></div>
   <div class="list" id="dayList"></div>
   <div id="ongoing"></div>
   <p class="sample">일정은 바뀔 수 있습니다. 방문·신청 전에 원문을 확인해 주세요.<br><a href="/about.html">소개</a> · <a href="/privacy.html">개인정보처리방침</a> · <a href="/contact.html">문의</a></p>
@@ -326,7 +340,15 @@ function setTab(t,keep){
   window.scrollTo(0,0);
 }
 /* ── 달력 v2 ── */
-st.cat='all';st.gu='전체';st.view='week';st.range=[TODAY];
+st.cat='all';st.gu='전체';st.view='week';st.range=[TODAY];st.q='';st.free=false;
+// 무료 판정: '무료'로 시작하고 일부 유료·재료비·미확인 표시가 없을 때만
+function isFree(f){f=String(f||'').trim();return f.indexOf('무료')===0&&!/유료|재료비|여부|미확인|미기재/.test(f)}
+function norm(t){return String(t||'').toLowerCase().replace(/\s+/g,'')}
+function searching(){return norm(st.q)!==''}
+function hl(t){t=String(t||'');var k=norm(st.q);if(!k)return esc(t);var n='',at=[];for(var i=0;i<t.length;i++){if(t[i].trim()==='')continue;n+=t[i].toLowerCase();at.push(i)}var p=n.indexOf(k);if(p<0)return esc(t);var a=at[p],b=at[p+k.length-1]+1;return esc(t.slice(0,a))+'<mark>'+esc(t.slice(a,b))+'</mark>'+esc(t.slice(b))}
+function placeHtml(p,v){if(!searching())return esc(v);var k=norm(st.q);if(norm(v).indexOf(k)>-1||norm(p).indexOf(k)<0)return hl(v);var full=String(p).replace(/\(지번주소\)\s*/,'').replace(/,\s*\d+\s*\([^()]*\)\s*$/,'');return esc(v)+'<div class="addr">주소: '+hl(full)+'</div>'}
+function nextDay(x){if(x.days){for(var i=0;i<x.days.length;i++)if(x.days[i]>=TODAY)return x.days[i];return ''}return x.end<TODAY?'':(x.start>TODAY?x.start:TODAY)}
+function found(noCat){var k=norm(st.q);return all().filter(function(o){return pass(o,noCat)&&nextDay(o.x)&&(norm(o.x.title).indexOf(k)>-1||norm(o.x.place).indexOf(k)>-1)})}
 var KIND={all:'전체',event:'행사',exp:'체험',exhib:'전시',perf:'공연'};
 var ORDER=['event','exp','exhib','perf'];
 var GUS=['전체','중구','남구','동구','북구','울주'];
@@ -342,22 +364,25 @@ function venue(p){p=(p||'').replace(/\(지번주소\)\s*/,'');var m=p.match(/\(\
 function shortTime(t){t=t||'';if(t.length<=34)return t;var r=t.match(/\d{1,2}:\d\d\s*~\s*\d{1,2}:\d\d/g);return r?r[0]+(r.length>1?' 외 '+(r.length-1)+'회차':''):t.slice(0,32)+'…'}
 function startKey(x){var m=(x.time||'').match(/(\d{1,2}):(\d\d)/);return m?('0'+m[1]).slice(-2)+m[2]:'9999'}
 function all(){return E.map(function(e){return {x:e,k:e.cat,long:isLong(e)}}).concat(X.map(function(e){return {x:e,k:'exp',long:always(e)}}))}
-function pass(o,noCat){return (noCat||st.cat==='all'||o.k===st.cat)&&(st.gu==='전체'||guOf(o.x.place)===st.gu)}
+function pass(o,noCat){return (noCat||st.cat==='all'||o.k===st.cat)&&(st.gu==='전체'||guOf(o.x.place)===st.gu)&&(!st.free||isFree(o.x.fee))}
 function hits(o){return st.range.filter(function(d){return on(o.x,d)})}
 function weekend(offset){var w=dow(TODAY);if(w===0&&!offset)return [TODAY];var sat=addDays(TODAY,(w===0?-1:6-w)+(offset||0)*7);return [sat,addDays(sat,1)].filter(function(d){return d>=TODAY})}
-function pick(r){st.range=r;st.sel=r[0];st.y=+r[0].slice(0,4);st.m=+r[0].slice(5,7)-1;render()}
+function pick(r){st.q='';$('findQ').value='';st.range=r;st.sel=r[0];st.y=+r[0].slice(0,4);st.m=+r[0].slice(5,7)-1;render()}
 function chip(label,pressed,fn,cls){var b=el('button','chip '+(cls||''),label);b.setAttribute('aria-pressed',pressed?'true':'false');b.onclick=fn;return b}
 function md(s){return (+s.slice(5,7))+'월 '+(+s.slice(8))+'일'}
 function renderFilters(){
   var q=$('quick');q.innerHTML='';
   [['오늘',[TODAY]],['내일',[addDays(TODAY,1)]],['이번 주말',weekend(0)],['다음 주말',weekend(1)]].forEach(function(p){
-    q.appendChild(chip(p[0],st.range.join()===p[1].join(),function(){pick(p[1])}))});
+    q.appendChild(chip(p[0],!searching()&&st.range.join()===p[1].join(),function(){pick(p[1])}))});
   var f=$('catFilters');f.innerHTML='';
-  var base=all().filter(function(o){return pass(o,true)&&!o.long&&hits(o).length});
+  var base=searching()?found(true):all().filter(function(o){return pass(o,true)&&!o.long&&hits(o).length});
   Object.keys(KIND).forEach(function(k){var n=base.filter(function(o){return k==='all'||o.k===k}).length;
     f.appendChild(chip((k==='all'?'':'<span class="dot" style="background:var(--c-'+k+')"></span>')+KIND[k]+' <em>'+n+'</em>',st.cat===k,function(){st.cat=k;render()},'cat-'+k))});
   var s=$('guSel');if(!s.options.length)GUS.forEach(function(g){var o=el('option','',g==='전체'?'울산 전체':g==='울주'?'울주군':g);o.value=g;s.appendChild(o)});
   s.value=st.gu;s.onchange=function(){st.gu=s.value;render()};
+  var fb=$('freeBtn');fb.setAttribute('aria-pressed',st.free?'true':'false');fb.onclick=function(){st.free=!st.free;render()};
+  $('freeNote').hidden=!st.free;
+  if($('findQ').value!==st.q)$('findQ').value=st.q;
 }
 function renderCal(){
   var d=$('dows');d.innerHTML='';'월화수목금토일'.split('').forEach(function(x){d.appendChild(el('div','dow',x))});
@@ -376,17 +401,18 @@ function renderCal(){
 }
 function vcard(o){
   var x=o.x,k=o.k,v=venue(x.place),gu=guOf(x.place);
-  var free=/무료/.test(x.fee||''),feeTxt=free?'무료':(x.fee&&!/미기재|미확인/.test(x.fee)?x.fee:'');
-  var dayTag='';if(st.range.length>1){var h0=hits(o);dayTag='<span class="when">'+(h0.length>1?'토·일':'일월화수목금토'[dow(h0[0])]+'요일만')+'</span>'}
+  var free=isFree(x.fee),feeTxt=free?'무료':(x.fee&&!/미기재|미확인/.test(x.fee)?x.fee:'');
+  var dayTag='';if(!searching()&&st.range.length>1){var h0=hits(o);dayTag='<span class="when">'+(h0.length>1?'토·일':'일월화수목금토'[dow(h0[0])]+'요일만')+'</span>'}
   var map='https://map.naver.com/p/search/'+encodeURIComponent('울산 '+v);
   function sd(s){return s.slice(2).replace(/-/g,'.')}
   var period=o.long||span(x)>1?esc(x.days?x.days.map(md).join(', '):sd(x.start)+' ~ '+sd(x.end)):'';
   // 여러 날에 흩어진 일정은 "처음 ~ 마지막 중 N일"로 줄이고, 누르면 전체 날짜를 편다
   if(period&&x.days&&x.days.length>3)period='<details class="dates"><summary>'+md(x.days[0])+' ~ '+md(x.days[x.days.length-1])+' 중 '+x.days.length+'일</summary><div>'+esc(x.days.map(md).join(', '))+'</div></details>';
+  var plabel='기간';if(searching()&&!period){period=fmt(firstOf(x));plabel='날짜'}
   var h='<div class="row"><span class="tag '+k+'">'+KIND[k]+'</span>'+(gu?'<span class="gu">'+(gu==='울주'?'울주군':gu)+'</span>':'')+dayTag+(feeTxt?'<span class="fee'+(free?'':' paid')+'">'+esc(feeTxt.length>16?feeTxt.slice(0,15)+'…':feeTxt)+'</span>':'')+'</div>'+
-    '<h3>'+esc(x.title)+'</h3>'+
-    '<div class="info"><span>시간</span><span>'+esc(shortTime(x.time)||'원문 확인')+'</span><span>장소</span><span>'+esc(v)+'</span>'+
-    (period?'<span>기간</span><span>'+period+'</span>':'')+
+    '<h3>'+hl(x.title)+'</h3>'+
+    '<div class="info"><span>시간</span><span>'+esc(shortTime(x.time)||'원문 확인')+'</span><span>장소</span><span>'+placeHtml(x.place,v)+'</span>'+
+    (period?'<span>'+plabel+'</span><span>'+period+'</span>':'')+
     (k==='exp'&&x.ages&&x.ages.length?'<span>대상</span><span>'+esc(x.ages.join(' · '))+'</span>':'')+'</div>'+
     (x.note?'<details class="nt"><summary>자세히</summary><div>'+esc(x.note)+'</div></details>':'')+
     '<div class="acts">'+(k==='exp'&&x.apply?'<a class="btn" href="'+esc(x.apply)+'" target="_blank" rel="noopener">신청하기</a>':'')+
@@ -394,13 +420,22 @@ function vcard(o){
   return el('article','item',h);
 }
 function renderDay(){
+  if(searching()){
+    // 검색 중에는 고른 날짜와 상관없이 오늘 이후 일정을 가까운 날짜부터 보여 준다
+    var res=found(false).sort(function(a,b){return (a.long?1:0)-(b.long?1:0)||nextDay(a.x).localeCompare(nextDay(b.x))||ORDER.indexOf(a.k)-ORDER.indexOf(b.k)});
+    $('dayTitle').textContent='검색 결과';$('dayCount').textContent=res.length+'건 · 오늘 이후';
+    var box=$('dayList');box.innerHTML='';$('ongoing').innerHTML='';
+    if(!res.length)box.appendChild(el('div','empty','찾는 일정이 없습니다.<br>다른 단어나 지역으로 찾아 보세요.'));
+    res.forEach(function(o){box.appendChild(vcard(o))});
+    return;
+  }
   var r=st.range;$('dayTitle').textContent=r.length>1?'주말 '+(+r[0].slice(8))+'–'+(+r[1].slice(8))+'일':(r[0]===TODAY?'오늘 ':'')+fmt(r[0]);
   var m=all().filter(function(o){return pass(o)&&hits(o).length});
   // 목록 순서: 행사 → 체험 → 전시 → 공연. 같은 종류 안에서는 짧게 하는 것, 이른 시간부터.
   function order(a,b){return ORDER.indexOf(a.k)-ORDER.indexOf(b.k)||span(a.x)-span(b.x)||startKey(a.x).localeCompare(startKey(b.x))}
   var near=m.filter(function(o){return !o.long}).sort(order);
   var long=m.filter(function(o){return o.long}).sort(order);
-  $('dayCount').textContent=near.length+'건';
+  $('dayCount').textContent=near.length+'건'+(long.length?' · 장기·상시 '+long.length+'건':'');
   var L=$('dayList');L.innerHTML='';
   if(!near.length)L.appendChild(el('div','empty','조건에 맞는 일정이 없습니다.<br>다른 날짜나 지역을 골라 보세요.'));
   function fill(box,list){var last='';list.forEach(function(o){
@@ -416,6 +451,7 @@ function move(n){if(st.view==='week'){pick([addDays(st.sel,7*n)])}else{st.m+=n;i
 $('prev').onclick=function(){move(-1)};$('next').onclick=function(){move(1)};
 
 function render(){renderFilters();renderCal();renderDay();renderExp()}
+$('findQ').oninput=function(){st.q=this.value;renderFilters();renderCal();renderDay()};
 document.querySelectorAll('.tab').forEach(function(b){b.onclick=function(){setTab(b.dataset.t)}});
 ['tgOn','tgAm','tgPm'].forEach(function(i){$(i).onclick=function(){this.setAttribute('aria-pressed',this.getAttribute('aria-pressed')==='true'?'false':'true')}});
 var CB="?t="+Math.floor(Date.now()/120000);
@@ -433,7 +469,7 @@ var KEEP='ulside-keep',lastCheck=0;
 function sig(doc){var a=doc.getElementById('app-css'),b=doc.getElementById('app-js');if(!a||!b)return '';var s=a.textContent+b.textContent,n=5381;for(var i=0;i<s.length;i++)n=(n*33^s.charCodeAt(i))>>>0;return n.toString(36)}
 var MYSIG=sig(document);
 function nowDay(){var d=new Date();return iso(d.getFullYear(),d.getMonth(),d.getDate())}
-function saveState(){try{sessionStorage.setItem(KEEP,JSON.stringify({day:TODAY,range:st.range,sel:st.sel,y:st.y,m:st.m,cat:st.cat,gu:st.gu,view:st.view,age:st.age,tab:st.tab,expDate:st.expDate,top:window.scrollY}))}catch(e){}}
+function saveState(){try{sessionStorage.setItem(KEEP,JSON.stringify({day:TODAY,range:st.range,sel:st.sel,y:st.y,m:st.m,cat:st.cat,gu:st.gu,view:st.view,q:st.q,free:st.free,age:st.age,tab:st.tab,expDate:st.expDate,top:window.scrollY}))}catch(e){}}
 function takeState(){try{var s=JSON.parse(sessionStorage.getItem(KEEP));sessionStorage.removeItem(KEEP);return s&&s.day===TODAY?s:null}catch(e){return null}}
 function checkPage(){
   return fetch(location.pathname+'?check='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){
@@ -462,7 +498,7 @@ document.addEventListener('visibilitychange',function(){if(document.visibilitySt
 window.addEventListener('pageshow',function(e){if(e.persisted)refresh()});
 loadData().then(function(){
   var s=takeState();
-  if(s){['range','sel','y','m','cat','gu','view','age','expDate'].forEach(function(k){if(s[k]!==undefined)st[k]=s[k]})}
+  if(s){['range','sel','y','m','cat','gu','view','q','free','age','expDate'].forEach(function(k){if(s[k]!==undefined)st[k]=s[k]})}
   else{
     // 주소에 ?date=2026-12-05,2026-12-06 처럼 날짜가 있으면 그 날(최대 2일)을 고른 상태로 연다
     var q=(new URLSearchParams(location.search).get('date')||'').split(',').filter(function(d){return /^\d{4}-\d{2}-\d{2}$/.test(d)&&!isNaN(new Date(d+'T00:00:00Z'))}).slice(0,2);
