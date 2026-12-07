@@ -988,5 +988,18 @@
   "src": "https://www.ulsanculture.kr/webuser/exhibit/창작스튜디오-레지던시-결과보고전-남회귀선-zip-3836",
   "chk": "12.06 자동 게시",
   "cat": "exhib"
+ },
+ {
+  "id": -9,
+  "title": "연극 사랑해엄마-울산공연",
+  "start": "2026-12-19",
+  "end": "2026-12-20",
+  "time": "18:00 ~ 20:00",
+  "place": "울산광역시 남구 번영로 200, 대공연장",
+  "fee": "유료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/연극-사랑해엄마-울산공연-3827",
+  "chk": "12.07 자동 게시",
+  "paid": 1,
+  "cat": "perf"
  }
 ]
