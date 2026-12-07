@@ -43,4 +43,7 @@ const left = pending.filter((p) => !take.includes(p));
 fs.writeFileSync(pdir + "pending.json", JSON.stringify(left, null, 1));
 wr("events.json", events);
 wr("experiences.json", exps);
+// 주간 일정 페이지도 같은 데이터로 다시 만든다(docs/week.html도 함께 커밋)
+const here = (p) => fileURLToPath(new URL(p, import.meta.url));
+spawnSync(process.execPath, [here("./build-week.mjs"), here("../docs/week.html")], { stdio: "inherit" });
 console.log("대기 남음:", left.length);

@@ -14,3 +14,5 @@ for (const f of ["events.json", "experiences.json"]) {
   for (const x of list) if (ids.includes(x.id)) console.log("내림:", x.id, x.title);
   fs.writeFileSync(U("../docs/data/" + f), JSON.stringify(left, null, 1));
 }
+// 주간 일정 페이지도 같은 데이터로 다시 만든다(docs/week.html도 함께 커밋)
+spawnSync(process.execPath, [U("./build-week.mjs"), U("../docs/week.html")], { stdio: "inherit" });

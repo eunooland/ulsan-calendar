@@ -35,6 +35,9 @@ jobs:
       - name: 조건 통과 항목 게시
         if: ${{ !cancelled() }}
         run: node scripts/auto-publish.mjs
+      - name: 주간 일정 페이지 만들기
+        if: ${{ !cancelled() }}
+        run: node scripts/build-week.mjs docs/week.html
       - name: 저장하고 사이트 갱신
         if: ${{ !cancelled() }}
         env:
@@ -42,9 +45,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data auto/seen.json
+          git add docs/data docs/week.html auto/seen.json
           changed=0
-          git diff --cached --quiet -- docs/data || changed=1
+          git diff --cached --quiet -- docs/data docs/week.html || changed=1
           if ! git diff --cached --quiet; then
             git commit -q -m "자동 수집·게시"
             git pull --rebase -q
