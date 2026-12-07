@@ -712,5 +712,75 @@
   "applyLabel": "신청·예매하기",
   "deadline": "문의 052-234-1034",
   "isNew": true
+ },
+ {
+  "id": 437,
+  "title": "제109회 어린이 1일 박물관학교 〈포근한 양의 해를 맞이해요〉 (십이지 시계 만들기)",
+  "start": "2026-12-12",
+  "end": "2026-12-12",
+  "time": "오전 10:00~12:30 / 오후 14:00~16:30",
+  "place": "울산박물관 2층 체험실",
+  "fee": "무료",
+  "ages": [
+   "초등저학년",
+   "초등고학년"
+  ],
+  "ageNote": "초등학생 / 회당 25명(총 50명), 오전·오후 중 한 타임만",
+  "apply": "https://ulsan.go.kr/y/yes/main.do",
+  "applyLabel": "온라인 신청(울산모아 선착순)",
+  "deadline": "12.2(수) 10:00 ~ 12.9(수) 17:00 선착순. 어린이 본인 아이디로 신청",
+  "isNew": true,
+  "src": "https://www.instagram.com/p/DgJ22yFo2ON/",
+  "chk": "12.07 승인"
+ },
+ {
+  "id": 474,
+  "title": "[울산과학관] 2026년 12월 2주차 해설이 있는 과학관 여행",
+  "start": "2026-12-12",
+  "end": "2026-12-13",
+  "days": [
+   "2026-12-12",
+   "2026-12-13"
+  ],
+  "time": "10:15 · 13:50 · 15:20 시작",
+  "place": "울산과학관",
+  "fee": "무료",
+  "note": "가족 단위 참여, 선착순 예약",
+  "src": "https://use.go.kr/booking/user/reservation/Tour/BD_selectReservationMng.do?q_rsvtRegSn=4912",
+  "chk": "12.07 승인",
+  "ages": [
+   "가족전체"
+  ],
+  "ageNote": "",
+  "apply": "https://use.go.kr/booking/user/reservation/Tour/BD_selectReservationMng.do?q_rsvtRegSn=4912",
+  "applyLabel": "신청 안내 보기",
+  "deadline": "신청 ~12.11",
+  "isNew": true
+ },
+ {
+  "id": 488,
+  "title": "울산시립미술관 전시 연계 어린이 교육 〈빛이 머무는 작은 미술관〉",
+  "days": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-19",
+   "2026-12-20"
+  ],
+  "time": "10:30~12:00 / 12:30~14:00",
+  "place": "울산시립미술관 1전시실, 3교육실",
+  "fee": "미확인",
+  "src": "https://www.instagram.com/p/DghK_19y9Ki/",
+  "chk": "12.07 승인",
+  "ages": [
+   "초등저학년",
+   "초등고학년"
+  ],
+  "ageNote": "초등학생, 회당 15명",
+  "apply": "https://ulsan.go.kr/y/yes/main.do",
+  "applyLabel": "울산모아 온라인 신청",
+  "deadline": "신청 12.7(월) 10:00 ~ 12.11(금) 17:00, 선착순(전화 접수 불가)",
+  "isNew": true,
+  "start": "2026-12-12",
+  "end": "2026-12-20"
  }
 ]
