@@ -2,8 +2,10 @@
   "title": "해운대 베이몬드 호텔 x 은우랜드 초특가 공동구매",
   "open": "2026-12-10T10:00:00+09:00",
   "until": "2026-12-30",
-  "url": "",
-  "openLinks": [],
+  "url": "https://docs.google.com/forms/d/e/1FAIpQLSdGqYRAU7d71prqAXoCntheu6W-UOitNkYNwvW-JayplA80Zw/viewform",
+  "openLinks": [
+    {"label": "CS 문의", "url": "https://open.kakao.com/o/g2lUxn0i"}
+  ],
   "links": [
     {"label": "예고영상 보기", "url": "https://www.instagram.com/p/DgrRebzNOst/"},
     {"label": "공구알림방 입장", "url": "https://open.kakao.com/o/p401A3bi"}
