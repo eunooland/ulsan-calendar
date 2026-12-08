@@ -266,16 +266,16 @@ mark{background:#ffe9a8;color:inherit;border-radius:3px}
         <small>ULSAN WEEKEND CALENDAR</small>
       </div>
       <div class="tiles">
-        <button class="tile" data-t="cal"><img src="art/calendar.webp" alt=""><b>일정 보기</b><small>CALENDAR</small></button>
+        <button class="tile" data-t="cal"><img src="art/calendar.webp?v=2" alt=""><b>일정 보기</b><small>CALENDAR</small></button>
         <button class="tile" data-t="exp"><img src="art/craft.webp" alt=""><b>체험 신청</b><small>CLASS</small></button>
-        <button class="tile" data-t="week"><img src="art/flag.webp" alt=""><b>주말 추천</b><small>WEEKEND</small></button>
+        <button class="tile" data-t="week"><img src="art/flag.webp?v=2" alt=""><b>주말 추천</b><small>WEEKEND</small></button>
       </div>
       <div id="promoSlot"></div>
-      <button class="ban check" data-t="exp"><span><b>곧 마감되는 체험</b><small id="soonSub">마감이 가까운 순서로 모았어요</small></span><img src="art/gift.webp" alt="" style="height:70px"></button>
+      <button class="ban check" data-t="exp"><span><b>곧 마감되는 체험</b><small id="soonSub">마감이 가까운 순서로 모았어요</small></span><img src="art/gift.webp?v=2" alt="" style="height:70px"></button>
       <a class="ban sky" href="week.html"><span><b>이번 주 일정<br>한눈에 보기</b><small>7일치를 한 장에 ›</small></span><img src="art/trip.webp" alt=""></a>
       <div class="sec"><h3>오늘의 일정</h3><button data-t="cal" id="todayAll">전체 보기 ›</button></div>
       <div class="card" id="todayList"></div>
-      <img class="mark" src="art/flag.webp" alt="">
+      <img class="mark" src="art/flag.webp?v=2" alt="">
     </section>
 
     <section id="v-cal" hidden>
@@ -391,7 +391,7 @@ function groups(items,left,key){
     return '<div class="group" style="--c:var(--'+k[0]+')"><h3><i></i>'+k[1]+' <small>'+l.length+'</small></h3><div class="card">'+l.map(function(x){return row(x,left(x))}).join('')+'</div></div>';
   }).join('');
 }
-function empty(msg){return '<div class="empty"><img src="art/gift.webp" alt=""><p>'+msg+'</p></div>'}
+function empty(msg){return '<div class="empty"><img src="art/gift.webp?v=2" alt=""><p>'+msg+'</p></div>'}
 function dayItems(){return ALL.filter(function(x){return pass(x)&&st.days.some(function(d){return on(x,d)})})}
 
 function renderHead(){
@@ -454,7 +454,7 @@ function renderExp(){
 function weekend(){var w=dow(TODAY),sat=addDays(TODAY,w===0?-1:6-w);return [sat,addDays(sat,1)].filter(function(d){return d>=TODAY})}
 function renderWeek(){
   var days=weekend(),l=ALL.filter(function(x){return pass(x)&&!isLong(x)&&(x.kind==='event'||x.kind==='exp')&&days.some(function(d){return on(x,d)})&&!(x.kind==='exp'&&closed(x))});
-  $('v-week').innerHTML='<a class="hero" href="/weekend.html"><img src="art/flag.webp" alt=""><span><b>이번 주말 추천</b><small>은우랜드가 고른 곳 보러 가기 ›</small></span></a>'
+  $('v-week').innerHTML='<a class="hero" href="/weekend.html"><img src="art/flag.webp?v=2" alt=""><span><b>이번 주말 추천</b><small>은우랜드가 고른 곳 보러 가기 ›</small></span></a>'
     +(groups(l,function(x){var d=days.filter(function(d){return on(x,d)});return d.length>1?'토·일':WD[dow(d[0])]+'<small>'+((times(x)||{}).t||'')+'</small>'})||empty('주말 행사·체험이 아직 없어요'));
 }
 function renderHome(){
