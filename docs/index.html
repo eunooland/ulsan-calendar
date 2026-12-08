@@ -231,9 +231,9 @@ mark{background:#ffe9a8;color:inherit;border-radius:3px}
 .opt-note{font-size:12px;color:var(--sub);margin:-10px 0 6px}
 .promo{display:block;padding:13px 14px}
 .promo-head{display:flex;align-items:center;gap:12px}
-.promo-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin-top:10px}
-.promo-links a{height:40px;display:grid;place-items:center;border-radius:10px;font-size:13px;font-weight:700;color:var(--on-brand);box-shadow:inset 0 0 0 1px rgba(255,249,234,.6)}
-.promo-links a.main{grid-column:1/-1;height:44px;background:var(--on-brand);color:var(--red);box-shadow:none}
+.promo-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.promo-links a{flex:1 1 130px;height:40px;display:grid;place-items:center;border-radius:10px;font-size:13px;font-weight:700;color:var(--on-brand);box-shadow:inset 0 0 0 1px rgba(255,249,234,.6)}
+.promo-links a.main{flex-basis:100%;height:44px;background:var(--on-brand);color:var(--red);box-shadow:none}
 .promo-links a:focus-visible{outline-color:var(--on-brand)}
 .when small{white-space:nowrap}
 </style>
@@ -520,14 +520,16 @@ function loadPromo(){
   fetch('data/promo.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(p){
     var ok=function(u){return /^https:\/\//.test(u||'')};
     var at=p&&p.open?Date.parse(p.open):NaN,before=Date.now()<at,apply=!before&&!!p&&ok(p.url);
-    var links=(p&&p.links||[]).filter(function(l){return l&&l.label&&ok(l.url)});
+    /* links는 바로, openLinks(CS 채팅방 등)와 url(신청 링크)은 open 시각부터 보인다 */
+    var links=(p&&p.links||[]).concat(!before&&p&&p.openLinks||[]).filter(function(l){return l&&l.label&&ok(l.url)});
     var k=new Date(Date.now()+324e5).toISOString().slice(0,10),show=!!p&&!!p.title&&!(p.until&&k>p.until)&&(before||apply||links.length>0);
     $('promo').hidden=!show;if(!show)return;
     /* 화면을 켜 둔 채 오픈 시각이 되면 다시 그린다 */
     clearTimeout(window.promoTimer);if(before&&at-Date.now()<864e6)window.promoTimer=setTimeout(loadPromo,at-Date.now()+500);
     var o=new Date(at+324e5),day=isNaN(at)?'':(o.getUTCMonth()+1)+'월 '+o.getUTCDate()+'일('+WD[o.getUTCDay()]+') '+o.getUTCHours()+'시';
     $('promoTitle').textContent=p.title;
-    $('promoSub').textContent=before?day+' 오픈 예정':apply?'지금 오픈 중':day?day+' 오픈':'';
+    var u=new Date((p.until||'')+'T00:00:00Z'),end=isNaN(u)?'':' · '+(u.getUTCMonth()+1)+'월 '+u.getUTCDate()+'일('+WD[u.getUTCDay()]+')까지';
+    $('promoSub').textContent=before?day+' 오픈 예정':apply?'지금 오픈 중'+end:day?day+' 오픈':'';
     var a=function(l,cls){return '<a'+cls+' href="'+esc(l.url)+'" target="_blank" rel="sponsored noopener">'+esc(l.label)+'</a>'};
     $('promoLinks').innerHTML=(apply?a({url:p.url,label:'공구 신청하기'},' class="main"'):'')+links.map(function(l){return a(l,'')}).join('');
   }).catch(function(){});
