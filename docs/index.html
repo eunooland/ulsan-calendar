@@ -581,6 +581,8 @@ loadData().then(function(){
     /* 주소에 ?date=2026-12-05,2026-12-06 처럼 날짜가 있으면 그 날(최대 2일)을 고른 상태로 달력을 연다 */
     var q=(new URLSearchParams(location.search).get('date')||'').split(',').filter(function(d){return /^\d{4}-\d{2}-\d{2}$/.test(d)&&!isNaN(Date.parse(d))}).slice(0,2);
     if(q.length){st.days=q;st.ym=q[0].slice(0,7);tab='cal'}
+    /* ?tab=cal|exp|week 로 들어오면 그 탭을 연다 */
+    var t=new URLSearchParams(location.search).get('tab');if(['cal','exp','week'].indexOf(t)>-1)tab=t;
   }
   render();
   if(tab&&tab!=='home'){go(tab);renderStrip();if(o)window.scrollTo(0,o.top||0)}

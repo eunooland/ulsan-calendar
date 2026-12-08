@@ -134,7 +134,7 @@ const html = `<!doctype html>
 <meta property="og:url" content="${URL_SELF}">
 <meta property="og:image" content="${BASE}/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="/style.css">
 <style>
 .jump{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
@@ -158,7 +158,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
 gtag('js',new Date());gtag('config','G-G9MQWPMYTC');
 </script>
 </head>
-<body>
+<body class="p-week">
 <header><div class="wrap"><h1>이번 주 울산 일정</h1><p><a href="/">울사이드 캘린더</a> · ${day(today)}~${day(last)}</p></div></header>
 <main class="wrap">
   <p>${period}에 울산에서 열리는 ${counts}을 모았습니다.${long.length ? ` 장기·상시 ${long.length}건은 맨 아래에 있습니다.` : ''}</p>
@@ -171,6 +171,7 @@ ${long.length ? `\n  <h2 id="long">장기·상시 ${long.length}건</h2>\n  <ul 
   <a class="btn" href="/ulsan-calendar/">달력에서 날짜별로 보기</a>
   <footer><a href="/">첫 화면</a><a href="/weekend.html">이번 주말 추천</a><a href="/about.html">소개</a><a href="/privacy.html">개인정보처리방침</a><a href="/contact.html">문의</a><a href="https://www.instagram.com/eunoo_land/" rel="noopener">인스타그램 @eunoo_land</a></footer>
 </main>
+<nav class="tabs" aria-label="주요 메뉴"><div><a href="/ulsan-calendar/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.2c3-2.6 5.5-4.8 8-7.2 2.6 2.5 5 4.6 8 7.1M6 10v9.5c4 .6 8 .6 12 0V10M10 19.8v-5h4v5"/></svg>홈</a><a href="/ulsan-calendar/?tab=cal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="4"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14.5h.01M12 14.5h.01M16 14.5h.01"/></svg>일정</a><a href="/ulsan-calendar/?tab=exp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 4.5l5 5-8 8-5-5zM6.5 12.5c-3 1-1.5 4.5-3.5 7 3.5.5 7.5 0 8.5-2"/></svg>체험</a><a href="/weekend.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.2 4.2 0 0112 7.3 4.2 4.2 0 0119.5 10c0 5.6-7.5 10-7.5 10z"/></svg>주말</a></div></nav>
 </body>
 </html>
 `;
