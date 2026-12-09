@@ -1037,5 +1037,29 @@
   "src": "https://www.ulsanculture.kr/webuser/exhibit/th-조원채-개인전-After-3843",
   "chk": "12.09 자동 게시",
   "cat": "exhib"
+ },
+ {
+  "id": -13,
+  "title": "국악뮤지컬 농자천하지대본",
+  "start": "2026-12-09",
+  "end": "2026-12-09",
+  "time": "12:00 ~ 13:00",
+  "place": "울산 동구 방어진순환도로 543 (화진초등학교), 체육관",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/국악뮤지컬-농자천하지대본-3844",
+  "chk": "12.09 자동 게시",
+  "cat": "perf"
+ },
+ {
+  "id": -14,
+  "title": "0.1젊은예술가회 단체전 [ Born to Die ]",
+  "start": "2026-12-07",
+  "end": "2026-12-27",
+  "time": "10:00 ~ 18:00",
+  "place": "울산 남구 왕생로168번길 3, 2층 (이노아트갤러리)",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/젊은예술가회-단체전-Born-to-Die-3845",
+  "chk": "12.09 자동 게시",
+  "cat": "exhib"
  }
 ]
