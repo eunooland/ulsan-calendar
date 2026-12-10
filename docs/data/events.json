@@ -1061,5 +1061,29 @@
   "src": "https://www.ulsanculture.kr/webuser/exhibit/젊은예술가회-단체전-Born-to-Die-3845",
   "chk": "12.09 자동 게시",
   "cat": "exhib"
+ },
+ {
+  "id": -16,
+  "title": "중구생활문화센터 \"흙 한줌에 담은 그때 그 시절\"",
+  "start": "2026-12-08",
+  "end": "2026-12-20",
+  "time": "10:00 ~ 21:00",
+  "place": "울산 중구 중앙길 161, 중구생활문화센터",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/중구생활문화센터-한줌에-담은-그때-시절-3849",
+  "chk": "12.10 자동 게시",
+  "cat": "exhib"
+ },
+ {
+  "id": -17,
+  "title": "2026 제3회장애인과 함께하는 송년우정패션쇼",
+  "start": "2026-12-23",
+  "end": "2026-12-23",
+  "time": "18:00 ~ 19:30",
+  "place": "울산 울주군 청량읍 군청로 1 (울주군청), 울주군청",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/회장애인과-함께하는-송년우정패션쇼-3850",
+  "chk": "12.10 자동 게시",
+  "cat": "event"
  }
 ]
