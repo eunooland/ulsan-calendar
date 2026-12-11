@@ -801,5 +801,63 @@
   "applyLabel": "신청·예매하기",
   "deadline": "문의 052-229-4794",
   "isNew": true
+ },
+ {
+  "id": -25,
+  "title": "[울산옹기박물관] 크리스마스 특별프로그램 <반짝반짝 리스 DIY>",
+  "start": "2026-12-25",
+  "end": "2026-12-26",
+  "time": "금·토요일 1회 10:00 ~ 11:00 / 2회 14:00 ~ 15:00",
+  "place": "울산옹기박물관 2층 교육실",
+  "fee": "6,000원 / 1명 (온라인 예약 후 계좌이체)",
+  "src": "https://www.ulju.ulsan.kr/onggi/reservation/reservationView.do?searchCode1=onggi_museum&searchCode2=education&lecIdx=214&pageIndex=1",
+  "chk": "12.11 자동 게시",
+  "ages": [
+   "영유아",
+   "초등저학년",
+   "초등고학년",
+   "성인",
+   "가족전체"
+  ],
+  "ageNote": "전연령 단, 미취학 아동은 반드시 부모님과 동반신청해주세요. (미취학 아동 단독 신청 시 예약이 취소됩니다.",
+  "apply": "https://www.ulju.ulsan.kr/onggi/reservation/reservationView.do?searchCode1=onggi_museum&searchCode2=education&lecIdx=214&pageIndex=1",
+  "applyLabel": "온라인 예약하기",
+  "deadline": "신청 ~12.24",
+  "isNew": true,
+  "paid": 1
+ },
+ {
+  "id": -26,
+  "title": "2026년 울주민속박물관 신년맞이 체험 프로그램",
+  "start": "2026-12-26",
+  "end": "2026-12-27",
+  "time": "일·토요일 1회 10:00 ~ 11:00 / 2회 13:00 ~ 14:00 / 3회 14:00 ~ 15:00 / 4회 15:00 ~ 16:00 / 5회 16:00 ~ 17:00",
+  "place": "울주민속박물관 1층 북카페",
+  "fee": "무료",
+  "src": "https://www.ulju.ulsan.kr/onggi/reservation/reservationView.do?searchCode1=folklore_museum&searchCode2=education&lecIdx=217&pageIndex=1",
+  "chk": "12.11 자동 게시",
+  "ages": [],
+  "ageNote": "개인 및 단체",
+  "apply": "https://www.ulju.ulsan.kr/onggi/reservation/reservationView.do?searchCode1=folklore_museum&searchCode2=education&lecIdx=217&pageIndex=1",
+  "applyLabel": "온라인 예약하기",
+  "deadline": "신청 ~12.27",
+  "isNew": true
+ },
+ {
+  "id": -27,
+  "title": "2026년 울주민속박물관 크리스마스 체험프로그램",
+  "start": "2026-12-25",
+  "end": "2026-12-25",
+  "time": "금요일 1회 10:00 ~ 11:00 / 2회 13:00 ~ 14:00 / 3회 14:00 ~ 15:00",
+  "place": "울주민속박물관 1층 북카페",
+  "fee": "무료",
+  "src": "https://www.ulju.ulsan.kr/onggi/reservation/reservationView.do?searchCode1=folklore_museum&searchCode2=education&lecIdx=216&pageIndex=1",
+  "chk": "12.11 자동 게시",
+  "ages": [],
+  "ageNote": "개인 및 단체",
+  "apply": "https://www.ulju.ulsan.kr/onggi/reservation/reservationView.do?searchCode1=folklore_museum&searchCode2=education&lecIdx=216&pageIndex=1",
+  "applyLabel": "온라인 예약하기",
+  "deadline": "신청 ~12.25",
+  "isNew": true
  }
 ]

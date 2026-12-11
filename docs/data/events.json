@@ -1122,5 +1122,53 @@
   "src": "https://www.ulsanculture.kr/webuser/exhibit/울주-공공미술-프로젝트-관계-3853",
   "chk": "12.11 자동 게시",
   "cat": "exhib"
+ },
+ {
+  "id": -21,
+  "title": "제16회 국악연주단 민들레 정기공연 “울산얼씨Goo~~d !! “",
+  "start": "2026-12-21",
+  "end": "2026-12-21",
+  "time": "19:30 ~ 20:20",
+  "place": "울산 중구 성안1길 101, 아트홀마당",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/국악연주단-민들레-정기공연-울산얼씨Goo-3857",
+  "chk": "12.11 자동 게시",
+  "cat": "perf"
+ },
+ {
+  "id": -22,
+  "title": "동화지향적 초대전《레이어 유(Layer U)》",
+  "start": "2026-12-05",
+  "end": "2027-01-03",
+  "time": "10:00 ~ 17:00",
+  "place": "울산 남구 남부순환도로 111 (울산광역시교육연구정보원, 울산과학관), 울산과학관",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/동화지향적-초대전-레이어-Layer-3859",
+  "chk": "12.11 자동 게시",
+  "cat": "exhib"
+ },
+ {
+  "id": -23,
+  "title": "Still Working",
+  "start": "2026-12-13",
+  "end": "2026-12-19",
+  "time": "11:00 ~ 18:00",
+  "place": "울산 남구 돋질로230번길 12-1, 갤러리큐",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/Still-Working-3858",
+  "chk": "12.11 자동 게시",
+  "cat": "exhib"
+ },
+ {
+  "id": -24,
+  "title": "≪파토스 포르멜 : 볼라드와 펜스≫",
+  "start": "2026-12-22",
+  "end": "2026-12-27",
+  "time": "10:00 ~ 18:00",
+  "place": "울산 남구 장생포고래로 131 (장생포민원실), 창작스튜디오 장생포고래로 131",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/파토스-포르멜-볼라드와-펜스-3846",
+  "chk": "12.11 자동 게시",
+  "cat": "exhib"
  }
 ]
