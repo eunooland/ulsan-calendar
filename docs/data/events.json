@@ -1182,5 +1182,34 @@
   "src": "https://www.ulsanculture.kr/webuser/exhibit/울산윈드오케스트라-찾아가는-예술단-3863",
   "chk": "12.13 자동 게시",
   "cat": "perf"
+ },
+ {
+  "id": 491,
+  "cat": "exhib",
+  "title": "윤윤상 개인전 〈남회귀선.zip〉 (울산창작스튜디오 131 레지던시 결과보고전)",
+  "start": "2026-12-04",
+  "end": "2026-12-18",
+  "time": "미확인",
+  "place": "창작스튜디오 131 (장생포 고래로 131 작은미술관)",
+  "fee": "미확인",
+  "src": "https://www.instagram.com/p/DghFtkyGBd8/",
+  "chk": "12.13 승인"
+ },
+ {
+  "id": 494,
+  "cat": "perf",
+  "title": "슬도아트 연말 공연",
+  "days": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-19",
+   "2026-12-20"
+  ],
+  "time": "13:30~16:00",
+  "place": "슬도아트",
+  "fee": "미확인",
+  "src": "https://www.instagram.com/p/Dgg56WIEuhx/",
+  "chk": "12.13 승인",
+  "note": "현장 참여"
  }
 ]

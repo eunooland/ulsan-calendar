@@ -859,5 +859,24 @@
   "applyLabel": "온라인 예약하기",
   "deadline": "신청 ~12.25",
   "isNew": true
+ },
+ {
+  "id": 495,
+  "title": "슬도아트 〈두근두근, 랜덤뽑기〉 (전시 연계 체험 다시 만나기)",
+  "days": [
+   "2026-12-26",
+   "2026-12-27"
+  ],
+  "time": "14:00~17:00",
+  "place": "슬도아트",
+  "fee": "미확인",
+  "src": "https://www.instagram.com/p/Dgg56WIEuhx/",
+  "chk": "12.13 승인",
+  "ages": [],
+  "ageNote": "",
+  "apply": null,
+  "applyLabel": "현장 접수",
+  "deadline": "",
+  "isNew": true
  }
 ]
