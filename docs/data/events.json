@@ -1170,5 +1170,17 @@
   "src": "https://www.ulsanculture.kr/webuser/exhibit/파토스-포르멜-볼라드와-펜스-3846",
   "chk": "12.11 자동 게시",
   "cat": "exhib"
+ },
+ {
+  "id": -28,
+  "title": "울산윈드오케스트라 찾아가는 예술단",
+  "start": "2026-12-21",
+  "end": "2026-12-21",
+  "time": "14:30 ~ 15:50",
+  "place": "울산 중구 도화골15길 15 (울산고등학교), 동원 문화관",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/울산윈드오케스트라-찾아가는-예술단-3863",
+  "chk": "12.13 자동 게시",
+  "cat": "perf"
  }
 ]
