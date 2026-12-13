@@ -35,6 +35,9 @@ jobs:
       - name: 조건 통과 항목 게시
         if: ${{ !cancelled() }}
         run: node scripts/auto-publish.mjs
+      - name: 끝난 일정 내리기
+        if: ${{ !cancelled() }}
+        run: node scripts/prune-published.mjs
       - name: 주간 일정 페이지 만들기
         if: ${{ !cancelled() }}
         run: node scripts/build-week.mjs docs/week.html

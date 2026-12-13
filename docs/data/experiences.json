@@ -1,76 +1,5 @@
 [
  {
-  "id": 21,
-  "title": "언양향교 과거시험 체험",
-  "start": "2026-11-26",
-  "end": "2026-11-29",
-  "time": "박람회 운영 시간 중",
-  "place": "유에코 B07 전통문화관",
-  "ages": [],
-  "fee": "무료",
-  "apply": "https://link24.kr/DwHNVSH",
-  "applyLabel": "온라인 신청",
-  "deadline": "하루 30명 한정 · 현장 신청도 가능",
-  "src": "https://www.instagram.com/p/DgHeph7kprf/",
-  "isNew": true
- },
- {
-  "id": 22,
-  "title": "유아기 자녀 성 지도 부모교육",
-  "start": "2026-11-28",
-  "end": "2026-11-28",
-  "time": "10:00~12:00",
-  "place": "동구 화정가족문화센터 4층",
-  "ages": [
-   "성인"
-  ],
-  "ageNote": "영유아 자녀를 둔 부모 20명",
-  "fee": "무료",
-  "apply": "https://www.instagram.com/ulsan_donggu._.familycenter/",
-  "applyLabel": "가족센터에서 신청",
-  "deadline": "신청은 가족센터 프로필 링크",
-  "src": "https://www.instagram.com/p/DgEVK0jgeI9/",
-  "isNew": false
- },
- {
-  "id": 23,
-  "title": "꿈꾸는 탐험대 이벤트·퀴즈",
-  "start": "2026-11-27",
-  "end": "2026-11-29",
-  "time": "금 16:00 · 토 12:30, 14:30 · 일 16:00",
-  "place": "유에코 F05",
-  "ages": [
-   "가족전체"
-  ],
-  "fee": "무료",
-  "apply": null,
-  "applyLabel": "현장 참여",
-  "deadline": "신청 없이 시간에 맞춰 방문",
-  "src": "https://www.instagram.com/p/DgFOWqjkkuD/",
-  "isNew": true
- },
- {
-  "id": 24,
-  "title": "크리스마스 마켓 산타 체험",
-  "days": [
-   "2026-11-27",
-   "2026-11-28"
-  ],
-  "time": "운영 시간 미확인",
-  "place": "울산대공원 정문 풍차 일원",
-  "ages": [
-   "영유아",
-   "초등저학년",
-   "가족전체"
-  ],
-  "fee": "요금 미기재",
-  "apply": null,
-  "applyLabel": "현장 참여",
-  "deadline": "신청 방법 미기재",
-  "src": "https://www.instagram.com/p/DgHQN6Gid9D/",
-  "isNew": false
- },
- {
   "id": 393,
   "title": "어린이역사과학체험관 12월 특별행사 (주말 만들기 체험)",
   "start": "2026-12-05",
@@ -122,102 +51,6 @@
   "applyLabel": "신청 링크",
   "deadline": "정기강좌 모집 ~11.27, 12월 첫째 주 개강 · 원데이는 학기 내 상시 모집(매달 셋째·넷째 토요일)",
   "isNew": true
- },
- {
-  "id": 398,
-  "title": "암각화공작소",
-  "start": "2026-11-28",
-  "end": "2026-11-28",
-  "time": "14:00 ~ 16:00",
-  "place": "울산 울주군 두동면 반구대안길 254 (울산암각화전시관 ), 울산암각화박물관",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/암각화공작소-3763",
-  "chk": "11.25 승인",
-  "ages": [
-   "영유아",
-   "초등저학년",
-   "초등고학년",
-   "가족전체"
-  ],
-  "ageNote": "6세 이상 어린이를 포함한 가족 15명(가족 단위 신청, 단체 불가)",
-  "apply": "https://ulsan.go.kr/y/yes/main.do",
-  "applyLabel": "울산모아 통합예약",
-  "deadline": "11.26(목) 18시까지 · 로그인 후 \"암각화박물관\" 검색 → 문화체험 \"암각화 공작소\"",
-  "isNew": true,
-  "note": "가족 대표 1명이 예약, 한 가족 최대 5명"
- },
- {
-  "id": 399,
-  "title": "수요일의 문화공장: 방어진 식재료 세계 요리 (깔라마리 리피에니)",
-  "start": "2026-12-02",
-  "end": "2026-12-02",
-  "time": "18:00 ~ 21:00",
-  "place": "동구 명덕복합문화광장 도시재생지원센터(명덕6길 38)",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/문화가-있는-수요일-수요일의-문화공장-3787",
-  "chk": "11.25 승인",
-  "ages": [],
-  "ageNote": "대상 연령 미기재, 14명",
-  "apply": "https://naver.me/5Ol2Miiy",
-  "applyLabel": "네이버 신청",
-  "deadline": "신청 마감 미기재 · 문의 052-234-1034",
-  "isNew": true
- },
- {
-  "id": 400,
-  "title": "제29기 전통문화체험교실 <빛의 예술, 나전>",
-  "start": "2026-12-08",
-  "end": "2026-12-10",
-  "time": "10:00 ~ 16:00",
-  "place": "울산 남구 두왕로 277 (박물관 ), 울산박물관",
-  "fee": "무료(재료비 28,000원 별도, 강사에게 직접 납부)",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/전통문화체험교실-빛의-예술-나전-3767",
-  "chk": "11.25 승인",
-  "ages": [
-   "성인"
-  ],
-  "ageNote": "성인 48명(회당 24명), 오전반·오후반 중 1개 선택",
-  "apply": "https://ulsan.go.kr/y/yes/page.do?mnu_code=Y003003&step=lecList&orgUnqId=ORG_0000000000000014&cyclId=TER_0000000000000055",
-  "applyLabel": "울산모아 통합예약",
-  "deadline": "11.25(수) 10시 ~ 11.30(월) 17시, 선착순",
-  "isNew": true,
-  "note": "재료비 입금 후에는 취소·환불이 안 됩니다.",
-  "paid": 1
- },
- {
-  "id": 428,
-  "title": "U-CONTENTS 페스타",
-  "start": "2026-11-26",
-  "end": "2026-11-29",
-  "time": "10:00 ~ 18:00",
-  "place": "울산 울주군 삼남읍 울산역로 255, 유에코(울산전시컨벤션센터)",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/CONTENTS-페스타-3809",
-  "chk": "11.27 승인",
-  "ages": [],
-  "ageNote": "",
-  "apply": "https://www.ucepc.or.kr/front/notice/eduInfoView?edu_no=99",
-  "applyLabel": "신청·예매하기",
-  "deadline": "문의 052-277-9212",
-  "isNew": true
- },
- {
-  "id": 430,
-  "title": "11월 공감장터 (구강서원 만들기·전통놀이 체험)",
-  "start": "2026-11-28",
-  "end": "2026-11-28",
-  "time": "14:00~16:00",
-  "place": "구강서원 (울산 중구 서원11길 45)",
-  "fee": "",
-  "ages": [],
-  "ageNote": "대상 연령 표기 없음(본문에 \"아이들이 좋아하는 행사\")",
-  "apply": "https://form.naver.com/response/lhdbXLNdD2",
-  "applyLabel": "온라인 신청(네이버폼) 또는 현장 접수",
-  "deadline": "티셔츠 꾸미기는 선착순 마감. 나머지 현장 접수 가능",
-  "isNew": true,
-  "note": "손난로·폰 주머니·리스 만들기, 그립톡 꾸미기, 소원등 만들기, 마술 공연, 전통놀이마당, 유생복 입기. 주차장 협소",
-  "src": "https://www.instagram.com/p/DgOt0Ihk3Cm/",
-  "chk": "11.27 승인"
  },
  {
   "id": 431,
@@ -291,26 +124,6 @@
   "isNew": true,
   "src": "https://www.instagram.com/p/DgWSvv6Iz8k/",
   "chk": "11.30 승인"
- },
- {
-  "id": 384,
-  "title": "장생포라이트 <고래숨,명상>시즌2",
-  "start": "2026-11-17",
-  "end": "2026-12-02",
-  "time": "19:00 ~ 21:00",
-  "place": "울산광역시 남구 장생포고래로 110, 장생포 문화창고",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/장생포라이트-고래숨-명상-시즌-3733",
-  "chk": "12.02 승인",
-  "ages": [
-   "성인",
-   "가족전체"
-  ],
-  "ageNote": "울산시민 및 관람객 '성인' 누구나 참가비: 무료 운영장소: 장생포문화창고 7층 사전신청: 11월 10일 1",
-  "apply": "https://forms.gle/98ovijSZYJ2TFfCn7",
-  "applyLabel": "신청·예매하기",
-  "deadline": "신청 마감 미확인",
-  "isNew": true
  },
  {
   "id": 389,
@@ -462,25 +275,6 @@
   "isNew": true
  },
  {
-  "id": 429,
-  "title": "[울산도서관]2026년 하반기 독서특강<김민섭 작가 초청 강연>",
-  "start": "2026-12-05",
-  "end": "2026-12-05",
-  "time": "11:00 ~ 12:30",
-  "place": "울산 남구 꽃대나리로 140, 울산도서관",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/울산도서관-하반기-독서특강-김민섭-작가-3810",
-  "chk": "12.02 승인",
-  "ages": [
-   "성인"
-  ],
-  "ageNote": "울산시민 60 명 ❍ 접수방법 : 울산도서관 홈페이지 ( 독서문화행사 ▶ 행사 신청 ) ❍ 문 의 : 울산도",
-  "apply": "https://library.ulsan.go.kr/lib/lib/unit/lecture/view.do?mId=001003004000000000&lecDvsn=1&lecId=LEC_0000000000000672",
-  "applyLabel": "신청·예매하기",
-  "deadline": "11. 25.( 수 ) 17:00 ~ 모집 마감 시까지 ※ 선착순 모집 ❍ 접수대상 : 울산시민 60 명 ❍",
-  "isNew": true
- },
- {
   "id": 451,
   "title": "2026 PPM 무료 무용 워크숍 – BALLET & BEYOND HABIT",
   "start": "2026-12-08",
@@ -589,71 +383,6 @@
   "isNew": true
  },
  {
-  "id": 468,
-  "title": "(맞벌이가족) [울주군가족센터] 워킹맘대디 워킹가족힐링",
-  "start": "2026-12-12",
-  "end": "2026-12-12",
-  "time": "10:00 ~ 12:00",
-  "place": "울산광역시 울주군 범서읍 점촌5길 39-7 울주군가족센터",
-  "fee": "요금 미기재",
-  "src": "https://ulju.familynet.or.kr/center/lay1/program/S295T322C451/recruitReceipt/view.do?seq=289193&progNm=%EC%9B%8C%ED%82%B9%EB%A7%98%EB%8C%80%EB%94%94_%EC%9B%8C%ED%82%B9%EA%B0%80%EC%A1%B1%ED%9E%90%EB%A7%81",
-  "chk": "12.02 승인",
-  "ages": [
-   "가족전체"
-  ],
-  "ageNote": "울주군 내 맞벌이가족 10가정",
-  "apply": "https://ulju.familynet.or.kr/center/lay1/program/S295T322C451/recruitReceipt/view.do?seq=289193&progNm=%EC%9B%8C%ED%82%B9%EB%A7%98%EB%8C%80%EB%94%94_%EC%9B%8C%ED%82%B9%EA%B0%80%EC%A1%B1%ED%9E%90%EB%A7%81",
-  "applyLabel": "신청 안내 보기",
-  "deadline": "신청 12.01 10:00 ~ 12.10 12:00 · 정원 10가정, 대기 20가정",
-  "isNew": true,
-  "note": "대상: 울주군 내 맞벌이가족 10가정. 부모 가죽지갑 만들기, 자녀 요리교육. 신청 12.10(목) 12:00까지"
- },
- {
-  "id": 471,
-  "title": "[중구육아종합지원센터] (2020년생) 키움뜰 일일특강(키즈요리)-크리스마스 리스피자 12월 9일(수) 16:30~17:30",
-  "start": "2026-12-09",
-  "end": "2026-12-09",
-  "time": "16:30 ~ 17:30",
-  "place": "중구육아종합지원센터 2층 프로그램 놀이실",
-  "fee": "무료",
-  "src": "https://jgicare.or.kr/bbs/board.php?bo_table=parentEducation&wr_id=1847",
-  "chk": "12.02 승인",
-  "ages": [
-   "영유아",
-   "성인"
-  ],
-  "ageNote": "2020년생 유아와 양육자 12팀(보호자 1인, 형제 입장 불가)",
-  "apply": "https://jgicare.or.kr/bbs/board.php?bo_table=parentEducation&wr_id=1847",
-  "applyLabel": "신청 안내 보기",
-  "deadline": "신청 11.26 14:00 ~ 12.08, 선착순 · 홈페이지 신청(로그인 필요)",
-  "isNew": true,
-  "note": "대상: 2020년생 유아와 보호자 1인 12팀(형제 입장 불가). 준비물 앞치마, 아이 마실 물. 신청 12.8(화)까지 선착순, 홈페이지 로그인 필요"
- },
- {
-  "id": 473,
-  "title": "[울산과학관] 2026년 12월 1주차 해설이 있는 과학관 여행",
-  "start": "2026-12-05",
-  "end": "2026-12-06",
-  "days": [
-   "2026-12-05",
-   "2026-12-06"
-  ],
-  "time": "10:15 · 13:50 · 15:20 시작",
-  "place": "울산과학관",
-  "fee": "무료",
-  "note": "전문 과학해설사와 전시체험물 해설 45분. 12.5(토)·6(일) 10:15, 13:50, 15:20. 1층 안내데스크 집합. 신청 12.4(금) 11:00까지, 회차당 선착순 5가족",
-  "src": "https://use.go.kr/booking/user/reservation/Tour/BD_selectReservationMng.do?q_rsvtRegSn=4858",
-  "chk": "12.02 승인",
-  "ages": [
-   "가족전체"
-  ],
-  "ageNote": "가족 단위",
-  "apply": "https://use.go.kr/booking/user/reservation/Tour/BD_selectReservationMng.do?q_rsvtRegSn=4858",
-  "applyLabel": "신청 안내 보기",
-  "deadline": "신청 ~12.04(금) 11:00 · 회차당 선착순 5가족(최대 20명)",
-  "isNew": true
- },
- {
   "id": 475,
   "title": "[농소농협 문화센터] 꼬마요리 눈사람 스모어쿠키",
   "start": "2026-12-22",
@@ -695,67 +424,6 @@
   "deadline": "접수 가능(12.3 확인)",
   "isNew": true,
   "paid": 1
- },
- {
-  "id": -5,
-  "title": "문화가 있는 수요일 - 수요일의 문화공장",
-  "start": "2026-12-09",
-  "end": "2026-12-09",
-  "time": "18:00 ~ 21:00",
-  "place": "울산 동구 명덕6길 38 (명덕마을 복합문화광장), 명덕마을복함문화광장",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/문화가-있는-수요일-수요일의-문화공장-3829",
-  "chk": "12.04 자동 게시",
-  "ages": [],
-  "ageNote": "",
-  "apply": "https://naver.me/FEgALPz3",
-  "applyLabel": "신청·예매하기",
-  "deadline": "문의 052-234-1034",
-  "isNew": true
- },
- {
-  "id": 437,
-  "title": "제109회 어린이 1일 박물관학교 〈포근한 양의 해를 맞이해요〉 (십이지 시계 만들기)",
-  "start": "2026-12-12",
-  "end": "2026-12-12",
-  "time": "오전 10:00~12:30 / 오후 14:00~16:30",
-  "place": "울산박물관 2층 체험실",
-  "fee": "무료",
-  "ages": [
-   "초등저학년",
-   "초등고학년"
-  ],
-  "ageNote": "초등학생 / 회당 25명(총 50명), 오전·오후 중 한 타임만",
-  "apply": "https://ulsan.go.kr/y/yes/main.do",
-  "applyLabel": "온라인 신청(울산모아 선착순)",
-  "deadline": "12.2(수) 10:00 ~ 12.9(수) 17:00 선착순. 어린이 본인 아이디로 신청",
-  "isNew": true,
-  "src": "https://www.instagram.com/p/DgJ22yFo2ON/",
-  "chk": "12.07 승인"
- },
- {
-  "id": 474,
-  "title": "[울산과학관] 2026년 12월 2주차 해설이 있는 과학관 여행",
-  "start": "2026-12-12",
-  "end": "2026-12-13",
-  "days": [
-   "2026-12-12",
-   "2026-12-13"
-  ],
-  "time": "10:15 · 13:50 · 15:20 시작",
-  "place": "울산과학관",
-  "fee": "무료",
-  "note": "가족 단위 참여, 선착순 예약",
-  "src": "https://use.go.kr/booking/user/reservation/Tour/BD_selectReservationMng.do?q_rsvtRegSn=4912",
-  "chk": "12.07 승인",
-  "ages": [
-   "가족전체"
-  ],
-  "ageNote": "",
-  "apply": "https://use.go.kr/booking/user/reservation/Tour/BD_selectReservationMng.do?q_rsvtRegSn=4912",
-  "applyLabel": "신청 안내 보기",
-  "deadline": "신청 ~12.11",
-  "isNew": true
  },
  {
   "id": 488,

@@ -1,31 +1,5 @@
 [
  {
-  "id": 1,
-  "cat": "event",
-  "title": "2026 울산문화박람회",
-  "start": "2026-11-26",
-  "end": "2026-11-29",
-  "time": "목 13:00~18:00 · 금~일 10:00~18:00",
-  "place": "울주군 유에코(UECO)",
-  "fee": "무료(일부 유료)",
-  "src": "https://www.instagram.com/p/DgJJ8bIkjPZ/",
-  "chk": "11.24 확인(문화도시 울산 공지)"
- },
- {
-  "id": 2,
-  "cat": "event",
-  "title": "2026 빛나는 인생, 세대공감 효문화축제",
-  "start": "2026-11-27",
-  "end": "2026-11-29",
-  "time": "저녁 콘서트 금 18:00 · 토·일 18:30 / 동춘서커스 27~28일 15:00",
-  "place": "태화강국가정원 남구 3둔치",
-  "fee": "무료 관람(27일 공지 기준)",
-  "note": "콘서트 금 송가인·박현빈·박광현, 토 김완선·박남정·정수라, 일 KCM·고유진·더원. 객석이 가득 차면 추가 입장이 안 됩니다. 토·일 입장 방식은 공지를 확인하세요.",
-  "src": "https://www.instagram.com/p/DgGozCIz8u7/",
-  "chk": "11.25 확인(주최 UTV 공지 + 전일정 게시물)",
-  "src2": "https://www.instagram.com/p/Df3vmR5DwdO/"
- },
- {
   "id": 3,
   "cat": "event",
   "title": "울산 크리스마스 마켓",
@@ -50,19 +24,6 @@
   "chk": "11.23 게시"
  },
  {
-  "id": 4,
-  "cat": "event",
-  "title": "장생포 토요불꽃",
-  "start": "2026-11-28",
-  "end": "2026-11-28",
-  "time": "불꽃 시작 시간 미기재 · 먹거리 17:40~",
-  "place": "남구 장생포",
-  "fee": "요금 미기재",
-  "note": "기상 상황에 따라 취소될 수 있습니다. 11월 14일 회차는 취소됐습니다.",
-  "src": "https://www.instagram.com/p/Df_D1c6CFIQ/",
-  "chk": "11.21 게시"
- },
- {
   "id": 5,
   "cat": "event",
   "title": "울산 크리스마스 문화대축제",
@@ -72,36 +33,6 @@
   "place": "태화강국가정원 일원",
   "fee": "요금 미기재",
   "src": "https://www.news21tongsin.co.kr/news/309142",
-  "chk": "11.18 확인"
- },
- {
-  "id": 6,
-  "cat": "exhib",
-  "title": "《머물며 남기다》 레지던시 소장품전",
-  "start": "2026-11-24",
-  "end": "2026-12-11",
-  "closed": [
-   1
-  ],
-  "time": "10:00~21:00 · 월요일 휴관",
-  "place": "장생포문화창고 4층",
-  "fee": "요금 미기재",
-  "src": "https://www.instagram.com/p/DgGoSqnTQ71/",
-  "chk": "11.24 게시"
- },
- {
-  "id": 7,
-  "cat": "exhib",
-  "title": "예술공장 성남 3기 결과보고전 〈Between ▁▁ and ▁▁〉",
-  "start": "2026-11-13",
-  "end": "2026-12-05",
-  "closed": [
-   0
-  ],
-  "time": "9:00~18:00 · 일요일 휴관",
-  "place": "중구 예술공장 성남",
-  "fee": "요금 미기재",
-  "src": "https://www.instagram.com/p/Df54EXUktNV/",
   "chk": "11.18 확인"
  },
  {
@@ -115,44 +46,6 @@
   "fee": "요금 미기재",
   "src": "https://www.instagram.com/seuldoart/",
   "chk": "11.18 확인"
- },
- {
-  "id": 9,
-  "cat": "perf",
-  "title": "가족뮤지컬 〈혹부리영감과 신나는 도깨비〉",
-  "start": "2026-11-27",
-  "end": "2026-11-29",
-  "time": "회차 시간 미확인",
-  "place": "중구 아트홀 마당",
-  "fee": "20,000원",
-  "paid": 1,
-  "src": "https://www.ulsanculture.kr/",
-  "chk": "11.20 확인"
- },
- {
-  "id": 10,
-  "cat": "perf",
-  "title": "모던사운즈 재즈 빅밴드 JAZZ TRILOGY Ⅲ [빛:LIGHT]",
-  "start": "2026-12-05",
-  "end": "2026-12-05",
-  "time": "17:00",
-  "place": "동구 꽃바위문화관 3층",
-  "fee": "10,000원",
-  "paid": 1,
-  "src": "https://www.instagram.com/p/DgGu4jeAknf/",
-  "chk": "11.24 게시"
- },
- {
-  "id": 11,
-  "cat": "perf",
-  "title": "울산현대필하모닉 제14회 정기연주회 〈A Winter Night in Music〉",
-  "start": "2026-12-10",
-  "end": "2026-12-10",
-  "time": "19:00",
-  "place": "동구 HD아트센터 대공연장",
-  "fee": "무료",
-  "src": "https://www.instagram.com/p/DgHGsAEkte0/",
-  "chk": "11.24 게시"
  },
  {
   "id": 12,
@@ -180,31 +73,6 @@
   "chk": "11.25 승인"
  },
  {
-  "id": 406,
-  "cat": "event",
-  "title": "얼쑤마켓 (울산 문화의거리 마켓)",
-  "start": "2026-11-28",
-  "end": "2026-11-28",
-  "time": "12:00~18:00",
-  "place": "중구 성남동 동헌앞길",
-  "fee": "요금 미기재(입장 무료 여부 미확인)",
-  "note": "공연 12:30 커먼밴드 · 13:30 파래소 국악 · 14:00 울산도호부사 행차 · 15:00 김소영민족소리원 · 16:00 애령. 얼쑤투어 스탬프 4개를 모으면 선물 뽑기, 돌상 포토존. 어린이 장보기 체험은 신청 마감",
-  "src": "https://www.instagram.com/p/DgFMAcSEr2N/",
-  "chk": "11.25 승인"
- },
- {
-  "id": 436,
-  "cat": "exhib",
-  "title": "디자인 전시 〈감각의 층위〉",
-  "start": "2026-11-24",
-  "end": "2026-12-06",
-  "time": "",
-  "place": "중구생활문화센터",
-  "fee": "",
-  "src": "https://www.instagram.com/p/DgMHXpWzNwL/",
-  "chk": "11.27 승인"
- },
- {
   "cat": "event",
   "title": "성남동 원도심 '황금빛으로 물든 크리스마스' 경관조명",
   "start": "2026-11-26",
@@ -218,32 +86,6 @@
   "id": 441
  },
  {
-  "id": 444,
-  "cat": "event",
-  "title": "울산MBC 라디오 〈김연경 퇴근길 톡톡〉 크리스마스 특집 공개방송 – CHRISTMAS GARAGE MARKET & RECORD PARTY",
-  "start": "2026-12-05",
-  "end": "2026-12-05",
-  "time": "17:30~18:30",
-  "place": "울산MBC 1층 로비 공개라디오 부스",
-  "fee": "무료(사전 예약 없음)",
-  "note": "게스트 하세가와 요헤이(양평이형)·임진모. 크리스마스 개러지 마켓 먹거리 구매 가능",
-  "src": "https://www.instagram.com/p/DgW2IIUSBXd/",
-  "chk": "11.30 승인"
- },
- {
-  "id": 303,
-  "title": "울주 singsing 가요무대",
-  "start": "2026-10-28",
-  "end": "2026-12-02",
-  "time": "15:00 ~ 16:30",
-  "place": "울산 울주군 언양읍 언양로 40-7 (서울주문화센터), 서울주문화센터",
-  "fee": "유료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/울주-singsing-가요무대-3754",
-  "chk": "12.02 승인",
-  "paid": 1,
-  "cat": "perf"
- },
- {
   "id": 304,
   "title": "활력톡톡 신나는 가요무대 2026년도 4학기",
   "start": "2026-11-05",
@@ -252,208 +94,6 @@
   "place": "울산 울주군 온양읍 남창1길 13, 온양문화복지센터",
   "fee": "유료",
   "src": "https://www.ulsanculture.kr/webuser/exhibit/활력톡톡-신나는-가요무대-년도-학기-3541",
-  "chk": "12.02 승인",
-  "paid": 1,
-  "cat": "perf"
- },
- {
-  "id": 315,
-  "title": "경계를 노래하다-재즈로 풀어낸 첫소리-",
-  "start": "2026-12-03",
-  "end": "2026-12-03",
-  "time": "19:00 ~ 20:00",
-  "place": "울산 중구 성안1길 101, 아트홀 마당",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/경계를-노래하다-재즈로-풀어낸-첫소리-3761",
-  "chk": "12.02 승인",
-  "cat": "perf"
- },
- {
-  "id": 316,
-  "title": "타인의 플레이리스트 #6 - 극동아시아타이거즈",
-  "start": "2026-12-04",
-  "end": "2026-12-04",
-  "time": "19:30 ~ 20:50",
-  "place": "울산 중구 종가로 405 (중구 문화의 전당), 울산 중구문화의 전당",
-  "fee": "유료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/타인의-플레이리스트-극동아시아타이거즈-3612",
-  "chk": "12.02 승인",
-  "paid": 1,
-  "cat": "perf"
- },
- {
-  "id": 317,
-  "title": "사계의 문장(文章)",
-  "start": "2026-12-05",
-  "end": "2026-12-06",
-  "time": "시간 미확인",
-  "place": "울산 남구 장생포고래로288번길 20 (울산남구도시관리공단), 20 (울산남구도시관리공단)",
-  "fee": "유료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/사계의-문장-3765",
-  "chk": "12.02 승인",
-  "paid": 1,
-  "cat": "perf"
- },
- {
-  "id": 318,
-  "title": "오직 목소리",
-  "start": "2026-12-05",
-  "end": "2026-12-05",
-  "time": "14:00 ~ 15:10",
-  "place": "울산 중구 곽남길 95, 울산학생교육문화회관",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/오직-목소리-3750",
-  "chk": "12.02 승인",
-  "cat": "perf"
- },
- {
-  "id": 319,
-  "title": "[어린이 창작극]다섯빛을 품은 아이, 처용",
-  "start": "2026-12-05",
-  "end": "2026-12-06",
-  "time": "시간 미확인",
-  "place": "울산광역시 남구 번영로 200, 소공연장",
-  "fee": "유료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/어린이-창작극-다섯빛을-품은-아이-3745",
-  "chk": "12.02 승인",
-  "paid": 1,
-  "cat": "perf"
- },
- {
-  "id": 320,
-  "title": "겨울나그네",
-  "start": "2026-12-05",
-  "end": "2026-12-05",
-  "time": "17:00 ~ 18:15",
-  "place": "울산 울주군 범서읍 천상중앙길 36 (울주문화예술회관), 울주문화예술회관",
-  "fee": "유료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/겨울나그네-3699",
-  "chk": "12.02 승인",
-  "paid": 1,
-  "cat": "perf"
- },
- {
-  "id": 321,
-  "title": "루돌프와 산타클로스",
-  "start": "2026-12-06",
-  "end": "2026-12-06",
-  "time": "13:00 ~ 17:00",
-  "place": "울산 북구 산업로 1000 (문화예술회관), 울산 북구 문화예술회관",
-  "fee": "유료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/루돌프와-산타클로스-3795",
-  "chk": "12.02 승인",
-  "paid": 1,
-  "cat": "perf"
- },
- {
-  "id": 323,
-  "title": "LIeder und Arien (가곡과 아리아)",
-  "start": "2026-12-08",
-  "end": "2026-12-08",
-  "time": "19:30 ~ 21:00",
-  "place": "울산 북구 산업로 1000 (문화예술회관), 울산 북구 문화예술회관",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/LIeder-und-Arien-가곡과-아리아-3782",
-  "chk": "12.02 승인",
-  "cat": "perf"
- },
- {
-  "id": 324,
-  "title": "2026 렉처콘서트 '조우' - 제4장 라 보엠",
-  "start": "2026-12-08",
-  "end": "2026-12-08",
-  "time": "19:30 ~ 21:00",
-  "place": "울산 중구 종가로 405 (중구 문화의 전당), 울산 중구문화의 전당",
-  "fee": "유료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/렉처콘서트-조우-보엠-3611",
-  "chk": "12.02 승인",
-  "paid": 1,
-  "cat": "perf"
- },
- {
-  "id": 325,
-  "title": "사운드브릿지",
-  "start": "2026-12-09",
-  "end": "2026-12-09",
-  "time": "19:30 ~ 21:00",
-  "place": "울산 북구 산업로 1000 (문화예술회관)",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/사운드브릿지-3788",
-  "chk": "12.02 승인",
-  "cat": "perf"
- },
- {
-  "id": 326,
-  "title": "울산시립합창단 제136회 정기연주회 「송년음악회 크리스마스 인 콘서트」",
-  "start": "2026-12-10",
-  "end": "2026-12-10",
-  "time": "19:30 ~ 21:00",
-  "place": "울산광역시 남구 번영로 200, 대공연장",
-  "fee": "유료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/울산시립합창단-정기연주회-송년음악회-크리스마스-콘서트-3743",
-  "chk": "12.02 승인",
-  "paid": 1,
-  "cat": "perf"
- },
- {
-  "id": 329,
-  "title": "오페라 <라보엠>",
-  "start": "2026-12-11",
-  "end": "2026-12-11",
-  "time": "19:30 ~ 22:00",
-  "place": "울산 중구 종가로 405 (중구 문화의 전당), 울산 중구문화의 전당",
-  "fee": "유료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/오페라-라보엠-3666",
-  "chk": "12.02 승인",
-  "paid": 1,
-  "cat": "perf"
- },
- {
-  "id": 330,
-  "title": "클라리넷, 숲의 그늘 아래 나무로 서다",
-  "start": "2026-12-12",
-  "end": "2026-12-12",
-  "time": "19:00 ~ 20:30",
-  "place": "울산 중구 종가로 405 (중구 문화의 전당), 울산 중구문화의 전당",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/클라리넷-숲의-그늘-아래-나무로-3799",
-  "chk": "12.02 승인",
-  "cat": "perf"
- },
- {
-  "id": 331,
-  "title": "사계절의 조각",
-  "start": "2026-12-12",
-  "end": "2026-12-12",
-  "time": "19:30 ~ 20:30",
-  "place": "울산 중구 옥교로 43, 1층 영감영감",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/사계절의-조각-3792",
-  "chk": "12.02 승인",
-  "cat": "perf"
- },
- {
-  "id": 332,
-  "title": "메리크리스마스 산타할아버지",
-  "start": "2026-12-13",
-  "end": "2026-12-13",
-  "time": "13:00 ~ 17:00",
-  "place": "울산 북구 산업로 1000 (문화예술회관), 울산 북구 문화예술회관",
-  "fee": "유료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/메리크리스마스-산타할아버지-3796",
-  "chk": "12.02 승인",
-  "paid": 1,
-  "cat": "perf"
- },
- {
-  "id": 333,
-  "title": "바다로 가는 꿈",
-  "start": "2026-12-13",
-  "end": "2026-12-13",
-  "time": "16:00 시작",
-  "place": "울산광역시 남구 번영로 200, 소공연장",
-  "fee": "유료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/바다로-가는-3670",
   "chk": "12.02 승인",
   "paid": 1,
   "cat": "perf"
@@ -560,30 +200,6 @@
   "cat": "perf"
  },
  {
-  "id": 356,
-  "title": "김지영 개인전",
-  "start": "2026-11-23",
-  "end": "2026-12-06",
-  "time": "10:00 ~ 18:00",
-  "place": "울산광역시 중구 문화의거리 16, 1층 갤러리 201",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/김지영-개인전-3762",
-  "chk": "12.02 승인",
-  "cat": "exhib"
- },
- {
-  "id": 357,
-  "title": "다음의 색",
-  "start": "2026-11-19",
-  "end": "2026-12-11",
-  "time": "13:00 ~ 17:00",
-  "place": "울산 울주군 두동면 서하천전로 213, 뮤즈세움갤러리",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/다음의-3790",
-  "chk": "12.02 승인",
-  "cat": "exhib"
- },
- {
   "id": 360,
   "title": "햇빛 한 스푼, 어둠 세 스푼",
   "start": "2026-11-25",
@@ -645,30 +261,6 @@
   "cat": "exhib"
  },
  {
-  "id": 371,
-  "title": "<선묵회 창립전> 울산 정토사 문화교실",
-  "start": "2026-11-29",
-  "end": "2026-12-05",
-  "time": "11:00 ~ 18:00",
-  "place": "울산 남구 돋질로230번길 12-1, 갤러리큐",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/선묵회-창립전-울산-정토사-문화교실-3800",
-  "chk": "12.02 승인",
-  "cat": "exhib"
- },
- {
-  "id": 372,
-  "title": "일시적 정류장",
-  "start": "2026-12-01",
-  "end": "2026-12-13",
-  "time": "11:00 ~ 18:00",
-  "place": "울산 중구 새즈믄해거리 19, 3층",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/일시적-정류장-3773",
-  "chk": "12.02 승인",
-  "cat": "exhib"
- },
- {
   "id": 373,
   "title": "울산민미협서른돌_나 그리고 민미협",
   "start": "2026-12-08",
@@ -691,18 +283,6 @@
   "src": "https://www.ulsanculture.kr/webuser/exhibit/결을-잇는-시간-3730",
   "chk": "12.02 승인",
   "cat": "exhib"
- },
- {
-  "id": 402,
-  "title": "직장소통프로젝트 직장썰루션 토크콘서트",
-  "start": "2026-12-03",
-  "end": "2026-12-03",
-  "time": "19:00 ~ 21:00",
-  "place": "울산 북구 산업로 1000 (문화예술회관)",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/직장소통프로젝트-직장썰루션-토크콘서트-3794",
-  "chk": "12.02 승인",
-  "cat": "event"
  },
  {
   "id": 420,
@@ -731,18 +311,6 @@
   "cat": "perf"
  },
  {
-  "id": 423,
-  "title": "소리로 그리는 북구 일곱만디",
-  "start": "2026-12-05",
-  "end": "2026-12-05",
-  "time": "15:00 ~ 16:00",
-  "place": "울산 북구 산업로 1000 (문화예술회관)",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/소리로-그리는-북구-일곱만디-3808",
-  "chk": "12.02 승인",
-  "cat": "perf"
- },
- {
   "id": 424,
   "title": "사의 찬미",
   "start": "2026-12-19",
@@ -766,30 +334,6 @@
   "src": "https://www.ulsanculture.kr/webuser/exhibit/소프라노-성은혜의-번째-이야기-은혜의-3804",
   "chk": "12.02 승인",
   "cat": "perf"
- },
- {
-  "id": 426,
-  "title": "이현주개인전 \"빛의 연주\"",
-  "start": "2026-12-01",
-  "end": "2026-12-07",
-  "time": "시간 미확인",
-  "place": "울산 남구 삼호로 18-1, 2층 갤러리민즈",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/이현주개인전-빛의-연주-3812",
-  "chk": "12.02 승인",
-  "cat": "exhib"
- },
- {
-  "id": 427,
-  "title": "[2026 울주아트 지역작가 초대전] 박미경 초대전",
-  "start": "2026-12-01",
-  "end": "2026-12-12",
-  "time": "10:00 ~ 17:30",
-  "place": "울산 울주군 범서읍 천상중앙길 36 (울주문화예술회관), 울주문화예술회관",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/울주아트-지역작가-초대전-박미경-초대전-3811",
-  "chk": "12.02 승인",
-  "cat": "exhib"
  },
  {
   "id": 442,
@@ -817,19 +361,6 @@
   "cat": "exhib"
  },
  {
-  "id": 448,
-  "title": "창작극< 장생포신화아리랑>",
-  "start": "2026-12-06",
-  "end": "2026-12-07",
-  "time": "17:00 ~ 18:10",
-  "place": "울산 중구 성안1길 101, 아트홀 마당",
-  "fee": "유료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/창작극-장생포신화아리랑-3816",
-  "chk": "12.02 승인",
-  "paid": 1,
-  "cat": "perf"
- },
- {
   "id": 450,
   "title": "만리동풍 萬里同風",
   "start": "2026-12-23",
@@ -839,19 +370,6 @@
   "fee": "무료",
   "src": "https://www.ulsanculture.kr/webuser/exhibit/만리동풍-3817",
   "chk": "12.02 승인",
-  "cat": "perf"
- },
- {
-  "id": 452,
-  "title": "흑백다방",
-  "start": "2026-12-12",
-  "end": "2026-12-13",
-  "time": "15:30 ~ 17:30",
-  "place": "울산 중구 장춘로 114, 토마토 소극장",
-  "fee": "유료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/흑백다방-3821",
-  "chk": "12.02 승인",
-  "paid": 1,
   "cat": "perf"
  },
  {
@@ -942,42 +460,6 @@
   "src2": "https://www.instagram.com/p/DgcilzPxKc0/"
  },
  {
-  "id": -4,
-  "title": "창작극 부탁절대사절",
-  "start": "2026-12-04",
-  "end": "2026-12-04",
-  "time": "19:30 ~ 20:30",
-  "place": "울산광역시 중구 장춘로 114, 영성빌딩 2층 토마토소극장",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/창작극-부탁절대사절-3828",
-  "chk": "12.04 자동 게시",
-  "cat": "perf"
- },
- {
-  "id": -6,
-  "title": "별에서 온 루키와 울산의 신비한 4가지 보물",
-  "start": "2026-12-11",
-  "end": "2026-12-11",
-  "time": "10:30 ~ 11:30",
-  "place": "울산 중구 성안1길 101, 아트홀 마당",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/별에서-루키와-울산의-신비한-가지-3833",
-  "chk": "12.05 자동 게시",
-  "cat": "perf"
- },
- {
-  "id": -7,
-  "title": "<Ordinary Scenes> 이대옥 개인전",
-  "start": "2026-12-07",
-  "end": "2026-12-12",
-  "time": "11:00 ~ 18:00",
-  "place": "울산 남구 돋질로230번길 12-1, 갤러리큐",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/Ordinary-Scenes-이대옥-개인전-3834",
-  "chk": "12.05 자동 게시",
-  "cat": "exhib"
- },
- {
   "id": -8,
   "title": "창작스튜디오131 레지던시 결과보고전 <남회귀선.zip>",
   "start": "2026-12-04",
@@ -1003,18 +485,6 @@
   "cat": "perf"
  },
  {
-  "id": -10,
-  "title": "뮤직팩토리 딜라잇 제11회 정기공연 '울림의온도''삼바를 추는 고래'",
-  "start": "2026-12-13",
-  "end": "2026-12-13",
-  "time": "19:00 ~ 20:00",
-  "place": "울산 중구 성안1길 101, 아트홀 마당",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/뮤직팩토리-딜라잇-정기공연-울림의온도-삼바를-3840",
-  "chk": "12.08 자동 게시",
-  "cat": "perf"
- },
- {
   "id": -11,
   "title": "김현진개인전 <건물을 보는법>",
   "start": "2026-12-07",
@@ -1037,18 +507,6 @@
   "src": "https://www.ulsanculture.kr/webuser/exhibit/th-조원채-개인전-After-3843",
   "chk": "12.09 자동 게시",
   "cat": "exhib"
- },
- {
-  "id": -13,
-  "title": "국악뮤지컬 농자천하지대본",
-  "start": "2026-12-09",
-  "end": "2026-12-09",
-  "time": "12:00 ~ 13:00",
-  "place": "울산 동구 방어진순환도로 543 (화진초등학교), 체육관",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/국악뮤지컬-농자천하지대본-3844",
-  "chk": "12.09 자동 게시",
-  "cat": "perf"
  },
  {
   "id": -14,
