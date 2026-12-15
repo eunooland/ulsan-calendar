@@ -38,7 +38,7 @@ jobs:
       - name: 끝난 일정 내리기
         if: ${{ !cancelled() }}
         run: node scripts/prune-published.mjs
-      - name: 주간 일정 페이지 만들기
+      - name: 주간·월별 페이지와 검색용 목록 만들기
         if: ${{ !cancelled() }}
         run: node scripts/build-week.mjs docs/week.html
       - name: 저장하고 사이트 갱신
@@ -48,9 +48,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data docs/week.html auto/seen.json auto/fail-count.json
+          git add docs/data docs/index.html docs/week.html docs/month.html docs/next-month.html docs/sitemap.xml auto/seen.json auto/fail-count.json
           changed=0
-          git diff --cached --quiet -- docs/data docs/week.html || changed=1
+          git diff --cached --quiet -- docs || changed=1
           if ! git diff --cached --quiet; then
             git commit -q -m "자동 수집·게시"
             git pull --rebase -q
