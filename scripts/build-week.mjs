@@ -145,6 +145,10 @@ const data = isWeek ? "" : `<script type="application/ld+json">${JSON.stringify(
 const counts = sections.map((s) => `${s.name} ${s.list.length}건`).join(', ');
 const desc = `${period} 울산 ${counts}. 날짜·장소·요금과 원문·신청 링크를 한 번에 확인하세요.`;
 
+// 링크 카드(카톡·블로그)에 보이는 문구. 검색용 제목·설명(title, desc)과 따로 쓴다
+const ogTitle = isWeek ? '이번 주 울산, 뭐 하지?' : `${name} 울산 행사, 여기 다 있어요`;
+const ogDesc = isWeek ? '오늘부터 7일, 울산에서 열리는 행사와 체험을 모았어요.' : '축제·공연·전시·아이 체험을 날짜순으로 모았어요. 신청 링크까지 한 번에!';
+
 const html = `<!doctype html>
 <html lang="ko">
 <head>
@@ -159,10 +163,12 @@ const html = `<!doctype html>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="울사이드 캘린더">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="${title}">
-<meta property="og:description" content="${esc(desc)}">
+<meta property="og:title" content="${ogTitle}">
+<meta property="og:description" content="${ogDesc}">
 <meta property="og:url" content="${URL_SELF}">
-<meta property="og:image" content="${BASE}/og.png">
+<meta property="og:image" content="${BASE}/og-ulside.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="/style.css">
