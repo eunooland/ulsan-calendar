@@ -25,13 +25,13 @@ jobs:
         run: mkdir -p pending && cp auto/seen.json pending/seen.json && echo "[]" > pending/pending.json
       - name: 울산문화24
         id: culture
-        run: node scripts/collect-culture.mjs --no-notify
+        run: node scripts/run-source.mjs 울산문화24 collect-culture.mjs --no-notify
       - name: 장생포문화창고
         if: ${{ !cancelled() }}
-        run: node scripts/collect-jangsaengpo.mjs --no-notify
+        run: node scripts/run-source.mjs 장생포문화창고 collect-jangsaengpo.mjs --no-notify
       - name: 울주 옹기마을
         if: ${{ !cancelled() }}
-        run: node scripts/collect-onggi.mjs --no-notify
+        run: node scripts/run-source.mjs 울주옹기마을 collect-onggi.mjs --no-notify
       - name: 조건 통과 항목 게시
         if: ${{ !cancelled() }}
         run: node scripts/auto-publish.mjs
@@ -48,7 +48,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data docs/week.html auto/seen.json
+          git add docs/data docs/week.html auto/seen.json auto/fail-count.json
           changed=0
           git diff --cached --quiet -- docs/data docs/week.html || changed=1
           if ! git diff --cached --quiet; then
