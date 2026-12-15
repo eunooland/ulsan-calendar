@@ -73,11 +73,11 @@
   "ageNote": "초등학교 4학년 이상 / 회당 15명",
   "apply": "https://ulsan.go.kr/y/yes/main.do",
   "applyLabel": "온라인 신청(울산모아 선착순)",
-  "deadline": "1회차(11.28) 신청 11.24 10:00~11.28 10:00. 2회차(12.26) 신청은 12월 둘째 주 오픈 예정",
+  "deadline": "2회차(12.26) 신청 12.14 14:30~12.24 23:00, 선착순 15명(전화 접수 불가) · 1회차는 종료",
   "isNew": true,
   "note": "요요진 작가와 《함께 살아가는 세계》 관람 후 생성형 AI로 릴스 영상 제작. 스마트폰·패드 지참",
-  "src": "https://www.instagram.com/p/DgL860RyqlR/",
-  "chk": "11.27 승인"
+  "src": "https://www.instagram.com/p/Dg7CsGKyfL2/",
+  "chk": "12.15 확인"
  },
  {
   "id": 445,
@@ -296,18 +296,18 @@
   "title": "12월 토요문화강좌 <동지, 새해를 여는 마음 - 크리스마스 리스 만들기>",
   "start": "2026-12-19",
   "end": "2026-12-19",
-  "time": "10:00 ~ 16:00",
+  "time": "10:00~12:00 / 14:00~16:00",
   "place": "울산 남구 두왕로 277 (박물관), 울산박물관",
-  "fee": "무료",
+  "fee": "수강료 무료, 재료비 18,000원 별도",
   "src": "https://www.ulsanculture.kr/webuser/exhibit/토요문화강좌-동지-새해를-여는-마음-3824",
-  "chk": "12.02 자동 게시",
+  "chk": "12.15 확인",
   "ages": [
    "성인"
   ],
-  "ageNote": "",
+  "ageNote": "성인 44명(회당 22명)",
   "apply": "https://ulsan.go.kr/y/yes/search.do?ctgry=F300&kwd=%EC%9A%B8%EC%82%B0%EB%B0%95%EB%AC%BC%EA%B4%80",
   "applyLabel": "신청·예매하기",
-  "deadline": "문의 052-229-4736, 052-229-4731",
+  "deadline": "접수 마감 (12.9 10:00~12.14 17:00 선착순)",
   "isNew": true
  },
  {
@@ -610,19 +610,19 @@
   "fee": "",
   "ages": [],
   "ageNote": "동구 지역주민 · 프로그램별 12명 (연령 미기재)",
-  "apply": null,
+  "apply": "https://docs.google.com/forms/d/e/1FAIpQLSe7H10aMqbJ_KAa4OoPS3fezgmszEbXY0dDyhPJivGgL7RFYw/viewform",
   "applyLabel": "온라인 신청 (구글폼)",
   "deadline": "사전신청 필수 · 확정 문자를 받은 사람만 참여, 현장신청 불가 · 마감일 미기재",
   "isNew": true,
   "src": "https://www.instagram.com/p/DgzNR3MGAyi/",
-  "chk": "12.14 승인"
+  "chk": "12.15 확인"
  },
  {
   "id": 536,
   "isNew": true,
   "title": "화정다함께돌봄센터 2027년 1분기 주말이음터 프로그램 (요리·3D펜·방송댄스·하브루타)",
-  "start": "2027-01-01",
-  "end": "2027-03-31",
+  "start": "2027-01-03",
+  "end": "2027-03-28",
   "time": "토요일은 내가 요리사: 1~3월 둘째·넷째 주 토 10:00~11:30 / 3D 상상공작소: 1~3월 14:00~15:00(요일 미기재) / 둠칫둠칫 댄스댄스: 매주 일 10:00~11:00 / 하브루타 사고력 토론수업: 매주 일 11:00~12:00",
   "place": "화정다함께돌봄센터 (울산 동구 화정4가길 20, 2층)",
   "fee": "무료",
@@ -631,10 +631,287 @@
    "초등고학년"
   ],
   "ageNote": "요리·3D: 초등학생 1명+보호자 / 댄스: 초등 3학년 이상 / 하브루타: 초등 4~6학년",
-  "apply": "https://m.site.naver.com/2gyJf",
-  "applyLabel": "온라인 신청 (포스터 QR)",
-  "deadline": "선착순 (요리 7팀·3D 8팀·댄스 10명·하브루타 10명) · 신청 기간 미기재 · 문의 052-201-8797",
+  "apply": "https://linktr.ee/dadol24",
+  "applyLabel": "온라인 신청 (프로그램별 신청서)",
+  "deadline": "선착순 (요리 7팀·3D 8팀·댄스 10명·하브루타 10명) · 신청 결과 문자는 12.20부터 순차 발송 · 문의 052-201-8797",
   "src": "https://www.instagram.com/p/Dg65JaVgZPX/",
-  "chk": "12.15 승인"
+  "chk": "12.15 확인",
+  "days": [
+   "2027-01-03",
+   "2027-01-09",
+   "2027-01-10",
+   "2027-01-17",
+   "2027-01-23",
+   "2027-01-24",
+   "2027-01-31",
+   "2027-02-07",
+   "2027-02-13",
+   "2027-02-14",
+   "2027-02-21",
+   "2027-02-27",
+   "2027-02-28",
+   "2027-03-07",
+   "2027-03-13",
+   "2027-03-14",
+   "2027-03-21",
+   "2027-03-27",
+   "2027-03-28"
+  ],
+  "note": "3D 상상공작소 요일과 명절 휴강 여부는 센터에 확인해 주세요"
+ },
+ {
+  "id": 438,
+  "title": "울산어린이천문대 1월 일일 가족 프로그램 (밤하늘 여행)",
+  "days": [
+   "2027-01-17",
+   "2027-01-24"
+  ],
+  "start": "2027-01-17",
+  "end": "2027-01-24",
+  "time": "19:00~21:00",
+  "place": "울산어린이천문대",
+  "fee": "3인 1가족 기준 80,000원",
+  "paid": 1,
+  "ages": [
+   "가족전체"
+  ],
+  "ageNote": "가족 단위 / 회당 8팀",
+  "apply": "https://litt.ly/ulsanastro",
+  "applyLabel": "온라인 신청 (일일 가족 프로그램)",
+  "deadline": "회당 8팀",
+  "isNew": true,
+  "note": "우주 이야기, 망원경 조작, 가족 천체 관측. 2027년 1월부터 교육비 인상",
+  "src": "https://www.instagram.com/p/Df_oaR7kaye/",
+  "chk": "12.15 확인"
+ },
+ {
+  "id": 458,
+  "isNew": true,
+  "title": "지구마블 여행학교 – 중국 장가계 편 (울산동구가족센터)",
+  "days": [
+   "2026-12-16"
+  ],
+  "start": "2026-12-16",
+  "end": "2026-12-16",
+  "time": "10:00~11:30",
+  "place": "화정가족문화센터 4층",
+  "fee": "무료",
+  "ages": [
+   "가족전체"
+  ],
+  "ageNote": "지역주민 누구나",
+  "apply": null,
+  "applyLabel": "센터 홈페이지 또는 전화 접수 (052-232-3357)",
+  "deadline": "마감·정원 표기 없음",
+  "note": "1회차 12.9 중국 소개·교통편, 2회차 12.16 장가계 맛집 소개",
+  "src": "https://www.instagram.com/p/DgbaOudgTyC/",
+  "chk": "12.15 확인"
+ },
+ {
+  "id": 461,
+  "isNew": true,
+  "title": "울산시티투어 크리스마스 버스 (오너먼트 꾸미기·폴라로이드·산타 탑승)",
+  "days": [
+   "2026-12-16",
+   "2026-12-17",
+   "2026-12-18",
+   "2026-12-19",
+   "2026-12-20",
+   "2026-12-23",
+   "2026-12-24",
+   "2026-12-25",
+   "2026-12-26",
+   "2026-12-27"
+  ],
+  "start": "2026-12-16",
+  "end": "2026-12-27",
+  "time": "운행 시간 미확인",
+  "place": "울산시티투어 태화강 국가정원 코스 (태화강역·오산광장 정류장)",
+  "fee": "",
+  "ages": [],
+  "ageNote": "연령 표기 없음",
+  "apply": null,
+  "applyLabel": "시티투어 탑승 시 참여",
+  "deadline": "폴라로이드는 팀당 1매",
+  "note": "산타 탑승은 12.24~25. 버스 안 이벤트는 정차 중 진행",
+  "src": "https://www.instagram.com/p/DgZRg_WlFsZ/",
+  "chk": "12.15 확인"
+ },
+ {
+  "id": 478,
+  "title": "[농소농협 문화센터] 단동십훈 베이비 마사지[3-6개월]",
+  "start": "2027-01-21",
+  "end": "2027-01-21",
+  "time": "14:00 ~ 14:40",
+  "place": "농소농협 문화센터 (북구 매곡로 7)",
+  "fee": "5,000원",
+  "note": "교재비·재료비 별도",
+  "src": "https://culture.nongso.co.kr/sub2/sub3_view.htm?smenu=sub2&stitle=subtitle2_2&page=1&no=28586",
+  "chk": "12.15 확인",
+  "ages": [
+   "영유아"
+  ],
+  "ageNote": "",
+  "apply": "https://culture.nongso.co.kr/sub2/sub3_view.htm?smenu=sub2&stitle=subtitle2_2&page=1&no=28586",
+  "applyLabel": "신청 안내 보기",
+  "deadline": "접수 가능(12.15 확인)",
+  "isNew": true,
+  "paid": 1
+ },
+ {
+  "id": 499,
+  "isNew": true,
+  "title": "울산어린이천문대 일일 별자리 체험 프로그램",
+  "days": [
+   "2027-01-06",
+   "2027-01-26"
+  ],
+  "start": "2027-01-06",
+  "end": "2027-01-26",
+  "time": "19:00~20:30",
+  "place": "울산어린이천문대",
+  "fee": "1인 35,000원",
+  "paid": 1,
+  "ages": [
+   "초등저학년",
+   "초등고학년"
+  ],
+  "ageNote": "초등 1~6학년(아이만 참여)",
+  "apply": "https://litt.ly/ulsanastro",
+  "applyLabel": "온라인 신청(프로필 링크 → 일일 체험 프로그램, 또는 네이버 '울산어린이천문대' 검색)",
+  "deadline": "총 15명 선착순",
+  "note": "별자리 이야기와 망원경 천체 관측. 문의 052-212-0503",
+  "src": "https://www.instagram.com/p/DgjqqVsEb5r/",
+  "chk": "12.15 확인"
+ },
+ {
+  "id": 500,
+  "isNew": true,
+  "title": "울산어린이천문대 일일 체험 프로그램 〈달〉",
+  "days": [
+   "2026-12-23",
+   "2027-01-19"
+  ],
+  "start": "2026-12-23",
+  "end": "2027-01-19",
+  "time": "12.23(수) 18:50~20:20 / 1.19(화) 19:00~20:30",
+  "place": "울산어린이천문대",
+  "fee": "1인 35,000원",
+  "paid": 1,
+  "ages": [
+   "초등저학년",
+   "초등고학년"
+  ],
+  "ageNote": "초등 1~4학년(아이만 참여)",
+  "apply": "https://litt.ly/ulsanastro",
+  "applyLabel": "온라인 신청(프로필 링크 → '일일 달 프로그램 신청')",
+  "deadline": "15명",
+  "note": "달 이야기 강의와 망원경 달 관측. 날씨가 좋지 않으면 대체 프로그램 진행. 문의 052-212-0503",
+  "src": "https://www.instagram.com/p/Dgjkb8xEdTZ/",
+  "chk": "12.15 확인"
+ },
+ {
+  "id": 501,
+  "isNew": true,
+  "title": "울산어린이천문대 일일 태양 체험",
+  "days": [
+   "2026-12-19",
+   "2027-01-16"
+  ],
+  "start": "2026-12-19",
+  "end": "2027-01-16",
+  "time": "13:30~15:00",
+  "place": "울산어린이천문대",
+  "fee": "35,000원",
+  "paid": 1,
+  "ages": [
+   "초등저학년",
+   "초등고학년"
+  ],
+  "ageNote": "초등 1~6학년(아이만 참여)",
+  "apply": "https://litt.ly/ulsanastro",
+  "applyLabel": "온라인 신청 (일일 태양 체험)",
+  "deadline": "15명",
+  "note": "태양 이야기, 흑점, 망원경 태양 관측",
+  "src": "https://www.instagram.com/p/DgjkKiSEY5w/",
+  "chk": "12.15 확인"
+ },
+ {
+  "id": 504,
+  "isNew": true,
+  "paid": 1,
+  "title": "돌돌돌 북클럽 시즌4 마지막 도서 〈찌니주의보〉 (울산부모교육협동조합)",
+  "start": "2026-12-29",
+  "end": "2026-12-29",
+  "time": "10:00~12:00",
+  "place": "책빵자크르 (옥동 대공원입구로 9번길 24-11)",
+  "fee": "개별 참여 5,000원 (1인 1음료 주문, 개인 부담)",
+  "ages": [],
+  "ageNote": "연령 표기 없음",
+  "apply": null,
+  "applyLabel": "게시물 댓글로 신청",
+  "deadline": "개별 참여 4명",
+  "note": "주차는 울산대공원 정문 주차장(유료)",
+  "src": "https://www.instagram.com/p/DgkYhYqk83k/",
+  "chk": "12.15 확인"
+ },
+ {
+  "id": 513,
+  "title": "크리스마스 특별프로그램[메리 옹기 오르골]",
+  "start": "2026-12-25",
+  "end": "2026-12-26",
+  "time": "금·토요일 1회 10:00 ~ 11:00 / 2회 14:00 ~ 15:00",
+  "place": "외고산 옹기마을 옹기아카데미관",
+  "fee": "7,000원 / 1명 (온라인 예약 후 계좌이체)",
+  "src": "https://www.ulju.ulsan.kr/onggi/reservation/reservationView.do?searchCode1=onggi_academy&searchCode2=permanent&lecIdx=215&pageIndex=1",
+  "chk": "12.15 확인",
+  "ages": [
+   "가족전체"
+  ],
+  "ageNote": "전연령",
+  "apply": "https://www.ulju.ulsan.kr/onggi/reservation/reservationView.do?searchCode1=onggi_academy&searchCode2=permanent&lecIdx=215&pageIndex=1",
+  "applyLabel": "온라인 예약하기",
+  "deadline": "신청 ~12.24 17:00 · 온라인 접수만, 현장접수 불가 · 회당 50명",
+  "isNew": true,
+  "paid": 1
+ },
+ {
+  "id": 514,
+  "title": "[발효아카데미관] 크리스마스 특별프로그램",
+  "start": "2026-12-25",
+  "end": "2026-12-26",
+  "time": "금·토요일 1회 10:00 ~ 11:00 / 2회 14:00 ~ 15:00",
+  "place": "외고산옹기마을 발효아카데미관",
+  "fee": "10,000원 / 1명 (온라인 예약 후 계좌이체)",
+  "src": "https://www.ulju.ulsan.kr/onggi/reservation/reservationView.do?searchCode1=fermenta_academy&searchCode2=special&lecIdx=213&pageIndex=1",
+  "chk": "12.15 확인",
+  "ages": [
+   "초등저학년",
+   "초등고학년",
+   "성인"
+  ],
+  "ageNote": "성인 또는 성인 동반 어린이(어린이 단독 신청 불가), 권장 초등학생",
+  "apply": "https://www.ulju.ulsan.kr/onggi/reservation/reservationView.do?searchCode1=fermenta_academy&searchCode2=special&lecIdx=213&pageIndex=1",
+  "applyLabel": "온라인 예약하기",
+  "deadline": "신청 ~12.24 · 회당 30명",
+  "isNew": true,
+  "paid": 1
+ },
+ {
+  "id": 516,
+  "title": "구석구석 문화가 있는 날 <우리의 면을 펼치며> Day2 메리아트데이",
+  "start": "2026-12-20",
+  "end": "2026-12-20",
+  "time": "10:00~12:00 양모펠트 트리 오너먼트 / 13:00~15:00 어반스케치 팝업카드 / 15:00~17:00 자개공예 전통소품",
+  "place": "동구 해파랑 쉼터 (문화24 등록 주소: 울산 동구 해수욕장10길 21, 2층)",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/구석구석-문화가-있는-우리의-면을-3862",
+  "chk": "12.15 확인",
+  "ages": [],
+  "ageNote": "프로그램별 10명 (연령 미기재)",
+  "apply": "https://docs.google.com/forms/d/e/1FAIpQLSe7H10aMqbJ_KAa4OoPS3fezgmszEbXY0dDyhPJivGgL7RFYw/viewform",
+  "applyLabel": "온라인 신청 (구글폼)",
+  "deadline": "사전신청 필수 · 확정 문자를 받은 사람만 참여, 현장신청 불가 · 문의 010-9169-6258",
+  "isNew": true
  }
 ]
