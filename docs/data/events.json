@@ -99,18 +99,6 @@
   "cat": "perf"
  },
  {
-  "id": 334,
-  "title": "울산남구 구립교향악단 제112회 정기연주회",
-  "start": "2026-12-15",
-  "end": "2026-12-15",
-  "time": "19:30 ~ 21:30",
-  "place": "울산광역시 남구 번영로 200, 대공연장",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/울산남구-구립교향악단-정기연주회-3803",
-  "chk": "12.02 승인",
-  "cat": "perf"
- },
- {
   "id": 335,
   "title": "얼음공주의 겨울왕",
   "start": "2026-12-15",
@@ -198,18 +186,6 @@
   "chk": "12.02 승인",
   "paid": 1,
   "cat": "perf"
- },
- {
-  "id": 360,
-  "title": "햇빛 한 스푼, 어둠 세 스푼",
-  "start": "2026-11-25",
-  "end": "2026-12-15",
-  "time": "12:00 ~ 20:00",
-  "place": "울산 남구 삼산동 203-3, 1층 비모어",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/햇빛-스푼-어둠-스푼-3785",
-  "chk": "12.02 승인",
-  "cat": "exhib"
  },
  {
   "id": 361,
@@ -335,18 +311,6 @@
   "chk": "12.02 승인",
   "paid": 1,
   "cat": "perf"
- },
- {
-  "id": 443,
-  "title": "이서윤 초대전",
-  "start": "2026-11-29",
-  "end": "2026-12-15",
-  "time": "시간 미확인",
-  "place": "(지번주소) 울산 울주군 범서읍 망성리 산 121-1, 1층",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/이서윤-초대전-3815",
-  "chk": "12.02 승인",
-  "cat": "exhib"
  },
  {
   "id": 450,
@@ -936,20 +900,6 @@
   "chk": "12.15 확인"
  },
  {
-  "id": 545,
-  "cat": "perf",
-  "title": "울산플루티오케스트라 제6회 정기연주회",
-  "start": "2026-12-15",
-  "end": "2026-12-15",
-  "time": "19:30~21:10",
-  "place": "중구문화의전당 함월홀 (2층)",
-  "fee": "일반 20,000원 / 청소년 10,000원",
-  "note": "8세 이상 관람가 · 문의 010-3956-3190",
-  "src": "https://artscenter.junggu.ulsan.kr/01_Menu/01_view.do?searchCat1=PFMANC&prcValue=P0001892",
-  "chk": "12.15 확인",
-  "paid": 1
- },
- {
   "id": 546,
   "cat": "perf",
   "title": "크리스마스특집 씽어롱 뮤지컬 〈산타클로스와 브레멘음악대〉",
@@ -975,5 +925,29 @@
   "note": "공연 영상 상영 · 8세 이상 · 중구문화의전당 누리집 예매(~12.28 18:00, 1인 2매)",
   "src": "https://artscenter.junggu.ulsan.kr/01_Menu/01_view.do?searchCat1=PFMANC&prcValue=P0001914",
   "chk": "12.15 확인"
+ },
+ {
+  "id": -32,
+  "title": "project:ing",
+  "start": "2026-12-15",
+  "end": "2026-12-22",
+  "time": "11:00 ~ 18:00",
+  "place": "울산 중구 다운1길 5, 2층",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/project-ing-3873",
+  "chk": "12.16 자동 게시",
+  "cat": "exhib"
+ },
+ {
+  "id": -33,
+  "title": "소소하게 반짝이게",
+  "start": "2026-12-15",
+  "end": "2026-12-27",
+  "time": "11:00 ~ 18:00",
+  "place": "울산 중구 문화의거리 16, 문화의거리 16",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/소소하게-반짝이게-3872",
+  "chk": "12.16 자동 게시",
+  "cat": "exhib"
  }
 ]
