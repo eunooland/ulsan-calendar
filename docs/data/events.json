@@ -972,5 +972,17 @@
   "note": "12.12~27 주말·공휴일 운영 (울산 남구도시관리공사)",
   "src": "https://biz.heraldcorp.com/article/10965572",
   "chk": "12.16 확인"
+ },
+ {
+  "id": -34,
+  "title": "섬 아파트",
+  "start": "2026-12-15",
+  "end": "2026-12-21",
+  "time": "13:00 ~ 17:00",
+  "place": "울산 울주군 두동면 서하천전로 213, 뮤즈세움갤러리",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/아파트-3876",
+  "chk": "12.16 자동 게시",
+  "cat": "exhib"
  }
 ]
