@@ -258,6 +258,7 @@ mark{background:#ffe9a8;color:inherit;border-radius:3px}
     <div class="promo-head"><span class="promo-tag">공구</span><span class="promo-text"><b id="promoTitle"></b><small id="promoSub"></small></span></div>
     <div class="promo-links" id="promoLinks"></div>
   </div>
+  <div id="promoMore"></div>
 
   <main>
     <section id="v-home">
@@ -475,7 +476,7 @@ function go(v){
   document.querySelectorAll('.tab').forEach(function(b){b.setAttribute('aria-selected',b.dataset.t===v)});
   ['home','cal','exp','week'].forEach(function(n){$('v-'+n).hidden=n!==v});
   document.body.dataset.view=v;
-  if(v==='home')$('promoSlot').appendChild($('promo'));else document.querySelector('main').before($('promo'));
+  ['promo','promoMore'].forEach(function(i){if(v==='home')$('promoSlot').appendChild($(i));else document.querySelector('main').before($(i))});
   window.scrollTo(0,0);
 }
 function render(){renderHome();renderHead();renderStrip();renderMonth();renderList();renderExp();renderWeek();$('filterBtn').setAttribute('aria-pressed',st.gu!=='전체'||st.free)}
@@ -524,6 +525,12 @@ $('q').addEventListener('input',function(){st.q=this.value.trim();renderList()})
 function loadPromo(){
   fetch('data/promo.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(p){
     var ok=function(u){return /^https:\/\//.test(u||'')};
+    /* more: 기간이 정해진 추가 특가. from~until(한국 날짜) 동안만 공구 배너 아래에 보인다 */
+    var kd=new Date(Date.now()+324e5).toISOString().slice(0,10);
+    var md=function(s){var d=new Date(s+'T00:00:00Z');return (d.getUTCMonth()+1)+'월 '+d.getUTCDate()+'일('+'일월화수목금토'[d.getUTCDay()]+')'};
+    $('promoMore').innerHTML=(p&&p.more||[]).filter(function(m){return m&&m.title&&ok(m.url)&&m.until&&kd<=m.until&&!(m.from&&kd<m.from)}).map(function(m){
+      return '<div class="promo"><div class="promo-head"><span class="promo-tag">특가</span><span class="promo-text"><b>'+esc(m.title)+'</b><small>'+(m.from?md(m.from)+'~':'')+md(m.until)+'까지</small></span></div><div class="promo-links"><a class="main wide" href="'+esc(m.url)+'" target="_blank" rel="sponsored noopener">'+esc(m.label||'특가 보러가기')+'</a></div></div>';
+    }).join('');
     var at=p&&p.open?Date.parse(p.open):NaN,before=Date.now()<at,apply=!before&&!!p&&ok(p.url);
     /* links는 바로, openLinks(CS 채팅방 등)와 url(신청 링크)은 open 시각부터 보인다 */
     var links=(!before&&p&&p.openLinks||[]).concat(p&&p.links||[]).filter(function(l){return l&&l.label&&ok(l.url)});
