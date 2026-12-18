@@ -921,5 +921,90 @@
   "src": "https://www.ulsanculture.kr/webuser/exhibit/최미숙-닥종이-조형전-3879",
   "chk": "12.17 자동 게시",
   "cat": "exhib"
+ },
+ {
+  "cat": "event",
+  "title": "2026 크리스마스N(엔) 복합웰컴센터 (마술공연·산타 포토존)",
+  "start": "2026-12-25",
+  "end": "2026-12-25",
+  "time": "10:30~16:00",
+  "place": "울주군 영남알프스 복합웰컴센터 소공연장(야외)",
+  "fee": "무료",
+  "note": "10:30~11:00 포토존 / 11:00~12:00 마술공연 1회차 / 12:00~13:00 마술체험·포토타임 / 14:00~15:00 마술공연 2회차 / 15:00~16:00 마술체험·포토타임",
+  "src": "https://www.instagram.com/p/DhAR4YXRXYL/",
+  "chk": "12.18 승인",
+  "id": 550
+ },
+ {
+  "cat": "event",
+  "title": "2026 글로컬 아트마켓",
+  "start": "2026-12-17",
+  "end": "2026-12-20",
+  "time": "10:00~18:30",
+  "place": "장생포문화창고 4층",
+  "fee": "",
+  "note": "작가 작품 전시·판매 · 기념식 12.18(금) 17:00",
+  "src": "https://www.instagram.com/p/Dg_tmKTTPPL/",
+  "src2": "https://www.instagram.com/p/DhC_5qbTHAh/",
+  "chk": "12.18 승인",
+  "id": 551
+ },
+ {
+  "cat": "exhib",
+  "title": "슬도아트 대관공모선정전 《사람, 하는, 사람》 (이경희)",
+  "start": "2026-12-19",
+  "end": "2027-01-24",
+  "time": "10:00~18:00 (17:30 입장 마감)",
+  "place": "동구 슬도아트 갤러리 '아'",
+  "fee": "",
+  "closed": [
+   1
+  ],
+  "src": "https://www.instagram.com/p/DhCVQvMpUUA/",
+  "chk": "12.18 승인",
+  "id": 553
+ },
+ {
+  "cat": "exhib",
+  "title": "슬도아트 대관공모선정전 《물(物)·동(動)》 (이내강)",
+  "start": "2026-12-19",
+  "end": "2027-01-24",
+  "time": "10:00~18:00 (17:30 입장 마감)",
+  "place": "동구 슬도아트 갤러리 '도'",
+  "fee": "",
+  "closed": [
+   1
+  ],
+  "note": "관람객 접근에 반응하는 키네틱 설치 전시",
+  "src": "https://www.instagram.com/p/DhCU4rTJfbi/",
+  "chk": "12.18 승인",
+  "id": 554
+ },
+ {
+  "cat": "event",
+  "title": "2027 울산 런 페스타 (U-RUN)",
+  "start": "2027-05-16",
+  "end": "2027-05-16",
+  "time": "08:00",
+  "place": "울산 문수국제양궁장 일원",
+  "fee": "하프 50,000원 / 10km 45,000원 / 5km 40,000원",
+  "paid": 1,
+  "note": "참가 접수 12.22(화) 10:30부터 클투(CLTOO) 온라인 선착순, 총 8,000명 · 신청 https://cltoo.com/ko/product/471 · 누리집 https://www.ulsanrunfesta.com · 문의 052-295-7779",
+  "src": "https://www.instagram.com/p/Dg_26zMhgQ7/",
+  "chk": "12.18 승인",
+  "id": 555
+ },
+ {
+  "id": 556,
+  "cat": "event",
+  "title": "문수 야외 빙상장 개막 행사",
+  "start": "2026-12-24",
+  "end": "2026-12-24",
+  "time": "15:00",
+  "place": "남구 울산체육공원 문수호반광장",
+  "fee": "무료",
+  "note": "어린이 피겨스케이팅 공연·매직 벌룬 공연 · 개막 당일 입장료 무료",
+  "src": "https://www.instagram.com/p/DhE_BIKSw0c/",
+  "chk": "12.18 승인"
  }
 ]
