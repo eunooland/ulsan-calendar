@@ -88,19 +88,6 @@
   "id": 441
  },
  {
-  "id": 304,
-  "title": "활력톡톡 신나는 가요무대 2026년도 4학기",
-  "start": "2026-11-05",
-  "end": "2026-12-17",
-  "time": "15:00 ~ 16:30",
-  "place": "울산 울주군 온양읍 남창1길 13, 온양문화복지센터",
-  "fee": "유료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/활력톡톡-신나는-가요무대-년도-학기-3541",
-  "chk": "12.02 승인",
-  "paid": 1,
-  "cat": "perf"
- },
- {
   "id": 335,
   "title": "얼음공주의 겨울왕",
   "start": "2026-12-15",
@@ -109,31 +96,6 @@
   "place": "울산 중구 성안1길 101, 아트홀 마당",
   "fee": "유료",
   "src": "https://www.ulsanculture.kr/webuser/exhibit/얼음공주의-겨울왕-3759",
-  "chk": "12.02 승인",
-  "paid": 1,
-  "cat": "perf"
- },
- {
-  "id": 337,
-  "title": "「서울주 최신 영화 감상회」 12월 영화 <부활남: 더 레드>",
-  "start": "2026-12-17",
-  "end": "2026-12-17",
-  "time": "13:00 ~ 18:00",
-  "place": "울산 울주군 언양읍 언양로 40-7 (서울주문화센터), 서울주문화센터",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/서울주-최신-영화-감상회-영화-3783",
-  "chk": "12.02 승인",
-  "cat": "perf"
- },
- {
-  "id": 338,
-  "title": "<재즈 오디세이> - part 8. 아이비X조윤성 트리오",
-  "start": "2026-12-17",
-  "end": "2026-12-17",
-  "time": "19:30 ~ 21:00",
-  "place": "울산 중구 종가로 405 (중구 문화의 전당), 울산 중구문화의 전당",
-  "fee": "유료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/재즈-오디세이-part-아이비X조윤성-트리오-3691",
   "chk": "12.02 승인",
   "paid": 1,
   "cat": "perf"
@@ -324,18 +286,6 @@
   "src": "https://www.ulsanculture.kr/webuser/exhibit/Born-Tto-Die-죽기-위해-3823",
   "chk": "12.02 승인",
   "cat": "exhib"
- },
- {
-  "id": -1,
-  "title": "남구 거리음악회 연말 특집공연 <파이어주니어>",
-  "start": "2026-12-15",
-  "end": "2026-12-17",
-  "time": "시간 미확인",
-  "place": "울산광역시 남구 장생포고래로 110, 장생포 문화창고",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/남구-거리음악회-연말-특집공연-파이어주니어-3819",
-  "chk": "12.02 자동 게시",
-  "cat": "perf"
  },
  {
   "id": -2,
