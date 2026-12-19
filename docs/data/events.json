@@ -351,18 +351,6 @@
   "src2": "https://www.instagram.com/p/DgcilzPxKc0/"
  },
  {
-  "id": -8,
-  "title": "창작스튜디오131 레지던시 결과보고전 <남회귀선.zip>",
-  "start": "2026-12-04",
-  "end": "2026-12-18",
-  "time": "10:00 ~ 18:00",
-  "place": "울산 남구 장생포고래로 131 (장생포민원실), 창작스튜디오 장생포고래로 131",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/창작스튜디오-레지던시-결과보고전-남회귀선-zip-3836",
-  "chk": "12.06 자동 게시",
-  "cat": "exhib"
- },
- {
   "id": -9,
   "title": "연극 사랑해엄마-울산공연",
   "start": "2026-12-19",
@@ -523,18 +511,6 @@
   "cat": "perf"
  },
  {
-  "id": 491,
-  "cat": "exhib",
-  "title": "윤윤상 개인전 〈남회귀선.zip〉 (울산창작스튜디오 131 레지던시 결과보고전)",
-  "start": "2026-12-04",
-  "end": "2026-12-18",
-  "time": "미확인",
-  "place": "창작스튜디오 131 (장생포 고래로 131 작은미술관)",
-  "fee": "미확인",
-  "src": "https://www.instagram.com/p/DghFtkyGBd8/",
-  "chk": "12.13 승인"
- },
- {
   "id": 494,
   "cat": "perf",
   "title": "슬도아트 연말 공연",
@@ -599,19 +575,6 @@
   "place": "장생포문화창고 6층 소극장W",
   "fee": "무료 (자유입장)",
   "src": "https://www.instagram.com/p/Dgy5gT3zrer/",
-  "chk": "12.14 승인"
- },
- {
-  "id": 522,
-  "cat": "event",
-  "title": "신복도서관 산타우체국",
-  "start": "2026-12-15",
-  "end": "2026-12-18",
-  "time": "11:00~16:00",
-  "place": "신복도서관 1층 복도 및 야외공간",
-  "fee": "",
-  "note": "핀란드 산타에게 편지쓰기는 선착순 10명 · 책눈사람·책트리 포토존, 크리스마스 도서 큐레이션",
-  "src": "https://www.instagram.com/p/DgygagPCsSP/",
   "chk": "12.14 승인"
  },
  {
@@ -786,20 +749,6 @@
   "src": "https://artscenter.junggu.ulsan.kr/01_Menu/01_view.do?searchCat1=PFMANC&prcValue=P0001894",
   "chk": "12.15 확인",
   "note": "3세 이상 관람가 · 문의 010-2859-5454"
- },
- {
-  "id": 339,
-  "title": "울산시립교향악단 2026 송년음악회〈환희의 송가〉",
-  "start": "2026-12-18",
-  "end": "2026-12-18",
-  "time": "19:30",
-  "place": "울산문화예술회관 대공연장",
-  "fee": "R석 20,000원 / S석 15,000원 / A석 10,000원",
-  "src": "https://www.instagram.com/p/DgZmZl4mtNV/",
-  "chk": "12.15 확인",
-  "paid": 1,
-  "cat": "perf",
-  "note": "초등학생 이상. 전석 매진, 2층 약 100석 추가 개방 예정(일정은 문화예술회관 홈페이지 확인)"
  },
  {
   "id": 401,
@@ -1017,6 +966,18 @@
   "fee": "무료",
   "src": "https://www.ulsanculture.kr/webuser/exhibit/이내강-Textures-of-Things-3880",
   "chk": "12.18 자동 게시",
+  "cat": "exhib"
+ },
+ {
+  "id": -37,
+  "title": "<300G 변천_아름다움> 비나리",
+  "start": "2026-12-21",
+  "end": "2027-01-04",
+  "time": "11:00 ~ 18:00",
+  "place": "울산 중구 장춘로 98 (한울빌라), 1층 1호",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/변천-아름다움-비나리-3883",
+  "chk": "12.19 자동 게시",
   "cat": "exhib"
  }
 ]
