@@ -101,18 +101,6 @@
   "cat": "perf"
  },
  {
-  "id": 340,
-  "title": "두번째 팡파레",
-  "start": "2026-12-19",
-  "end": "2026-12-19",
-  "time": "19:00 ~ 21:00",
-  "place": "울산 북구 천곡남로 86 (쇠부리체육센터), 쇠부리체육센터",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/두번째-팡파레-3607",
-  "chk": "12.02 승인",
-  "cat": "perf"
- },
- {
   "id": 341,
   "title": "메리크리스마스 산타할아버지",
   "start": "2026-12-20",
@@ -223,31 +211,6 @@
   "src": "https://www.ulsanculture.kr/webuser/exhibit/연극-꽃의-비밀-3589",
   "chk": "12.02 승인",
   "paid": 1,
-  "cat": "perf"
- },
- {
-  "id": 424,
-  "title": "사의 찬미",
-  "start": "2026-12-19",
-  "end": "2026-12-19",
-  "time": "15:00 ~ 20:40",
-  "place": "울산 북구 산업로 1000 (문화예술회관)",
-  "fee": "유료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/사의-찬미-3807",
-  "chk": "12.02 승인",
-  "paid": 1,
-  "cat": "perf"
- },
- {
-  "id": 425,
-  "title": "소프라노 성은혜의 세 번째 이야기 <은혜의 노래>",
-  "start": "2026-12-19",
-  "end": "2026-12-19",
-  "time": "19:00 ~ 20:20",
-  "place": "울산 중구 종가로 405 (중구 문화의 전당), 중구문화의전당",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/소프라노-성은혜의-번째-이야기-은혜의-3804",
-  "chk": "12.02 승인",
   "cat": "perf"
  },
  {
@@ -412,19 +375,6 @@
   "cat": "event"
  },
  {
-  "id": -18,
-  "title": "가족음악극 <스크루지의 뜻밖의 크리스마스>",
-  "start": "2026-12-19",
-  "end": "2026-12-19",
-  "time": "19:00 ~ 20:30",
-  "place": "울산 울주군 범서읍 천상중앙길 36 (울주문화예술회관), 울주문화예술회관",
-  "fee": "유료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/가족음악극-스크루지의-뜻밖의-크리스마스-3855",
-  "chk": "12.11 자동 게시",
-  "paid": 1,
-  "cat": "perf"
- },
- {
   "id": -19,
   "title": "2026 야간경관전시<포슬>",
   "start": "2026-12-22",
@@ -471,18 +421,6 @@
   "place": "울산 남구 남부순환도로 111 (울산광역시교육연구정보원, 울산과학관), 울산과학관",
   "fee": "무료",
   "src": "https://www.ulsanculture.kr/webuser/exhibit/동화지향적-초대전-레이어-Layer-3859",
-  "chk": "12.11 자동 게시",
-  "cat": "exhib"
- },
- {
-  "id": -23,
-  "title": "Still Working",
-  "start": "2026-12-13",
-  "end": "2026-12-19",
-  "time": "11:00 ~ 18:00",
-  "place": "울산 남구 돋질로230번길 12-1, 갤러리큐",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/Still-Working-3858",
   "chk": "12.11 자동 게시",
   "cat": "exhib"
  },
@@ -553,19 +491,6 @@
   "chk": "12.14 승인"
  },
  {
-  "id": 520,
-  "cat": "perf",
-  "title": "락 다이브 인 울산",
-  "start": "2026-12-19",
-  "end": "2026-12-19",
-  "time": "19:30~21:30",
-  "place": "로얄앵커 (중구 문화의거리 9)",
-  "fee": "사전 예매 15,000원 / 현장 20,000원",
-  "paid": 1,
-  "src": "https://nol.yanolja.com/ticket/products/26017629",
-  "chk": "12.14 승인"
- },
- {
   "id": 521,
   "cat": "perf",
   "title": "음악의 순간 : 우리들의 멜로디 (시민음악 아카데미 성과연주회)",
@@ -592,19 +517,6 @@
   "note": "12.18(금) 추교준 '건반 위의 사유, 피아노로 읽는 음악, 소리로 듣는 이야기' / 12.30(수) 금난새 '창의적인 예술 경영'",
   "src": "https://www.instagram.com/p/DgtR7lPkxps/",
   "chk": "12.14 승인"
- },
- {
-  "id": 528,
-  "cat": "perf",
-  "title": "메리동구데이 Day1 문화가 있는 날 결과공유회 · 연말 어쿠스틱 미니콘서트",
-  "start": "2026-12-19",
-  "end": "2026-12-19",
-  "time": "19:00~21:00",
-  "place": "청년스테이지ON (동구)",
-  "fee": "",
-  "note": "지역주민 40명 대상(그림책 프로그램 참여자 우선) · 사전신청 필수, 현장신청 불가 · 신청 https://docs.google.com/forms/d/e/1FAIpQLSe7H10aMqbJ_KAa4OoPS3fezgmszEbXY0dDyhPJivGgL7RFYw/viewform · 그림책 결과물 전시, HD라이언즈 초청공연, 길기판&공룡운율 공연",
-  "src": "https://www.instagram.com/p/DgzNR3MGAyi/",
-  "chk": "12.15 확인"
  },
  {
   "id": -29,
@@ -641,19 +553,6 @@
   "src": "https://www.ulsanculture.kr/webuser/exhibit/느리게-이어지는-3869",
   "chk": "12.15 자동 게시",
   "cat": "exhib"
- },
- {
-  "id": 537,
-  "cat": "perf",
-  "title": "2026 한일문화교류공연 (울산·구마모토)",
-  "start": "2026-12-19",
-  "end": "2026-12-19",
-  "time": "19:00",
-  "place": "울산MBC 공개홀",
-  "fee": "",
-  "note": "일본 노가쿠·전통 공연, 울산 처용무·학춤. 관람 신청 네이버폼 https://form.naver.com/response/CCC9PR7GCqR · 관람객 기념품",
-  "src": "https://www.instagram.com/p/Dg8nUweyBb7/",
-  "chk": "12.15 승인"
  },
  {
   "id": 538,
@@ -709,19 +608,6 @@
   "fee": "",
   "note": "대우여객자동차 × 울산알리미. 실내장식 12.27까지, 외부 랩핑 12.31까지",
   "src": "https://www.instagram.com/p/DgpNBSNzqkh/",
-  "chk": "12.15 승인"
- },
- {
-  "id": 542,
-  "cat": "perf",
-  "title": "남목도서관 송년 작은음악회",
-  "start": "2026-12-19",
-  "end": "2026-12-19",
-  "time": "18:00",
-  "place": "동구 남목도서관 3층 다목적실",
-  "fee": "",
-  "note": "온라인 선착순 사전 신청으로 안내됨",
-  "src": "https://www.instagram.com/p/Dg6Qvycmcn9/",
   "chk": "12.15 승인"
  },
  {

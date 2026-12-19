@@ -107,26 +107,6 @@
   "chk": "11.30 승인"
  },
  {
-  "id": 446,
-  "title": "울산대곡박물관 토요 어린이 체험학습 〈사부작 톡톡! 유물 놀이터 – 문방사우 멋쟁이 친구들〉",
-  "start": "2026-12-19",
-  "end": "2026-12-19",
-  "time": "14:00~15:30",
-  "place": "울산대곡박물관",
-  "fee": "미확인",
-  "ages": [
-   "영유아",
-   "초등저학년"
-  ],
-  "ageNote": "7세~초등학교 3학년, 최대 20명. 자개 수첩 만들기·볼펜 꾸미기",
-  "apply": "https://ulsan.go.kr/y/yes/main.do",
-  "applyLabel": "온라인 신청(울산모아 통합예약)",
-  "deadline": "신청 12.1(화) 09:00 ~ 12.18(금) 17:00, 최대 20명",
-  "isNew": true,
-  "src": "https://www.instagram.com/p/DgWSvv6Iz8k/",
-  "chk": "11.30 승인"
- },
- {
   "id": 407,
   "title": "[문화예술교육상주단체] 미술체험 교실 아트랩",
   "start": "2026-06-02",
@@ -256,25 +236,6 @@
   "apply": "https://www.ulju.ulsan.kr/onggi/reservation/reservationView.do?searchCode1=folklore_museum&searchCode2=education&lecIdx=209&pageIndex=1",
   "applyLabel": "온라인 예약하기",
   "deadline": "신청 ~12.27",
-  "isNew": true
- },
- {
-  "id": -3,
-  "title": "12월 토요문화강좌 <동지, 새해를 여는 마음 - 크리스마스 리스 만들기>",
-  "start": "2026-12-19",
-  "end": "2026-12-19",
-  "time": "10:00~12:00 / 14:00~16:00",
-  "place": "울산 남구 두왕로 277 (박물관), 울산박물관",
-  "fee": "수강료 무료, 재료비 18,000원 별도",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/토요문화강좌-동지-새해를-여는-마음-3824",
-  "chk": "12.15 확인",
-  "ages": [
-   "성인"
-  ],
-  "ageNote": "성인 44명(회당 22명)",
-  "apply": "https://ulsan.go.kr/y/yes/search.do?ctgry=F300&kwd=%EC%9A%B8%EC%82%B0%EB%B0%95%EB%AC%BC%EA%B4%80",
-  "applyLabel": "신청·예매하기",
-  "deadline": "접수 마감 (12.9 10:00~12.14 17:00 선착순)",
   "isNew": true
  },
  {
@@ -419,25 +380,6 @@
   "end": "2026-12-20"
  },
  {
-  "id": -15,
-  "title": "암각화공작소",
-  "start": "2026-12-19",
-  "end": "2026-12-19",
-  "time": "14:00 ~ 16:00",
-  "place": "울산 울주군 두동면 반구대안길 254 (울산암각화전시관), 울산암각화박물관",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/암각화공작소-3847",
-  "chk": "12.09 자동 게시",
-  "ages": [
-   "가족전체"
-  ],
-  "ageNote": "이 '단체'로 표기되어 있으나, 본 프로그램은 가족 대상 프로그램입니다. 기관 및 일반 단체는 참여하실 수",
-  "apply": "https://ulsan.go.kr/y/yes/page.do?mnu_code=F401&step=step01&rsrcUnqId=EXP_0000000000000067",
-  "applyLabel": "신청·예매하기",
-  "deadline": "문의 052-229-4794",
-  "isNew": true
- },
- {
   "id": -25,
   "title": "[울산옹기박물관] 크리스마스 특별프로그램 <반짝반짝 리스 DIY>",
   "start": "2026-12-25",
@@ -530,40 +472,6 @@
   "isNew": true,
   "src": "https://www.instagram.com/p/Dg1i_GnEs9X/",
   "chk": "12.14 승인"
- },
- {
-  "id": 525,
-  "title": "울산정원지원센터 〈정원, 크리스마스를 담다〉 (리스·유리병 정원 만들기)",
-  "start": "2026-12-19",
-  "end": "2026-12-19",
-  "time": "11:00 / 14:00 / 16:00 (회당 1시간)",
-  "place": "울산정원지원센터",
-  "fee": "",
-  "ages": [],
-  "ageNote": "프로그램별 회당 30명, 총 180명",
-  "apply": "https://www.ulsan.go.kr/ugarden/user/main.do",
-  "applyLabel": "온라인 신청",
-  "deadline": "12.14부터 누리집 접수 · 잔여석은 당일 현장 접수",
-  "isNew": true,
-  "src": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2414076",
-  "chk": "12.14 승인"
- },
- {
-  "id": 527,
-  "title": "메리동구데이 Day1 〈함께 요리해요, 커뮤니티 식탁〉 (구석구석 문화가 있는 날)",
-  "start": "2026-12-19",
-  "end": "2026-12-19",
-  "time": "1부 10:00~13:00 (올리브 요리) / 2부 14:00~17:00 (토마토 요리)",
-  "place": "명덕마을복합문화광장 1층 공유주방",
-  "fee": "",
-  "ages": [],
-  "ageNote": "동구 지역주민 · 프로그램별 12명 (연령 미기재)",
-  "apply": "https://docs.google.com/forms/d/e/1FAIpQLSe7H10aMqbJ_KAa4OoPS3fezgmszEbXY0dDyhPJivGgL7RFYw/viewform",
-  "applyLabel": "온라인 신청 (구글폼)",
-  "deadline": "사전신청 필수 · 확정 문자를 받은 사람만 참여, 현장신청 불가 · 마감일 미기재",
-  "isNew": true,
-  "src": "https://www.instagram.com/p/DgzNR3MGAyi/",
-  "chk": "12.15 확인"
  },
  {
   "id": 536,
