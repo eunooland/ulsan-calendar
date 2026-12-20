@@ -101,19 +101,6 @@
   "cat": "perf"
  },
  {
-  "id": 341,
-  "title": "메리크리스마스 산타할아버지",
-  "start": "2026-12-20",
-  "end": "2026-12-20",
-  "time": "13:00 ~ 17:00",
-  "place": "울산 북구 산업로 1000 (문화예술회관), 울산 북구 문화예술회관",
-  "fee": "유료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/메리크리스마스-산타할아버지-3797",
-  "chk": "12.02 승인",
-  "paid": 1,
-  "cat": "perf"
- },
- {
   "id": 342,
   "title": "황수미X이동규-이토록 아름다운 겨울",
   "start": "2026-12-23",
@@ -314,19 +301,6 @@
   "src2": "https://www.instagram.com/p/DgcilzPxKc0/"
  },
  {
-  "id": -9,
-  "title": "연극 사랑해엄마-울산공연",
-  "start": "2026-12-19",
-  "end": "2026-12-20",
-  "time": "18:00 ~ 20:00",
-  "place": "울산광역시 남구 번영로 200, 대공연장",
-  "fee": "유료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/연극-사랑해엄마-울산공연-3827",
-  "chk": "12.07 자동 게시",
-  "paid": 1,
-  "cat": "perf"
- },
- {
   "id": -12,
   "title": "13th 조원채 개인전《After X》",
   "start": "2026-12-29",
@@ -348,18 +322,6 @@
   "fee": "무료",
   "src": "https://www.ulsanculture.kr/webuser/exhibit/젊은예술가회-단체전-Born-to-Die-3845",
   "chk": "12.09 자동 게시",
-  "cat": "exhib"
- },
- {
-  "id": -16,
-  "title": "중구생활문화센터 \"흙 한줌에 담은 그때 그 시절\"",
-  "start": "2026-12-08",
-  "end": "2026-12-20",
-  "time": "10:00 ~ 21:00",
-  "place": "울산 중구 중앙길 161, 중구생활문화센터",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/중구생활문화센터-한줌에-담은-그때-시절-3849",
-  "chk": "12.10 자동 게시",
   "cat": "exhib"
  },
  {
@@ -449,35 +411,6 @@
   "cat": "perf"
  },
  {
-  "id": 494,
-  "cat": "perf",
-  "title": "슬도아트 연말 공연",
-  "days": [
-   "2026-12-12",
-   "2026-12-13",
-   "2026-12-19",
-   "2026-12-20"
-  ],
-  "time": "13:30~16:00",
-  "place": "슬도아트",
-  "fee": "미확인",
-  "src": "https://www.instagram.com/p/Dgg56WIEuhx/",
-  "chk": "12.13 승인",
-  "note": "현장 참여"
- },
- {
-  "id": 518,
-  "cat": "event",
-  "title": "대숲 미디어 파사드 〈울산, 빛으로 흐르다〉",
-  "start": "2026-12-15",
-  "end": "2026-12-20",
-  "time": "18:00~22:00 (20분 간격 반복 상영)",
-  "place": "태화강국가정원 나비마당 (십리대숲 인근)",
-  "fee": "",
-  "src": "https://www.fnnews.com/news/202612011413066948",
-  "chk": "12.14 승인"
- },
- {
   "id": 519,
   "cat": "event",
   "title": "2026 송년제야 및 신년 맞이 (타종식·송년음악회·미디어쇼)",
@@ -488,18 +421,6 @@
   "fee": "",
   "note": "부대행사: 복 맞이 장터·먹거리 장터, 신년운세·타로, 소망지 걸기, 포토존, 현장 라디오 콘서트",
   "src": "https://www.fnnews.com/news/202612011413066948",
-  "chk": "12.14 승인"
- },
- {
-  "id": 521,
-  "cat": "perf",
-  "title": "음악의 순간 : 우리들의 멜로디 (시민음악 아카데미 성과연주회)",
-  "start": "2026-12-20",
-  "end": "2026-12-20",
-  "time": "14:00",
-  "place": "장생포문화창고 6층 소극장W",
-  "fee": "무료 (자유입장)",
-  "src": "https://www.instagram.com/p/Dgy5gT3zrer/",
   "chk": "12.14 승인"
  },
  {
@@ -609,32 +530,6 @@
   "note": "대우여객자동차 × 울산알리미. 실내장식 12.27까지, 외부 랩핑 12.31까지",
   "src": "https://www.instagram.com/p/DgpNBSNzqkh/",
   "chk": "12.15 승인"
- },
- {
-  "id": 543,
-  "cat": "exhib",
-  "title": "울산 태화수석회 48주년 회원전",
-  "start": "2026-12-17",
-  "end": "2026-12-20",
-  "time": "09:00~17:50",
-  "place": "중구문화의전당 별빛마루 (1층)",
-  "fee": "무료",
-  "src": "https://artscenter.junggu.ulsan.kr/01_Menu/02_view.do?searchCat1=EXHBIT&prcValue=P0001909",
-  "chk": "12.15 확인",
-  "note": "문의 010-4074-8754"
- },
- {
-  "id": 544,
-  "cat": "perf",
-  "title": "울주시니어합창단 제4회 정기연주회",
-  "start": "2026-12-20",
-  "end": "2026-12-20",
-  "time": "17:00~18:00",
-  "place": "중구문화의전당 함월홀",
-  "fee": "무료",
-  "src": "https://artscenter.junggu.ulsan.kr/01_Menu/01_view.do?searchCat1=PFMANC&prcValue=P0001894",
-  "chk": "12.15 확인",
-  "note": "3세 이상 관람가 · 문의 010-2859-5454"
  },
  {
   "id": 401,
@@ -769,20 +664,6 @@
   "src": "https://www.instagram.com/p/DhAR4YXRXYL/",
   "chk": "12.18 승인",
   "id": 550
- },
- {
-  "cat": "event",
-  "title": "2026 글로컬 아트마켓",
-  "start": "2026-12-17",
-  "end": "2026-12-20",
-  "time": "10:00~18:30",
-  "place": "장생포문화창고 4층",
-  "fee": "",
-  "note": "작가 작품 전시·판매 · 기념식 12.18(금) 17:00",
-  "src": "https://www.instagram.com/p/Dg_tmKTTPPL/",
-  "src2": "https://www.instagram.com/p/DhC_5qbTHAh/",
-  "chk": "12.18 승인",
-  "id": 551
  },
  {
   "cat": "exhib",

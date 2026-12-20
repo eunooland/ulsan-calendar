@@ -354,32 +354,6 @@
   "paid": 1
  },
  {
-  "id": 488,
-  "title": "울산시립미술관 전시 연계 어린이 교육 〈빛이 머무는 작은 미술관〉",
-  "days": [
-   "2026-12-12",
-   "2026-12-13",
-   "2026-12-19",
-   "2026-12-20"
-  ],
-  "time": "10:30~12:00 / 12:30~14:00",
-  "place": "울산시립미술관 1전시실, 3교육실",
-  "fee": "미확인",
-  "src": "https://www.instagram.com/p/DghK_19y9Ki/",
-  "chk": "12.07 승인",
-  "ages": [
-   "초등저학년",
-   "초등고학년"
-  ],
-  "ageNote": "초등학생, 회당 15명",
-  "apply": "https://ulsan.go.kr/y/yes/main.do",
-  "applyLabel": "울산모아 온라인 신청",
-  "deadline": "신청 12.7(월) 10:00 ~ 12.11(금) 17:00, 선착순(전화 접수 불가)",
-  "isNew": true,
-  "start": "2026-12-12",
-  "end": "2026-12-20"
- },
- {
   "id": -25,
   "title": "[울산옹기박물관] 크리스마스 특별프로그램 <반짝반짝 리스 DIY>",
   "start": "2026-12-25",
@@ -455,23 +429,6 @@
   "applyLabel": "현장 접수",
   "deadline": "",
   "isNew": true
- },
- {
-  "id": 524,
-  "title": "울산박물관 동지 전통문화행사 〈복(福)닥복닥 동지〉",
-  "start": "2026-12-20",
-  "end": "2026-12-20",
-  "time": "10:00~17:00",
-  "place": "울산박물관 2층 강당홀",
-  "fee": "무료",
-  "ages": [],
-  "ageNote": "게시물에 대상 연령 없음 · 동지책력·액막이 명태·금박 부적·초롱등 만들기, 팥붕어빵 나눔",
-  "apply": null,
-  "applyLabel": "현장 참여",
-  "deadline": "현장 선착순",
-  "isNew": true,
-  "src": "https://www.instagram.com/p/Dg1i_GnEs9X/",
-  "chk": "12.14 승인"
  },
  {
   "id": 536,
@@ -729,23 +686,6 @@
   "deadline": "신청 ~12.24 · 회당 30명",
   "isNew": true,
   "paid": 1
- },
- {
-  "id": 516,
-  "title": "구석구석 문화가 있는 날 <우리의 면을 펼치며> Day2 메리아트데이",
-  "start": "2026-12-20",
-  "end": "2026-12-20",
-  "time": "10:00~12:00 양모펠트 트리 오너먼트 / 13:00~15:00 어반스케치 팝업카드 / 15:00~17:00 자개공예 전통소품",
-  "place": "동구 해파랑 쉼터 (문화24 등록 주소: 울산 동구 해수욕장10길 21, 2층)",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/구석구석-문화가-있는-우리의-면을-3862",
-  "chk": "12.15 확인",
-  "ages": [],
-  "ageNote": "프로그램별 10명 (연령 미기재)",
-  "apply": "https://docs.google.com/forms/d/e/1FAIpQLSe7H10aMqbJ_KAa4OoPS3fezgmszEbXY0dDyhPJivGgL7RFYw/viewform",
-  "applyLabel": "온라인 신청 (구글폼)",
-  "deadline": "사전신청 필수 · 확정 문자를 받은 사람만 참여, 현장신청 불가 · 문의 010-9169-6258",
-  "isNew": true
  },
  {
   "id": 517,
