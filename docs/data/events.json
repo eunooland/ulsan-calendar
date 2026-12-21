@@ -746,5 +746,29 @@
   "src": "https://www.ulsanculture.kr/webuser/exhibit/변천-아름다움-비나리-3883",
   "chk": "12.19 자동 게시",
   "cat": "exhib"
+ },
+ {
+  "id": -38,
+  "title": "인디 뮤직 페스타 2026",
+  "start": "2026-12-26",
+  "end": "2026-12-26",
+  "time": "19:30 ~ 22:00",
+  "place": "울산광역시 중구 문화의거리 9, 2층",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/인디-뮤직-페스타-3884",
+  "chk": "12.21 자동 게시",
+  "cat": "perf"
+ },
+ {
+  "id": -39,
+  "title": "Queer Survival_별종으로 살아남기",
+  "start": "2026-12-21",
+  "end": "2027-01-15",
+  "time": "12:00 ~ 20:00",
+  "place": "울산 남구 삼산동 203-3, 1층 비모어",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/Queer-Survival-별종으로-살아남기-3885",
+  "chk": "12.21 자동 게시",
+  "cat": "exhib"
  }
 ]
