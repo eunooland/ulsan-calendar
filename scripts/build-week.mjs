@@ -103,25 +103,6 @@ function item(o, last, isWeek) {
   return `  <article class="card item" id="e${x.id}">\n    <h3>${esc(x.title)}</h3>\n    ${lines.join('\n    ')}\n    <div class="links">${links(o)}</div>\n  </article>`;
 }
 
-// 검색엔진용 행사 정보(schema.org Event). 확인된 값만 넣고, 모르는 값은 뺀다
-function eventData(o, url) {
-  const { x } = o;
-  const end = x.days ? x.days.at(-1) : x.end;
-  const one = (x.days ? x.days.length : span(x)) === 1;
-  const t = one && String(x.time || '').match(/^(\d\d:\d\d)(?:\s*~\s*(\d\d:\d\d))?(?=$|\s*\()/);
-  const gu = guOf(x.place);
-  const full = /^(?:울산|울주|[중남동북]구).*\d/.test(x.place) ? x.place.replace(/\s*\(.*$/, '').replace(/,.*$/, '').trim() : '';
-  const d = {
-    '@type': 'Event', name: x.title, url: url + '#e' + x.id,
-    startDate: t ? `${x.days ? x.days[0] : x.start}T${t[1]}:00+09:00` : x.days ? o.hit[0] : x.start,
-    endDate: t && t[2] > t[1] ? `${end}T${t[2]}:00+09:00` : end,
-    eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
-    location: { '@type': 'Place', name: venue(x.place), address: { '@type': 'PostalAddress', ...(full ? { streetAddress: full } : {}), ...(gu ? { addressLocality: gu === '울주' ? '울주군' : gu } : {}), addressRegion: '울산광역시', addressCountry: 'KR' } },
-  };
-  if (isFree(x.fee)) d.isAccessibleForFree = true;
-  return d;
-}
-
 function page({ file, days, heading, name, isWeek }) {
 const URL_SELF = BASE + '/ulsan-calendar/' + file;
 const first = days[0], last = days.at(-1);
@@ -141,7 +122,7 @@ const longRows = long.map((o) => {
 
 const period = range(first, last);
 const title = `${name} 울산 행사·축제·체험 일정${isWeek ? ` (${period})` : first.slice(0, 4) === today.slice(0, 4) ? ` (${first.slice(0, 4)})` : ""} · 울사이드 캘린더`;
-const data = isWeek ? "" : `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@graph": near.filter((o) => o.k !== "exhib").map((o) => eventData(o, URL_SELF)) }).replace(/</g, "\\u003c")}</script>\n`;
+// 이번 주 일정은 이번 달 페이지와 목록이 겹쳐서 검색 대상과 광고에서 뺀다(화면은 그대로)
 const counts = sections.map((s) => `${s.name} ${s.list.length}건`).join(', ');
 const desc = `${period} 울산 ${counts}. 날짜·장소·요금과 원문·신청 링크를 한 번에 확인하세요.`;
 
@@ -155,7 +136,7 @@ const html = `<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${title}</title>
-<meta name="description" content="${esc(desc)}">
+${isWeek ? '<meta name="robots" content="noindex">\n' : ''}<meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${URL_SELF}">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
@@ -188,16 +169,16 @@ const html = `<!doctype html>
 .long li{padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
 .long span{display:block;font-size:12.5px;color:var(--muted)}
 </style>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9472434336102585"
+${isWeek ? '' : `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9472434336102585"
      crossorigin="anonymous"></script>
-<!-- Google 애널리틱스 (공개 주소에서만 집계) -->
+`}<!-- Google 애널리틱스 (공개 주소에서만 집계) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-G9MQWPMYTC"></script>
 <script>
 if(location.hostname!=='eunooland.github.io')window['ga-disable-G-G9MQWPMYTC']=true;
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
 gtag('js',new Date());gtag('config','G-G9MQWPMYTC');
 </script>
-${data}</head>
+</head>
 <body class="p-week">
 <header><div class="wrap"><h1>${heading}</h1><p><a href="/">울사이드 캘린더</a> · ${day(first)}~${day(last)}</p></div></header>
 <main class="wrap">
@@ -251,7 +232,7 @@ if (before['index.html']) {
 
   // 사이트맵: 내용이 바뀐 페이지만 수정 날짜를 오늘로
   const old = read('sitemap.xml');
-  const rows = FILES.map((f) => {
+  const rows = FILES.filter((f) => f !== weekFile).map((f) => {
     const loc = BASE + '/ulsan-calendar/' + (f === 'index.html' ? '' : f);
     const prev = (old.match(new RegExp('<loc>' + loc.replace(/[.]/g, '\\.') + '</loc><lastmod>([^<]+)')) || [])[1];
     return `  <url><loc>${loc}</loc><lastmod>${prev && before[f] === read(f) ? prev : today}</lastmod></url>`;
