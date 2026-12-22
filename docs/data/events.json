@@ -759,5 +759,17 @@
   "src": "https://www.ulsanculture.kr/webuser/exhibit/fluid-flow-float-3871",
   "chk": "12.22 자동 게시",
   "cat": "exhib"
+ },
+ {
+  "id": -42,
+  "title": "한국에너지공단 특별전 <오래 쓰는 마음>",
+  "start": "2026-12-21",
+  "end": "2027-02-26",
+  "time": "09:00 ~ 18:00",
+  "place": "울산 중구 종가로 323, 한국에너지공단 1층 NEXTAGE",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/한국에너지공단-특별전-오래-쓰는-마음-3889",
+  "chk": "12.22 자동 게시",
+  "cat": "exhib"
  }
 ]
