@@ -363,18 +363,6 @@
   "note": "우천 예보로 일정 변경(당초 12.14~1.20). 장소: 간절곶 공원 일대"
  },
  {
-  "id": -21,
-  "title": "제16회 국악연주단 민들레 정기공연 “울산얼씨Goo~~d !! “",
-  "start": "2026-12-21",
-  "end": "2026-12-21",
-  "time": "19:30 ~ 20:20",
-  "place": "울산 중구 성안1길 101, 아트홀마당",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/국악연주단-민들레-정기공연-울산얼씨Goo-3857",
-  "chk": "12.11 자동 게시",
-  "cat": "perf"
- },
- {
   "id": -22,
   "title": "동화지향적 초대전《레이어 유(Layer U)》",
   "start": "2026-12-05",
@@ -397,18 +385,6 @@
   "src": "https://www.ulsanculture.kr/webuser/exhibit/파토스-포르멜-볼라드와-펜스-3846",
   "chk": "12.11 자동 게시",
   "cat": "exhib"
- },
- {
-  "id": -28,
-  "title": "울산윈드오케스트라 찾아가는 예술단",
-  "start": "2026-12-21",
-  "end": "2026-12-21",
-  "time": "14:30 ~ 15:50",
-  "place": "울산 중구 도화골15길 15 (울산고등학교), 동원 문화관",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/울산윈드오케스트라-찾아가는-예술단-3863",
-  "chk": "12.13 자동 게시",
-  "cat": "perf"
  },
  {
   "id": 519,
@@ -629,18 +605,6 @@
   "chk": "12.16 확인"
  },
  {
-  "id": -34,
-  "title": "섬 아파트",
-  "start": "2026-12-15",
-  "end": "2026-12-21",
-  "time": "13:00 ~ 17:00",
-  "place": "울산 울주군 두동면 서하천전로 213, 뮤즈세움갤러리",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/아파트-3876",
-  "chk": "12.16 자동 게시",
-  "cat": "exhib"
- },
- {
   "id": -35,
   "title": "최미숙 닥종이 조형전",
   "start": "2026-12-19",
@@ -769,6 +733,31 @@
   "fee": "무료",
   "src": "https://www.ulsanculture.kr/webuser/exhibit/Queer-Survival-별종으로-살아남기-3885",
   "chk": "12.21 자동 게시",
+  "cat": "exhib"
+ },
+ {
+  "id": -40,
+  "title": "내일은 반짝반짝",
+  "start": "2027-01-19",
+  "end": "2027-02-13",
+  "time": "10:00 ~ 17:00",
+  "place": "울산 중구 성안1길 101, 아트홀마당",
+  "fee": "유료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/내일은-반짝반짝-3886",
+  "chk": "12.22 자동 게시",
+  "paid": 1,
+  "cat": "perf"
+ },
+ {
+  "id": -41,
+  "title": "fluid flow float",
+  "start": "2027-01-19",
+  "end": "2027-02-20",
+  "time": "10:00 ~ 18:00",
+  "place": "울산 북구 중리11길 2 (예술창작소), (염포동)",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/fluid-flow-float-3871",
+  "chk": "12.22 자동 게시",
   "cat": "exhib"
  }
 ]
