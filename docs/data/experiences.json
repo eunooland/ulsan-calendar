@@ -311,27 +311,6 @@
   "isNew": true
  },
  {
-  "id": 475,
-  "title": "[농소농협 문화센터] 꼬마요리 눈사람 스모어쿠키",
-  "start": "2026-12-22",
-  "end": "2026-12-22",
-  "time": "17:30 ~ 18:20",
-  "place": "농소농협 문화센터 (북구 매곡로 7)",
-  "fee": "5,000원 + 재료비 1만5천~2만원",
-  "note": "미취학 어린이와 부모 동반. 수강료 5,000원, 재료비 1만5천~2만원 별도",
-  "src": "https://culture.nongso.co.kr/sub2/sub3_view.htm?smenu=sub2&stitle=subtitle2_2&page=1&no=28554",
-  "chk": "12.02 승인",
-  "ages": [
-   "영유아"
-  ],
-  "ageNote": "미취학 어린이와 동반 부모",
-  "apply": "https://culture.nongso.co.kr/sub2/sub3_view.htm?smenu=sub2&stitle=subtitle2_2&page=1&no=28554",
-  "applyLabel": "신청 안내 보기",
-  "deadline": "접수 가능(12.3 확인) · 취소는 3일 전까지 전화",
-  "isNew": true,
-  "paid": 1
- },
- {
   "id": 480,
   "title": "[농소농협 문화센터] 온가족 다함께 매직버블 <해적왕 매직 버블쇼!>",
   "start": "2027-01-16",

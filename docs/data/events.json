@@ -175,19 +175,6 @@
   "cat": "exhib"
  },
  {
-  "id": 420,
-  "title": "ALL THAT MUSICAL",
-  "start": "2026-12-22",
-  "end": "2026-12-22",
-  "time": "19:30 ~ 21:00",
-  "place": "울산 북구 산업로 1000 (문화예술회관)",
-  "fee": "유료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/ALL-THAT-MUSICAL-3806",
-  "chk": "12.02 승인",
-  "paid": 1,
-  "cat": "perf"
- },
- {
   "id": 421,
   "title": "연극 <꽃의 비밀>",
   "start": "2026-12-24",
@@ -428,18 +415,6 @@
   "cat": "perf"
  },
  {
-  "id": -30,
-  "title": "笑玹 한숙자 개인전_움직이는 수묵, 태화강의 사계",
-  "start": "2026-12-16",
-  "end": "2026-12-22",
-  "time": "09:00 ~ 18:00",
-  "place": "울산광역시 남구 번영로 224, 갤러리숲",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/한숙자-개인전-움직이는-수묵-태화강의-3870",
-  "chk": "12.15 자동 게시",
-  "cat": "exhib"
- },
- {
   "id": -31,
   "title": "느리게 이어지는",
   "start": "2026-12-17",
@@ -450,23 +425,6 @@
   "src": "https://www.ulsanculture.kr/webuser/exhibit/느리게-이어지는-3869",
   "chk": "12.15 자동 게시",
   "cat": "exhib"
- },
- {
-  "id": 538,
-  "cat": "exhib",
-  "title": "김현진 개인전 《형태 이전의 세계(The World Before Form)》",
-  "start": "2026-12-16",
-  "end": "2026-12-22",
-  "time": "09:00~18:00",
-  "place": "예술공장 성남 (울산 중구 장춘로 116, 1층)",
-  "fee": "무료",
-  "closed": [
-   0,
-   6
-  ],
-  "note": "회화·드로잉·조각·사운드·미디어 설치. 주말 휴관",
-  "src": "https://www.instagram.com/p/Dg68mnyOx9f/",
-  "chk": "12.15 승인"
  },
  {
   "id": 539,
@@ -559,18 +517,6 @@
   "note": "공연 영상 상영 · 8세 이상 · 중구문화의전당 누리집 예매(~12.28 18:00, 1인 2매)",
   "src": "https://artscenter.junggu.ulsan.kr/01_Menu/01_view.do?searchCat1=PFMANC&prcValue=P0001914",
   "chk": "12.15 확인"
- },
- {
-  "id": -32,
-  "title": "project:ing",
-  "start": "2026-12-15",
-  "end": "2026-12-22",
-  "time": "11:00 ~ 18:00",
-  "place": "울산 중구 다운1길 5, 2층",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/project-ing-3873",
-  "chk": "12.16 자동 게시",
-  "cat": "exhib"
  },
  {
   "id": -33,
