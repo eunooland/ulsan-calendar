@@ -669,5 +669,17 @@
   "chk": "12.24 자동 게시",
   "paid": 1,
   "cat": "perf"
+ },
+ {
+  "id": -44,
+  "title": "산업과 도시의 아카이브",
+  "start": "2026-12-20",
+  "end": "2026-12-27",
+  "time": "11:00 ~ 17:00",
+  "place": "울산 중구 새즈믄해거리 19, 3층",
+  "fee": "무료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/산업과-도시의-아카이브-3891",
+  "chk": "12.24 자동 게시",
+  "cat": "exhib"
  }
 ]
