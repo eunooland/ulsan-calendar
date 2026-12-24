@@ -496,7 +496,7 @@
   "end": "2026-12-27",
   "time": "운행 시간 미확인",
   "place": "울산시티투어 태화강 국가정원 코스 (태화강역·오산광장 정류장)",
-  "fee": "",
+  "fee": "무료 (12.23~12.31 시티투어 무료탑승 기간)",
   "ages": [],
   "ageNote": "연령 표기 없음",
   "apply": null,
@@ -504,7 +504,7 @@
   "deadline": "폴라로이드는 팀당 1매",
   "note": "산타 탑승은 12.24~25. 버스 안 이벤트는 정차 중 진행",
   "src": "https://www.instagram.com/p/DgZRg_WlFsZ/",
-  "chk": "12.15 확인"
+  "chk": "12.25 확인"
  },
  {
   "id": 478,
@@ -710,17 +710,199 @@
   "title": "문수 야외 빙상장 (12.24 개장)",
   "start": "2026-12-24",
   "end": "2027-02-06",
-  "time": "운영 시간 미기재",
+  "time": "10:00~21:30",
   "place": "남구 울산체육공원 문수호반광장",
-  "fee": "미확인",
+  "fee": "이용료 2,000원 + 장비 대여료 2,000원 / 시설 2개 4,000원, 3개 6,000원(장비 대여료 포함)",
   "ages": [],
   "ageNote": "",
-  "apply": null,
-  "applyLabel": "문의 052-220-2512",
-  "deadline": "문의 052-220-2512",
+  "apply": "https://ulsan.wlsland.com/",
+  "applyLabel": "온라인 사전예약",
+  "deadline": "예약일 전날까지 환불 가능, 당일 환불 불가",
   "isNew": true,
-  "note": "12.24(목) 15시 개장, 개막 당일 입장료 무료 · 주차 평일 무료, 주말·공휴일 유료",
-  "src": "https://www.instagram.com/p/DhE_BIKSw0c/",
-  "chk": "12.18 승인"
+  "note": "주차 평일 무료, 주말·공휴일 유료 · 문의 010-5338-2848",
+  "src": "https://www.instagram.com/p/DhPoxc5k5fJ/",
+  "chk": "12.25 확인"
+ },
+ {
+  "id": 558,
+  "title": "[울산옹기박물관] 문화가 있는 주간 〈옹기 타일 화분 만들기〉",
+  "start": "2027-01-02",
+  "end": "2027-01-02",
+  "time": "토요일 1회 11:00 ~ 12:00 / 2회 14:00 ~ 15:00",
+  "place": "울산옹기박물관 2층 교육실",
+  "fee": "무료",
+  "src": "https://www.ulju.ulsan.kr/onggi/reservation/reservationView.do?searchCode1=onggi_museum&searchCode2=education&lecIdx=218&pageIndex=1",
+  "chk": "12.24 승인",
+  "ages": [
+   "초등저학년",
+   "초등고학년",
+   "중학생",
+   "고등학생",
+   "성인"
+  ],
+  "ageNote": "초등학생 이상 / 회당 20명",
+  "apply": "https://www.ulju.ulsan.kr/onggi/reservation/reservationView.do?searchCode1=onggi_museum&searchCode2=education&lecIdx=218&pageIndex=1",
+  "applyLabel": "온라인 예약하기",
+  "deadline": "1.2(토) 09:00까지 · 예약 마감 전이면 당일 현장 접수 가능",
+  "isNew": true
+ },
+ {
+  "id": 572,
+  "title": "[울산과학관] 2026년 12월 4주차 해설이 있는 과학관 여행",
+  "start": "2026-12-26",
+  "end": "2026-12-27",
+  "days": [
+   "2026-12-26",
+   "2026-12-27"
+  ],
+  "time": "10:15 · 13:50 · 15:20 시작",
+  "place": "울산과학관",
+  "fee": "무료",
+  "note": "1층 안내데스크 집합 · 회당 45분 · 문의 052-220-1700",
+  "src": "https://use.go.kr/booking/user/reservation/Tour/BD_selectReservationMng.do?q_rsvtRegSn=5040",
+  "chk": "12.24 승인",
+  "ages": [
+   "가족전체"
+  ],
+  "ageNote": "가족 단위 / 회당 선착순 5가족(최대 20명)",
+  "apply": "https://use.go.kr/booking/user/reservation/Tour/BD_selectReservationMng.do?q_rsvtRegSn=5040",
+  "applyLabel": "신청 안내 보기",
+  "deadline": "12.25(금) 11:00까지, 선착순",
+  "isNew": true
+ },
+ {
+  "id": 573,
+  "title": "[울산과학관] 2027년 1월 1주차 해설이 있는 과학관 여행",
+  "start": "2027-01-02",
+  "end": "2027-01-03",
+  "days": [
+   "2027-01-02",
+   "2027-01-03"
+  ],
+  "time": "10:15 · 13:50 · 15:20 시작",
+  "place": "울산과학관",
+  "fee": "무료",
+  "note": "1층 안내데스크 집합 · 회당 45분 · 문의 052-220-1700",
+  "src": "https://use.go.kr/booking/user/reservation/Tour/BD_selectReservationMng.do?q_rsvtRegSn=5041",
+  "chk": "12.24 승인",
+  "ages": [
+   "가족전체"
+  ],
+  "ageNote": "가족 단위 / 회당 선착순 5가족(최대 20명)",
+  "apply": "https://use.go.kr/booking/user/reservation/Tour/BD_selectReservationMng.do?q_rsvtRegSn=5041",
+  "applyLabel": "신청 안내 보기",
+  "deadline": "1.1(금) 11:00까지, 선착순",
+  "isNew": true
+ },
+ {
+  "title": "울산시립미술관 〈요요를 찾아라〉 (전시 연계 숨은그림찾기)",
+  "start": "2026-12-26",
+  "end": "2026-12-26",
+  "time": "10:00~10:50 / 11:00~11:50",
+  "place": "울산시립미술관 3전시실",
+  "fee": "무료",
+  "ages": [
+   "초등고학년",
+   "중학생",
+   "고등학생",
+   "성인"
+  ],
+  "ageNote": "초등학교 4학년 이상 / 회당 15명",
+  "apply": "https://ulsan.go.kr/y/yes/main.do",
+  "applyLabel": "온라인 신청(울산모아 선착순)",
+  "deadline": "12.25(금)까지, 선착순 마감 (12.24 공지 기준 회차별 5자리 남음) · 25일 회차는 마감",
+  "isNew": true,
+  "note": "스마트폰 또는 태블릿 지참 · 전화 접수 불가",
+  "src": "https://www.instagram.com/p/DhU0Sw7SmSx/",
+  "chk": "12.24 승인",
+  "id": 585
+ },
+ {
+  "title": "울산시립미술관 가족 보드게임 워크숍 〈다섯 개의 힘〉",
+  "start": "2026-12-27",
+  "end": "2027-01-09",
+  "time": "13:00 / 14:00 / 15:00 / 16:00 (각 50분)",
+  "place": "울산시립미술관",
+  "fee": "무료",
+  "ages": [
+   "초등고학년",
+   "중학생",
+   "고등학생",
+   "성인"
+  ],
+  "ageNote": "초등학교 4학년 이상 (어린이 단독 또는 보호자 동반) / 회당 6명",
+  "apply": "https://ulsan.go.kr/y/yes/main.do",
+  "applyLabel": "온라인 신청(울산모아 선착순)",
+  "deadline": "12.27 회차는 12.25(금)까지 · 1.9 회차 접수 기간은 울산모아에서 확인",
+  "isNew": true,
+  "note": "《호 추 니엔》 전시 연계 협력 보드게임",
+  "src": "https://www.instagram.com/p/DhF3ODESOAN/",
+  "chk": "12.24 승인",
+  "days": [
+   "2026-12-27",
+   "2027-01-09"
+  ],
+  "id": 586
+ },
+ {
+  "title": "울산박물관 제110회 어린이 1일 박물관학교 (십이지 시계 만들기)",
+  "start": "2027-01-09",
+  "end": "2027-01-09",
+  "time": "10:00~12:30 / 14:00~16:30",
+  "place": "울산박물관 2층 세미나실2",
+  "fee": "무료",
+  "ages": [
+   "초등저학년",
+   "초등고학년"
+  ],
+  "ageNote": "초등학생 / 회당 25명",
+  "apply": "https://ulsan.go.kr/y/yes/main.do",
+  "applyLabel": "온라인 신청(울산모아 선착순)",
+  "deadline": "12.30(수) 10:00 ~ 1.6(수) 17:00, 선착순 마감",
+  "isNew": true,
+  "note": "오전·오후 중 한 타임만 신청 · 참여 어린이 본인 아이디로 신청(보호자 대리 신청 불가)",
+  "src": "https://www.instagram.com/p/DhSN7_Jh9Uy/",
+  "chk": "12.24 승인",
+  "id": 587
+ },
+ {
+  "title": "중구육아종합지원센터 1~2월 부모-자녀 프로그램 〈키움뜰 전문강좌〉 (요리·미술·오감놀이·보드게임)",
+  "start": "2027-01-02",
+  "end": "2027-02-25",
+  "time": "보글보글 요리놀이 1.2~2.20 / 재미팡팡 미술놀이 1.5~2.23 / 조물조물 오감놀이 1.6~2.24(수) / 창의쑥쑥 보드게임 1.7~2.25(목) · 수업 시간은 센터 안내문 확인",
+  "place": "중구육아종합지원센터 2층 프로그램놀이실 (중구 종가8길 66)",
+  "fee": "요리 7,500원 · 미술 17,500원 · 오감놀이 20,000원 · 보드게임 20,000원",
+  "ages": [
+   "영유아"
+  ],
+  "ageNote": "2020.1~2025.10월생, 반마다 다름 (요리·미술 1회차 2023.1~2025.1월생, 요리 2회차·보드게임 2020~2022년생, 미술 2회차 2022~2023년생, 오감놀이 2025.1~10월생)",
+  "apply": "https://jgicare.or.kr/bbs/board.php?bo_table=parentEducation",
+  "applyLabel": "온라인 신청(센터 누리집, 로그인)",
+  "deadline": "12.28(월) 16:00까지, 선착순 (반별 9~12명)",
+  "isNew": true,
+  "note": "신청 후 센터를 방문해 수강료 결제·신청서 작성 · 문의 052-275-1233(내선5)",
+  "src": "https://jgicare.or.kr/bbs/board.php?bo_table=parentEducation&wr_id=1853",
+  "chk": "12.24 승인",
+  "id": 588
+ },
+ {
+  "title": "중구육아종합지원센터 1~2월 도서관 프로그램 (그림책여행·영어동화)",
+  "start": "2027-01-04",
+  "end": "2027-02-27",
+  "time": "엄마와 함께 떠나는 그림책여행 1.4~2.22(월) / 신나는 노래로 배우는 영어동화 1.9~2.27(격주 토), 1.12~2.23(격주 화) · 수업 시간은 센터 안내문 확인",
+  "place": "중구육아종합지원센터 본원 2층 놀이실·3층 세미나실 (중구 종가8길 66)",
+  "fee": "무료",
+  "ages": [
+   "영유아"
+  ],
+  "ageNote": "그림책여행 1회차 2025.1~2026.1월생, 2회차 2024년생 / 영어동화 1회차 2023~2024년생, 2회차 2020~2022년생",
+  "apply": "https://jgicare.or.kr/bbs/board.php?bo_table=parentEducation",
+  "applyLabel": "온라인 신청(센터 누리집, 로그인)",
+  "deadline": "12.29(화) 12:00까지, 선착순 (반별 10~12명)",
+  "isNew": true,
+  "note": "신청 후 센터를 방문해 신청서 작성 · 문의 052-275-1233(내선3)",
+  "src": "https://jgicare.or.kr/bbs/board.php?bo_table=parentEducation&wr_id=1855",
+  "chk": "12.24 승인",
+  "id": 589
  }
 ]
