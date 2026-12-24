@@ -101,19 +101,6 @@
   "cat": "perf"
  },
  {
-  "id": 342,
-  "title": "황수미X이동규-이토록 아름다운 겨울",
-  "start": "2026-12-23",
-  "end": "2026-12-23",
-  "time": "19:30 ~ 21:00",
-  "place": "울산 중구 종가로 405 (중구 문화의 전당), 울산 중구문화의 전당",
-  "fee": "유료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/황수미X이동규-이토록-아름다운-겨울-3718",
-  "chk": "12.02 승인",
-  "paid": 1,
-  "cat": "perf"
- },
- {
   "id": 361,
   "title": "울산박물관 2차 특별전 <울산 문화유산>",
   "start": "2026-10-13",
@@ -198,18 +185,6 @@
   "src": "https://www.ulsanculture.kr/webuser/exhibit/앙상블-모스트와-함께하는-December-With-3704",
   "chk": "12.02 승인",
   "paid": 1,
-  "cat": "perf"
- },
- {
-  "id": 450,
-  "title": "만리동풍 萬里同風",
-  "start": "2026-12-23",
-  "end": "2026-12-23",
-  "time": "19:00 ~ 20:00",
-  "place": "울산 남구 꽃대나리로 140, 울산도서관 1층 대강당",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/만리동풍-3817",
-  "chk": "12.02 승인",
   "cat": "perf"
  },
  {
@@ -312,18 +287,6 @@
   "cat": "exhib"
  },
  {
-  "id": -17,
-  "title": "2026 제3회장애인과 함께하는 송년우정패션쇼",
-  "start": "2026-12-23",
-  "end": "2026-12-23",
-  "time": "18:00 ~ 19:30",
-  "place": "울산 울주군 청량읍 군청로 1 (울주군청), 울주군청",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/회장애인과-함께하는-송년우정패션쇼-3850",
-  "chk": "12.10 자동 게시",
-  "cat": "event"
- },
- {
   "id": -19,
   "title": "2026 야간경관전시<포슬>",
   "start": "2026-12-22",
@@ -401,30 +364,6 @@
   "note": "12.18(금) 추교준 '건반 위의 사유, 피아노로 읽는 음악, 소리로 듣는 이야기' / 12.30(수) 금난새 '창의적인 예술 경영'",
   "src": "https://www.instagram.com/p/DgtR7lPkxps/",
   "chk": "12.14 승인"
- },
- {
-  "id": -29,
-  "title": "울산, 아버지가 쓴 노래",
-  "start": "2026-12-23",
-  "end": "2026-12-23",
-  "time": "19:00 ~ 20:00",
-  "place": "울산광역시 남구 번영로 200, 소공연장",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/울산-아버지가-노래-3868",
-  "chk": "12.15 자동 게시",
-  "cat": "perf"
- },
- {
-  "id": -31,
-  "title": "느리게 이어지는",
-  "start": "2026-12-17",
-  "end": "2026-12-23",
-  "time": "11:00 ~ 19:00",
-  "place": "울산 중구 중앙길 187, 2층 가기갤러리",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/느리게-이어지는-3869",
-  "chk": "12.15 자동 게시",
-  "cat": "exhib"
  },
  {
   "id": 539,
@@ -717,5 +656,18 @@
   "src": "https://www.ulsanculture.kr/webuser/exhibit/한국에너지공단-특별전-오래-쓰는-마음-3889",
   "chk": "12.22 자동 게시",
   "cat": "exhib"
+ },
+ {
+  "id": -43,
+  "title": "<호두까기 인형 x 발레> 토들러 클래식 콘서트",
+  "start": "2027-01-21",
+  "end": "2027-01-21",
+  "time": "16:00 ~ 16:50",
+  "place": "울산광역시 남구 번영로 200, 소공연장",
+  "fee": "유료",
+  "src": "https://www.ulsanculture.kr/webuser/exhibit/호두까기-인형-발레-토들러-클래식-3867",
+  "chk": "12.24 자동 게시",
+  "paid": 1,
+  "cat": "perf"
  }
 ]
