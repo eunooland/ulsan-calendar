@@ -150,18 +150,6 @@
   "cat": "exhib"
  },
  {
-  "id": 374,
-  "title": "결을 잇는 시간",
-  "start": "2026-12-09",
-  "end": "2026-12-24",
-  "time": "09:30 ~ 17:30",
-  "place": "울산 북구 제내3길 6-9 (북구예술창작소), 감성갱도2020",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/결을-잇는-시간-3730",
-  "chk": "12.02 승인",
-  "cat": "exhib"
- },
- {
   "id": 421,
   "title": "연극 <꽃의 비밀>",
   "start": "2026-12-24",
@@ -558,19 +546,6 @@
   "src": "https://www.instagram.com/p/Dg_26zMhgQ7/",
   "chk": "12.18 승인",
   "id": 555
- },
- {
-  "id": 556,
-  "cat": "event",
-  "title": "문수 야외 빙상장 개막 행사",
-  "start": "2026-12-24",
-  "end": "2026-12-24",
-  "time": "15:00",
-  "place": "남구 울산체육공원 문수호반광장",
-  "fee": "무료",
-  "note": "어린이 피겨스케이팅 공연·매직 벌룬 공연 · 개막 당일 입장료 무료",
-  "src": "https://www.instagram.com/p/DhE_BIKSw0c/",
-  "chk": "12.18 승인"
  },
  {
   "id": -37,
