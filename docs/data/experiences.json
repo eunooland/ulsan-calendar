@@ -1,37 +1,5 @@
 [
  {
-  "id": 393,
-  "title": "어린이역사과학체험관 12월 특별행사 (주말 만들기 체험)",
-  "start": "2026-12-05",
-  "end": "2026-12-27",
-  "time": "10:30 ~ 17:00",
-  "place": "울산 중구 새즈믄해거리 37, 어린이역사과학체험",
-  "fee": "입장료 3,000원 (만들기 체험은 무료)",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/어린이역사과학체험관-체험행사-3801",
-  "chk": "12.16 확인",
-  "ages": [
-   "영유아",
-   "초등저학년",
-   "초등고학년"
-  ],
-  "ageNote": "유아 및 초등학생",
-  "apply": null,
-  "applyLabel": "현장 참여",
-  "deadline": "신청 없이 현장 참여, 1일 선착순 50개 · 12.5~6 LED 눈사람, 12.12~13 산타 폼폼블럭 열쇠고리, 12.19~20 루돌프 펠트 가방, 12.26~27 붕어빵 핫팩",
-  "isNew": true,
-  "days": [
-   "2026-12-05",
-   "2026-12-06",
-   "2026-12-12",
-   "2026-12-13",
-   "2026-12-19",
-   "2026-12-20",
-   "2026-12-26",
-   "2026-12-27"
-  ],
-  "paid": 1
- },
- {
   "id": 395,
   "title": "만디 국제선명상센터 겨울학기 명상 (정기 강좌·원데이 클래스)",
   "start": "2026-11-04",
@@ -108,30 +76,6 @@
   "paid": 1
  },
  {
-  "id": 416,
-  "title": "[발효아카데미관] 2026년 12월 특별프로그램",
-  "start": "2026-12-05",
-  "end": "2026-12-27",
-  "time": "일·토요일 1회 10:00 ~ 11:00 / 2회 13:40 ~ 14:50",
-  "place": "외고산옹기마을 발효아카데미관",
-  "fee": "10,000원 / 1명 (온라인 예약 후 계좌이체)",
-  "src": "https://www.ulju.ulsan.kr/onggi/reservation/reservationView.do?searchCode1=fermenta_academy&searchCode2=special&lecIdx=212&pageIndex=1",
-  "chk": "12.02 승인",
-  "ages": [
-   "초등저학년",
-   "초등고학년",
-   "중학생",
-   "고등학생",
-   "성인"
-  ],
-  "ageNote": "- 성인 및 성인동반 어린이(초등학생 이하 어린이만 단독신청 불가) - 청소년은 보호자 동반없이 체험가능 (",
-  "apply": "https://www.ulju.ulsan.kr/onggi/reservation/reservationView.do?searchCode1=fermenta_academy&searchCode2=special&lecIdx=212&pageIndex=1",
-  "applyLabel": "온라인 예약하기",
-  "deadline": "신청 ~12.27",
-  "isNew": true,
-  "paid": 1
- },
- {
   "id": 418,
   "title": "[울주민속박물관] 11~12월 문화가 있는 날(전통문양 호롱불 만들기)",
   "start": "2026-11-04",
@@ -146,26 +90,6 @@
   "apply": "https://www.ulju.ulsan.kr/onggi/reservation/reservationView.do?searchCode1=folklore_museum&searchCode2=education&lecIdx=210&pageIndex=1",
   "applyLabel": "온라인 예약하기",
   "deadline": "신청 ~12.30",
-  "isNew": true
- },
- {
-  "id": 419,
-  "title": "2026년 울주민속박물관 겨울방학 프로그램(7세~초등)",
-  "start": "2026-11-01",
-  "end": "2026-12-27",
-  "time": "일·토요일 1회 10:30 ~ 11:30 / 2회 13:30 ~ 14:30 / 3회 15:30 ~ 16:30",
-  "place": "울주민속박물관 1층 북카페",
-  "fee": "무료",
-  "src": "https://www.ulju.ulsan.kr/onggi/reservation/reservationView.do?searchCode1=folklore_museum&searchCode2=education&lecIdx=209&pageIndex=1",
-  "chk": "12.02 승인",
-  "ages": [
-   "초등저학년",
-   "초등고학년"
-  ],
-  "ageNote": "개인 및 단체",
-  "apply": "https://www.ulju.ulsan.kr/onggi/reservation/reservationView.do?searchCode1=folklore_museum&searchCode2=education&lecIdx=209&pageIndex=1",
-  "applyLabel": "온라인 예약하기",
-  "deadline": "신청 ~12.27",
   "isNew": true
  },
  {
@@ -263,42 +187,6 @@
   "paid": 1
  },
  {
-  "id": -26,
-  "title": "2026년 울주민속박물관 신년맞이 체험 프로그램",
-  "start": "2026-12-26",
-  "end": "2026-12-27",
-  "time": "일·토요일 1회 10:00 ~ 11:00 / 2회 13:00 ~ 14:00 / 3회 14:00 ~ 15:00 / 4회 15:00 ~ 16:00 / 5회 16:00 ~ 17:00",
-  "place": "울주민속박물관 1층 북카페",
-  "fee": "무료",
-  "src": "https://www.ulju.ulsan.kr/onggi/reservation/reservationView.do?searchCode1=folklore_museum&searchCode2=education&lecIdx=217&pageIndex=1",
-  "chk": "12.11 자동 게시",
-  "ages": [],
-  "ageNote": "개인 및 단체",
-  "apply": "https://www.ulju.ulsan.kr/onggi/reservation/reservationView.do?searchCode1=folklore_museum&searchCode2=education&lecIdx=217&pageIndex=1",
-  "applyLabel": "온라인 예약하기",
-  "deadline": "신청 ~12.27",
-  "isNew": true
- },
- {
-  "id": 495,
-  "title": "슬도아트 〈두근두근, 랜덤뽑기〉 (전시 연계 체험 다시 만나기)",
-  "days": [
-   "2026-12-26",
-   "2026-12-27"
-  ],
-  "time": "14:00~17:00",
-  "place": "슬도아트",
-  "fee": "미확인",
-  "src": "https://www.instagram.com/p/Dgg56WIEuhx/",
-  "chk": "12.13 승인",
-  "ages": [],
-  "ageNote": "",
-  "apply": null,
-  "applyLabel": "현장 접수",
-  "deadline": "",
-  "isNew": true
- },
- {
   "id": 536,
   "isNew": true,
   "title": "화정다함께돌봄센터 2027년 1분기 주말이음터 프로그램 (요리·3D펜·방송댄스·하브루타)",
@@ -364,36 +252,6 @@
   "note": "우주 이야기, 망원경 조작, 가족 천체 관측. 2027년 1월부터 교육비 인상",
   "src": "https://www.instagram.com/p/Df_oaR7kaye/",
   "chk": "12.15 확인"
- },
- {
-  "id": 461,
-  "isNew": true,
-  "title": "울산시티투어 크리스마스 버스 (오너먼트 꾸미기·폴라로이드·산타 탑승)",
-  "days": [
-   "2026-12-16",
-   "2026-12-17",
-   "2026-12-18",
-   "2026-12-19",
-   "2026-12-20",
-   "2026-12-23",
-   "2026-12-24",
-   "2026-12-25",
-   "2026-12-26",
-   "2026-12-27"
-  ],
-  "start": "2026-12-16",
-  "end": "2026-12-27",
-  "time": "운행 시간 미확인",
-  "place": "울산시티투어 태화강 국가정원 코스 (태화강역·오산광장 정류장)",
-  "fee": "무료 (12.23~12.31 시티투어 무료탑승 기간)",
-  "ages": [],
-  "ageNote": "연령 표기 없음",
-  "apply": null,
-  "applyLabel": "시티투어 탑승 시 참여",
-  "deadline": "폴라로이드는 팀당 1매",
-  "note": "산타 탑승은 12.24~25. 버스 안 이벤트는 정차 중 진행",
-  "src": "https://www.instagram.com/p/DgZRg_WlFsZ/",
-  "chk": "12.25 확인"
  },
  {
   "id": 478,
@@ -571,30 +429,6 @@
   "apply": "https://www.ulju.ulsan.kr/onggi/reservation/reservationView.do?searchCode1=onggi_museum&searchCode2=education&lecIdx=218&pageIndex=1",
   "applyLabel": "온라인 예약하기",
   "deadline": "1.2(토) 09:00까지 · 예약 마감 전이면 당일 현장 접수 가능",
-  "isNew": true
- },
- {
-  "id": 572,
-  "title": "[울산과학관] 2026년 12월 4주차 해설이 있는 과학관 여행",
-  "start": "2026-12-26",
-  "end": "2026-12-27",
-  "days": [
-   "2026-12-26",
-   "2026-12-27"
-  ],
-  "time": "10:15 · 13:50 · 15:20 시작",
-  "place": "울산과학관",
-  "fee": "무료",
-  "note": "1층 안내데스크 집합 · 회당 45분 · 문의 052-220-1700",
-  "src": "https://use.go.kr/booking/user/reservation/Tour/BD_selectReservationMng.do?q_rsvtRegSn=5040",
-  "chk": "12.24 승인",
-  "ages": [
-   "가족전체"
-  ],
-  "ageNote": "가족 단위 / 회당 선착순 5가족(최대 20명)",
-  "apply": "https://use.go.kr/booking/user/reservation/Tour/BD_selectReservationMng.do?q_rsvtRegSn=5040",
-  "applyLabel": "신청 안내 보기",
-  "deadline": "12.25(금) 11:00까지, 선착순",
   "isNew": true
  },
  {
