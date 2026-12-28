@@ -420,11 +420,12 @@
   "end": "2027-01-18",
   "time": "관람 시간 미확인",
   "place": "창작스튜디오131 (남구 장생포고래로 131)",
-  "fee": "",
+  "fee": "무료",
   "src": "https://www.instagram.com/p/DhPyECISYe1/",
-  "chk": "12.24 승인",
-  "note": "",
-  "id": 581
+  "chk": "12.28 확인",
+  "note": "오프닝 1.5(화) 14:00",
+  "id": 581,
+  "src2": "https://www.instagram.com/p/DhXJoOWSlmk/"
  },
  {
   "cat": "perf",
@@ -586,5 +587,44 @@
   "src": "https://www.iusm.co.kr/news/articleView.html?idxno=1071347",
   "chk": "12.28 승인",
   "note": "유네스코 세계기록유산 제주4·3기록물 소개"
+ },
+ {
+  "id": 611,
+  "cat": "perf",
+  "title": "중구문화의전당 송년 특별 로비 음악회 (카메라타 울산)",
+  "start": "2026-12-30",
+  "end": "2026-12-30",
+  "time": "14:00 (약 35분)",
+  "place": "중구문화의전당 1층 로비",
+  "fee": "",
+  "note": "비발디 '사계' 중 겨울, 영화 '하울의 움직이는 성' OST 등 · 문의 052-290-4000",
+  "src": "https://artscenter.junggu.ulsan.kr/05_Menu/01_view.do?prcValue=669&idxInPage=1&pageIndex=1",
+  "chk": "12.28 승인"
+ },
+ {
+  "id": 614,
+  "cat": "perf",
+  "title": "아트 온 스크린 – 라 페니체 신년음악회",
+  "start": "2027-01-26",
+  "end": "2027-01-26",
+  "time": "19:30~21:10",
+  "place": "중구문화의전당 함월홀 (2층)",
+  "fee": "무료",
+  "note": "공연 영상 상영 · 8세 이상 · 중구문화의전당 누리집 예매(12.30 15:00~1.25 18:00, 1인 2매) · 문의 052-290-4000",
+  "src": "https://artscenter.junggu.ulsan.kr/01_Menu/01_view.do?searchCat1=PFMANC&prcValue=P0001940",
+  "chk": "12.28 승인"
+ },
+ {
+  "id": 615,
+  "cat": "perf",
+  "title": "아트 온 스크린 – 발레 〈돈키호테〉",
+  "start": "2027-02-23",
+  "end": "2027-02-23",
+  "time": "19:30~21:30",
+  "place": "중구문화의전당 함월홀 (2층)",
+  "fee": "무료",
+  "note": "공연 영상 상영 · 8세 이상 · 중구문화의전당 누리집 예매(1.27 15:00~2.22 18:00, 1인 2매) · 문의 052-290-4000",
+  "src": "https://artscenter.junggu.ulsan.kr/01_Menu/01_view.do?searchCat1=PFMANC&prcValue=P0001941",
+  "chk": "12.28 승인"
  }
 ]
