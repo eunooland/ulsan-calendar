@@ -534,8 +534,10 @@ function loadPromo(){
     $('promoMore').innerHTML=more.map(function(m){
       var sub=(m.from?md(m.from)+'~':'')+md(m.until)+'까지',btn='';
       if(waits(m)){var o=new Date(Date.parse(m.open)+324e5);sub=md(o.toISOString().slice(0,10))+' '+o.getUTCHours()+'시 오픈 예정 · '+md(m.until)+'까지'}
-      else btn='<div class="promo-links"><a class="main wide" href="'+esc(m.url)+'" target="_blank" rel="sponsored noopener">'+esc(m.label||'특가 보러가기')+'</a></div>';
-      return '<div class="promo"><div class="promo-head"><span class="promo-tag">'+esc(m.tag||'특가')+'</span><span class="promo-text"><b>'+esc(m.title)+'</b><small>'+sub+'</small></span></div>'+btn+'</div>';
+      else btn='<a class="main wide" href="'+esc(m.url)+'" target="_blank" rel="sponsored noopener">'+esc(m.label||'특가 보러가기')+'</a>';
+      /* links(공구소개 등)는 오픈 전에도 바로 보인다 */
+      btn+=(m.links||[]).filter(function(l){return l&&l.label&&ok(l.url)}).map(function(l){return '<a class="wide" href="'+esc(l.url)+'" target="_blank" rel="sponsored noopener">'+esc(l.label)+'</a>'}).join('');
+      return '<div class="promo"><div class="promo-head"><span class="promo-tag">'+esc(m.tag||'특가')+'</span><span class="promo-text"><b>'+esc(m.title)+'</b><small>'+sub+'</small></span></div>'+(btn?'<div class="promo-links">'+btn+'</div>':'')+'</div>';
     }).join('');
     /* 화면을 켜 둔 채 오픈 시각이 되면 다시 그린다 */
     clearTimeout(window.moreTimer);
