@@ -525,12 +525,22 @@ $('q').addEventListener('input',function(){st.q=this.value.trim();renderList()})
 function loadPromo(){
   fetch('data/promo.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(p){
     var ok=function(u){return /^https:\/\//.test(u||'')};
-    /* more: 기간이 정해진 추가 특가. from~until(한국 날짜) 동안만 공구 배너 아래에 보인다 */
+    /* more: 기간이 정해진 추가 공구·특가. from~until(한국 날짜) 동안만 공구 배너 아래에 보인다.
+       open이 있으면 그 전에는 '오픈 예정'으로만 보이고, 신청 버튼은 open 시각부터(url이 없으면 카드를 숨긴다) */
     var kd=new Date(Date.now()+324e5).toISOString().slice(0,10);
     var md=function(s){var d=new Date(s+'T00:00:00Z');return (d.getUTCMonth()+1)+'월 '+d.getUTCDate()+'일('+'일월화수목금토'[d.getUTCDay()]+')'};
-    $('promoMore').innerHTML=(p&&p.more||[]).filter(function(m){return m&&m.title&&ok(m.url)&&m.until&&kd<=m.until&&!(m.from&&kd<m.from)}).map(function(m){
-      return '<div class="promo"><div class="promo-head"><span class="promo-tag">특가</span><span class="promo-text"><b>'+esc(m.title)+'</b><small>'+(m.from?md(m.from)+'~':'')+md(m.until)+'까지</small></span></div><div class="promo-links"><a class="main wide" href="'+esc(m.url)+'" target="_blank" rel="sponsored noopener">'+esc(m.label||'특가 보러가기')+'</a></div></div>';
+    var waits=function(m){return !!m.open&&Date.now()<Date.parse(m.open)};
+    var more=(p&&p.more||[]).filter(function(m){return m&&m.title&&m.until&&kd<=m.until&&!(m.from&&kd<m.from)&&(waits(m)||ok(m.url))});
+    $('promoMore').innerHTML=more.map(function(m){
+      var sub=(m.from?md(m.from)+'~':'')+md(m.until)+'까지',btn='';
+      if(waits(m)){var o=new Date(Date.parse(m.open)+324e5);sub=md(o.toISOString().slice(0,10))+' '+o.getUTCHours()+'시 오픈 예정 · '+md(m.until)+'까지'}
+      else btn='<div class="promo-links"><a class="main wide" href="'+esc(m.url)+'" target="_blank" rel="sponsored noopener">'+esc(m.label||'특가 보러가기')+'</a></div>';
+      return '<div class="promo"><div class="promo-head"><span class="promo-tag">'+esc(m.tag||'특가')+'</span><span class="promo-text"><b>'+esc(m.title)+'</b><small>'+sub+'</small></span></div>'+btn+'</div>';
     }).join('');
+    /* 화면을 켜 둔 채 오픈 시각이 되면 다시 그린다 */
+    clearTimeout(window.moreTimer);
+    var next=Math.min.apply(null,more.filter(waits).map(function(m){return Date.parse(m.open)-Date.now()}));
+    if(next<864e6)window.moreTimer=setTimeout(loadPromo,next+500);
     var at=p&&p.open?Date.parse(p.open):NaN,before=Date.now()<at,apply=!before&&!!p&&ok(p.url);
     /* links는 바로, openLinks(CS 채팅방 등)와 url(신청 링크)은 open 시각부터 보인다 */
     var links=(!before&&p&&p.openLinks||[]).concat(p&&p.links||[]).filter(function(l){return l&&l.label&&ok(l.url)});
