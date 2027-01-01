@@ -22,24 +22,6 @@
   "isNew": true
  },
  {
-  "id": 407,
-  "title": "[문화예술교육상주단체] 미술체험 교실 아트랩",
-  "start": "2026-06-02",
-  "end": "2026-12-31",
-  "time": "10:00 ~ 17:00",
-  "place": "장생포문화창고 2층 테마공간",
-  "fee": "유료",
-  "src": "https://www.uwcf.or.kr/jspculturedepot/event/all_list?prc=view&prg_id=P0000250",
-  "chk": "12.02 승인",
-  "paid": 1,
-  "ages": [],
-  "ageNote": "",
-  "apply": null,
-  "applyLabel": "신청 방법 확인 필요",
-  "deadline": "현장에서 접수 가능",
-  "isNew": true
- },
- {
   "id": 412,
   "title": "나만의 옹기단지 만들기",
   "start": "2026-03-01",
@@ -91,23 +73,6 @@
   "apply": "https://fe01.co.kr/",
   "applyLabel": "신청·예매하기",
   "deadline": "문의 052-237-0102",
-  "isNew": true
- },
- {
-  "id": 410,
-  "title": "[울산옹기박물관] 상설전 및 특별전 해설",
-  "start": "2023-06-07",
-  "end": "2026-12-31",
-  "time": "일·화·수·목·금·토요일 1회 10:00 ~ 11:00 / 2회 11:00 ~ 12:00 / 3회 13:00 ~ 14:00 / 4회 14:00 ~ 15:00 / 5회 15:00 ~ 16:00 / 6회 16:00 ~ 17:00",
-  "place": "울산옹기박물관",
-  "fee": "무료",
-  "src": "https://www.ulju.ulsan.kr/onggi/reservation/reservationView.do?searchCode1=onggi_museum&searchCode2=permanent&lecIdx=4&pageIndex=1",
-  "chk": "12.02 승인",
-  "ages": [],
-  "ageNote": "개인 및 단체",
-  "apply": "https://www.ulju.ulsan.kr/onggi/reservation/reservationView.do?searchCode1=onggi_museum&searchCode2=permanent&lecIdx=4&pageIndex=1",
-  "applyLabel": "온라인 예약하기",
-  "deadline": "신청 ~12.31",
   "isNew": true
  },
  {

@@ -215,18 +215,6 @@
   "chk": "12.28 확인"
  },
  {
-  "id": -35,
-  "title": "최미숙 닥종이 조형전",
-  "start": "2026-12-19",
-  "end": "2026-12-31",
-  "time": "12:00 ~ 18:00",
-  "place": "울산 남구 삼호로 18-1, 2층 갤러리민즈",
-  "fee": "무료",
-  "src": "https://www.ulsanculture.kr/webuser/exhibit/최미숙-닥종이-조형전-3879",
-  "chk": "12.17 자동 게시",
-  "cat": "exhib"
- },
- {
   "cat": "exhib",
   "title": "슬도아트 대관공모선정전 《사람, 하는, 사람》 (이경희)",
   "start": "2026-12-19",
@@ -519,19 +507,6 @@
   "src": "https://www.ulsanpress.net/news/articleView.html?idxno=589160",
   "chk": "12.28 승인",
   "note": "트렌드 도서와 핵심어로 시대 변화를 살펴보는 전시"
- },
- {
-  "id": 610,
-  "cat": "exhib",
-  "title": "〈진실을 밝히다, 제주4·3기록물〉 울산 순회전시",
-  "start": "2026-12-01",
-  "end": "2026-12-31",
-  "time": "관람 시간 미확인",
-  "place": "울산노동역사관 기획전시실 (북구 오토밸리복지센터 4층)",
-  "fee": "",
-  "src": "https://www.iusm.co.kr/news/articleView.html?idxno=1071347",
-  "chk": "12.28 승인",
-  "note": "유네스코 세계기록유산 제주4·3기록물 소개"
  },
  {
   "id": 614,
